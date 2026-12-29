@@ -12,7 +12,8 @@
     "./icons/*": "./dist/icons/*.js"
   },
   "scripts": {
-    "build": "node tools/sdk.mjs",
+    "setup": "node tools/setup.mjs",
+    "build": "node tools/sdk.mjs && node tools/site.mjs",
     "check": "node tools/check.mjs"
   }
 }

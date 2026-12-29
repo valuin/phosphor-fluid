@@ -162,43 +162,9 @@ const moves = { hop: move([0, 1, -0.2, 0], (v, { amount }) => `translate(0 ${-am
 await play(ref.current, { weight: "fill" });
 ```
 
-## Work on it
+## Contributing
 
-You need Node.js and [Bun](https://bun.sh). Phosphor's drawings are not in this repo, so get them first, at the version the scores were written for. The tools measure the drawings in a headless browser, which [Playwright](https://playwright.dev) installs:
-
-```sh
-git clone https://github.com/phosphor-icons/core vendor/phosphor-core
-git -C vendor/phosphor-core checkout 2b75f3ad12b420c9504ef05df8d2564a28f8500e
-npm install --no-save playwright-core && npx playwright-core install chromium
-export PW_CORE="$PWD/node_modules/playwright-core/index.mjs"
-```
-
-That is enough to build. The checks that also use Safari's and Firefox's engines need `npx playwright-core install webkit firefox`.
-
-Then build the package and the site:
-
-```sh
-node tools/sdk.mjs && bun install --cwd site && node tools/site.mjs
-```
-
-- `src/scores/*.txt` holds the scores, one line per icon. [docs/writing-scores.md](docs/writing-scores.md) explains how to write one.
-- `src/player.js` plays one icon and `src/become.js` turns one into another. `src/react/` is the React package, and `src/compile/` turns scores and Phosphor's drawings into icon data. [docs/sdk.md](docs/sdk.md) explains the design of the package.
-- `src/element.js` is a custom element for pages without React, `<fluid-icon name="bell" look="fill" label="Alerts">`, where `look` does what `weight` does in React. It is not in the npm package. `node tools/build.mjs` writes its icon data. `src/listen.js` handles the pointer and keyboard for it and for React.
-- `node tools/sdk.mjs` writes the package to `dist/package`, ready for `npm publish` from there. `--pack` reuses the drawings' measurements from the last run. The version comes from `package.json`, and the npm README is this one without the "Work on it" section.
-- `node tools/site.mjs` writes the gallery, the sandbox and the benchmark page to `dist/site.html`, one file that opens anywhere, and to `dist/web`, which `bunx wrangler deploy` puts online. The site uses [Base UI](https://base-ui.com); the package doesn't.
-
-The checks are in `tools/` and run with Node, such as `node tools/check.mjs`. The first lines of each file list its options. `<app>` is a folder with `react`, `react-dom`, `@phosphor-icons/react` and `phosphor-fluid` installed, the last one from `dist/package`.
-
-| Check | What it proves |
-|---|---|
-| `check.mjs`, `scan.mjs`, `specks.mjs` | each score starts and ends right, can be seen at 24 px, leaves nothing behind |
-| `interrupt-check.mjs`, `duotone-check.mjs` | no jump when a change is interrupted, or on the way through duotone |
-| `moves-check.mjs` | every icon moves in every weight, and ends on the official drawing |
-| `swap/sweep.mjs <weight> <seed>`, `swap/interrupt.mjs`, `swap/react.mjs <app>` | any icon can become any other, from any moment, and ends on the official drawing |
-| `swap/tap.mjs <outline, duotone or fill> <hover, press or rest>` | the same for `<fluid-icon>`, starting in the middle of a hover or a press |
-| `pixels-check.mjs` | every drawing in six weights equals Phosphor's file |
-| `notation-check.mjs` | text and data of a score say the same |
-| `sdk-check.mjs <app>` | the package in a real page, in three browser engines |
+Is there an icon that should move differently? Its movement is one line of text, so it's a good first change. [CONTRIBUTING.md](CONTRIBUTING.md) shows how to set up the repo, change an icon and check the result.
 
 ## License
 

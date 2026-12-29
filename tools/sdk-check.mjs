@@ -1,6 +1,10 @@
-// node tools/sdk-check.mjs <app folder with node_modules: react, react-dom, @phosphor-icons/react, phosphor-fluid> [engine] : the package in a real page, the way an app loads it.
-import { execFileSync } from 'node:child_process'; import { mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs'; import { join, resolve } from 'node:path'; import { browser } from './browser.mjs';
-const app = resolve(process.argv[2]), only = process.argv[3], dir = join(app, 'out'); mkdirSync(dir, { recursive: true });
+// node tools/sdk-check.mjs [chromium|webkit|firefox] [--app=<folder>] : the built package in a real page, the way an app loads it. Without an engine: all three.
+// The app is made in dist/app, with the newest React. For another React, name a folder where react, react-dom, @phosphor-icons/react and phosphor-fluid are installed.
+import { execFileSync } from 'node:child_process'; import { cpSync, mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs'; import { fileURLToPath } from 'node:url'; import { join, resolve } from 'node:path'; import { browser, root } from './browser.mjs';
+const args = process.argv.slice(2), only = args.find(a => !a.startsWith('--')), given = args.find(a => a.startsWith('--app='))?.slice(6), app = given ? resolve(given) : fresh(), dir = join(app, 'out'); mkdirSync(dir, { recursive: true });
+function fresh() { const app = fileURLToPath(new URL('dist/app', root)); mkdirSync(app, { recursive: true });
+  if (!existsSync(join(app, 'node_modules/react'))) { writeFileSync(join(app, 'package.json'), '{ "private": true }'); execFileSync('npm', ['install', '--no-audit', '--no-fund', '--silent', 'react', 'react-dom', '@phosphor-icons/react'], { cwd: app, stdio: 'inherit' }); }
+  cpSync(fileURLToPath(new URL('dist/package', root)), join(app, 'node_modules/phosphor-fluid'), { recursive: true }); return app; }
 writeFileSync(join(app, 'entry.jsx'), `import * as R from 'react'; import { createRoot, hydrateRoot } from 'react-dom/client'; import { renderToString } from 'react-dom/server.browser'; import { flushSync } from 'react-dom';
 import { BellIcon, HeartIcon, LockIcon, ArrowRightIcon, WifiHighIcon, IconContext, IconBase, SSR } from 'phosphor-fluid'; import * as M from 'phosphor-fluid/motion'; import * as P from '@phosphor-icons/react'; import { glyphOf } from './node_modules/phosphor-fluid/dist/lib/listen.js';
 Object.assign(window, { R, h: R.createElement, createRoot, hydrateRoot, renderToString, flushSync, A: { BellIcon, HeartIcon, LockIcon, ArrowRightIcon, WifiHighIcon, IconContext, IconBase, SSR }, M, P: { BellIcon: P.BellIcon, HeartIcon: P.HeartIcon, LockIcon: P.LockIcon }, glyphOf });`);
