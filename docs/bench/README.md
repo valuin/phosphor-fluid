@@ -25,6 +25,26 @@ Control artifacts: `@phosphor-icons/react` 2.1.10, `lucide-react` 1.96.0, `@hero
 - "Work" is main-thread time: the first 0.8 s of play, or the 2.5 s around the pointer's crossing.
 - Movements differ between sets, so the play tests compare what each set does, not equal movement. Lordicon's files hold several animations each, which adds to their size.
 - Not measured for the other sets: Safari and Firefox. For any set: real phones, battery, slow networks.
-- How often icons move exactly like another icon in their set: ours 169 of 1,512 (11%), Lucide Animated 1.0.5 from npm 191 of 425 (45%). `node motion.mjs` counts it, after `bun install`; it cannot read 16 of Lucide Animated's 441.
 
 Run it: build the package (`node tools/sdk.mjs`), then in `bench/compare`: `bun install`, `node fetch.mjs`, `node build.mjs` (sizes), `node look.mjs fluid lordicon` (does everything move?), `node run.mjs mount|all|sweep|first <rounds> 4`. Copy the `res-*-4x.json` you want to keep to `docs/bench/` as `mount.json`, `all.json` and so on, with `sizes.json`; `node results.mjs` then gathers them in `results.json`, which `node card.mjs` and the site's Benchmark page draw; the marks in `marks/` come from each project's own site and belong to them.
+
+## Shared movements
+
+How many icons move exactly like another icon in their set, counted on 2026-12-29:
+
+| | Icons | Different movements | Icons that share one | Largest group |
+|---|---|---|---|---|
+| **phosphor-fluid** | **1,512** | **1,410** | **169 (11%)** | 6: fan, windmill, pinwheel and others that spin |
+| Lucide Animated 1.0.5 | 441 | 300 | 195 (44%) | 14: currency signs and others that draw themselves in |
+| Heroicons Animated 1.4.0 | 316 | 202 | 163 (52%) | 13: bolt, hashtag, currency documents and others that draw themselves in |
+| Iconimate, `d72ad74` | 221 | 183 | 57 (26%) | 10: elbow arrows |
+| phosphor-animated, `3a64f48` | 163 | 159 | 7 (4%) | 3: slash icons |
+
+- Two icons share a movement when they use the same moves, amounts, timing and curves. Which part moves and the point it turns around don't count, for any set.
+- The other sets are run in a page with `record.js` in place of their animation library. It writes down what each icon asks the library to do when a pointer arrives, so it doesn't matter how the icon's code is written.
+- Iconimate moves some icons with code of its own. Two of those are the same only when that code and its timing are the same; the elbow arrows, for example, share one function and differ in the line it follows.
+- Our icons are counted from their scores, without the way the fill travels, because the other sets have no fill to compare it with.
+- When several parts move in turn, a different number of parts counts as a different movement in the other sets but not in ours. Counted their way, ours would be 165 instead of 169.
+- Lordicon is not counted. Its full set is not open, and we have only its published examples.
+
+Run it: `bun install`, `node fetch.mjs` and `node motion.mjs` in `bench/compare`, after `npm run setup` in the root of the repo. `--groups` lists the icons that share a movement, and `--show=BellIcon` prints what was recorded for an icon.

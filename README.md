@@ -7,7 +7,7 @@
 
 # <img src="docs/brand/logo.svg" alt="" width="40" align="top"> phosphor-fluid
 
-The largest animated icon set we looked at, [Lordicon](https://lordicon.com/pricing), keeps most of its 49,000 icons behind a subscription. The free, open-source sets cover a few hundred icons each, and most of them animate only the outline. Movements also get reused: in Lucide Animated, about 45% of the icons move exactly like another icon in the set.
+The largest animated icon set we looked at, [Lordicon](https://lordicon.com/pricing), keeps most of its 49,000 icons behind a subscription. The free, open-source sets cover a few hundred icons each, and most of them animate only the outline. Movements also get reused: in the two largest free sets we looked at, Lucide Animated and Heroicons Animated, about half the icons move exactly like another icon in the set.
 
 phosphor-fluid animates all 1,512 [Phosphor](https://phosphoricons.com) icons in all six weights (thin, light, regular, bold, fill and duotone). It also animates the change from one weight to another, so an outline heart fills in when someone likes a post. Each icon has a score, a line of text that says how it moves, written for what the icon shows: the bell swings from its hook, the trash can tips its lid, the scissors snip. The code and the drawings are free under the MIT license, and the React package can stand in for `@phosphor-icons/react` with one line in `package.json`.
 
@@ -24,18 +24,18 @@ phosphor-fluid is at `0.1`. The names and props it shares with Phosphor stay as 
 
 ## Compared with other animated sets
 
-| Set | Icons | Cost and license | What it animates |
-| --- | ---: | --- | --- |
-| **phosphor-fluid** | **1,512** | free, MIT | all six weights, and the change from one to another |
-| [Lucide Animated](https://lucide-animated.com) | 441 | free, MIT | outline |
-| [Heroicons Animated](https://www.heroicons-animated.com) | 316 | free, MIT; its site sells more styles | outline in the React package; its site also has a free solid style |
-| [Iconimate](https://github.com/smammar100/iconimate) | 220 | free, MIT | one weight, Regular |
-| [phosphor-animated](https://github.com/theoluciano/phosphor-animated) | 163 | free, MIT | five weights, without Fill |
-| [Lordicon](https://lordicon.com/pricing) | 49,000 | subscription; 9,700 are free if you credit Lordicon | outline and solid, as separate icons |
+| Set | Icons | Cost and license | What it animates | Icons that share a movement |
+| --- | ---: | --- | --- | ---: |
+| **phosphor-fluid** | **1,512** | free, MIT | all six weights, and the change from one to another | **11%** |
+| [Lucide Animated](https://lucide-animated.com) | 441 | free, MIT | outline | 44% |
+| [Heroicons Animated](https://www.heroicons-animated.com) | 316 | free, MIT; its site sells more styles | outline in the React package; its site also has a free solid style | 52% |
+| [Iconimate](https://github.com/smammar100/iconimate) | 221 | free, MIT | one weight, Regular | 26% |
+| [phosphor-animated](https://github.com/theoluciano/phosphor-animated) | 163 | free, MIT | five weights, without Fill | 4% |
+| [Lordicon](https://lordicon.com/pricing) | 49,000 | subscription; 9,700 are free if you credit Lordicon | outline and solid, as separate icons | not counted |
 
 Checked on 29 December 2026.
 
-We also counted how often a set reuses a movement. Two icons count as the same when they make the same moves, equally far and at the same times, whichever part of the drawing moves. In phosphor-fluid 169 of 1,512 icons (11%) share a movement with another icon. In Lucide Animated it is 191 of 425 (45%); our script could not read the other 16. We have not counted the other sets. The script is [`bench/compare/motion.mjs`](bench/compare/motion.mjs).
+The last column says how many icons in a set move exactly like another icon in the same set: the same moves, equally far and at the same times, whichever part of the drawing moves. We counted every icon of the five open-source sets. phosphor-animated repeats itself least, in a set about a ninth the size of ours. We couldn't count Lordicon, because its full set isn't open. The script is [`bench/compare/motion.mjs`](bench/compare/motion.mjs), and [docs/bench](docs/bench/README.md#shared-movements) explains the method.
 
 ## Benchmarks
 

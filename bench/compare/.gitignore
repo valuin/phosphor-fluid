@@ -2,6 +2,7 @@ node_modules/
 la/
 lord/
 pages/
+sets/
 look-*.png
 res-*.json
 sizes.json
