@@ -1,0 +1,28 @@
+minus-square  0[40,40,216,216] 1[88,128,168,128]  | filled: solid 0; cut out, moves on its own 1
+not-equals  0[40,160,216,160] 1[40,96,216,96] 2[48,40,208,216]  | filled: cut out, moves on its own 0,1,2
+not-member-of  0[48,40,208,216] 1[48,48,200,208] 2[48,128,200,128]  | filled: cut out, moves on its own 0,1,2
+not-subset-of  0[48,40,208,216] 1[48,48,200,208]  | filled: cut out, moves on its own 0,1
+not-superset-of  0[56,48,208,160] 1[48,40,208,216] 2[63,200,208,200]  | filled: cut out, moves on its own 0,1,2
+number-circle-eight  0[32,32,224,224] 1[104,76,152,124] 2[100,124,156,180]  | filled: solid 0; cut out, moves on its own 1,2
+number-circle-five  0[32,32,224,224] 1[104,80,152,176]  | filled: solid 0; cut out, moves on its own 1
+number-circle-four  0[32,32,224,224] 1[88,80,160,176]  | filled: solid 0; cut out, moves on its own 1
+number-circle-nine  0[32,32,224,224] 1[100,80,156,136] 2[120,122,152,176]  | filled: solid 0; cut out, moves on its own 1,2
+number-circle-one  0[32,32,224,224] 1[108,80,132,176]  | filled: solid 0; cut out, moves on its own 1
+number-circle-seven  0[32,32,224,224] 1[104,88,152,176]  | filled: solid 0; cut out, moves on its own 1
+number-circle-six  0[32,32,224,224] 1[100,120,156,176] 2[104,80,136,134]  | filled: solid 0; cut out, moves on its own 1,2
+number-circle-three  0[32,32,224,224] 1[104,84,152,180]  | filled: solid 0; cut out, moves on its own 1
+number-circle-two  0[32,32,224,224] 1[104,80,152,176]  | filled: solid 0; cut out, moves on its own 1
+number-circle-zero  0[32,32,224,224] 1[92,80,164,176]  | filled: solid 0; cut out, moves on its own 1
+number-eight  0[80,120,176,216] 1[88,40,168,120]  | filled: cut out, moves on its own 0,1
+number-five  0[88,48,168,208]  | filled: cut out, moves on its own 0
+number-four  0[64,48,184,208]  | filled: cut out, moves on its own 0
+number-nine  0[80,48,176,144] 1[120,120,170,208]  | filled: cut out, moves on its own 0,1
+number-one  0[96,48,136,208]  | filled: cut out, moves on its own 0
+number-seven  0[88,48,168,208]  | filled: cut out, moves on its own 0
+number-six  0[80,112,176,208] 1[86,48,136,136]  | filled: cut out, moves on its own 0,1
+number-square-eight  0[40,40,216,216] 1[104,76,152,124] 2[100,124,156,180]  | filled: solid 0; cut out, moves on its own 1,2
+number-square-five  0[40,40,216,216] 1[104,80,152,176]  | filled: solid 0; cut out, moves on its own 1
+number-square-four  0[40,40,216,216] 1[88,80,160,176]  | filled: solid 0; cut out, moves on its own 1
+number-square-nine  0[40,40,216,216] 1[100,80,156,136] 2[120,122,152,176]  | filled: solid 0; cut out, moves on its own 1,2
+number-square-one  0[40,40,216,216] 1[108,80,132,176]  | filled: solid 0; cut out, moves on its own 1
+number-square-seven  0[40,40,216,216] 1[104,88,152,176]  | filled: solid 0; cut out, moves on its own 1

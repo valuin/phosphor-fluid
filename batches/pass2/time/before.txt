@@ -1,0 +1,31 @@
+# time: Phosphor's own category. How to write a line: docs/writing-scores.md
+alarm: all slide 0,-12 0-75 ; all swing 14 @128,136 5-95 ; 1 shake -6,-6 5-85 ; 2 shake 6,-6 5-85 ; all squash 6 @128,224 62-100
+calendar: 4,5 dip 80 @128,88 0-55 ; all swing 8 @128,40 42-100 ; 4/5 pop 16 50-95
+calendar-blank: all dip 54 @128,40 0-82 ; all swing 5 @128,40 35-100
+calendar-check: 1,2 slide 0,-12 0-45 ; 4 draw 10-85 ; 0,3 squash 5 @128,216 40-90
+calendar-dot: 1,2 slide 0,-10 0-40 ; 4 pop 55 15-75 ; 4 blink 45 20-70 ; 0,3 squash 5 @128,216 45-95
+calendar-dots: 1,2 slide 0,-10 0-40 ; 4/5/6/7/8 pop 45 10-95 ; 4/5/6/7/8 blink 75 10-95
+calendar-heart: 3 pop 22 8-50 ; 3 pop 15 44-90 ; all slide 0,-8 10-68
+calendar-minus: 4 pinch 77 @left 0-75 ; 4 slide -6,0 0-75 ; all slide 0,7 20-72
+calendar-plus: 1,2 slide 0,-10 0-40 ; 4,5 turn 90 @128,152 10-82 ; 4,5 pop 26 @128,152 10-75 ; 0,3 squash 5 @128,216 45-95
+calendar-slash: 1,4 slide -9,10 12-82 ; 0,2,3 slide 10,-9 12-82
+calendar-slash@bold: all slide 10,-9 12-82 ; 1 slide -19,19 12-82
+calendar-star: 1,2 slide 0,-10 0-40 ; 3 pop 26 @128,136 10-75 ; 3 swing 18 @128,136 10-95 ; all slide 0,-8 12-65
+calendar-x: 1,2 slide 0,-10 0-40 ; 4/5 draw 8-75 ; 4,5 pop 24 @128,152 15-75 ; all shake 8,0 38-95
+clock: 1 turn 360 @128,128
+clock-afternoon: 1 tilt 30 @128,128 0-56 ; 1 tilt 30 @128,128 44-100
+clock-clockwise: 1,2 turn 360 @128,128 0-95 ; 0 turn 360 @128,128 12-100
+clock-countdown: 4/3/2 blink 100 0-88 ; 4/3/2 pop -58 0-88 ; 1 tilt -86 @128,128 10-96
+clock-countdown@bold: 2/3 blink 100 0-88 ; 2/3 pop -58 0-88 ; 1 tilt -86 @128,128 10-96
+clock-counter-clockwise: 1,2 turn -360 @128,128 0-95 ; 0 turn -360 @128,128 12-100
+clock-user: 0 turn 360 @128,128 6-83 ; 0 pop -37 @128,128 0-86 ; line 2,3 slide 8,-10 46-96
+hourglass: all turn 180 @128,128 0-82 ; all slide 0,-12 0-58
+hourglass-high: line all tilt -10 @128,128 0-46 ; line 2 slide 0,18 15-85 ; line 2 pinch 22 @128,64 15-85 ; fill all turn 360 @128,128 0-85
+hourglass-low: 2 slide 0,-12 0-70 ; line 2 pinch 12 @128,184 0-70 ; fill 2 pinch 26 @128,184 0-70 ; all shake 5,0 15-48 ; all swing 10 @128,224 42-100
+hourglass-medium: line 2 flow 1 0-100 ; line 3 slide 0,14 10-85 ; line 3 pinch 32 @128,88 10-85 ; fill 2 stretch 0,22 @top 0-50 ; fill 2 stretch 0,22 @top 45-95
+hourglass-simple: all turn 180 @128,128 0-78 ; all slide 0,-10 0-52
+hourglass-simple-high: line all tilt -10 @128,128 0-46 ; line 2 slide 0,18 15-85 ; line 2 pinch 30 @128,72 15-85 ; fill all turn 360 @128,128 0-85
+hourglass-simple-low: 2 slide 0,-12 0-70 ; line 2 pinch 18 @128,176 0-70 ; fill 2 pinch 38 @128,176 0-70 ; all shake 5,0 15-48 ; all swing 10 @128,216 42-100
+hourglass-simple-medium: line 2 flow 1 0-100 ; line 3 slide 0,14 10-85 ; line 3 pinch 36 @128,80 10-85 ; fill 2 stretch 0,22 @top 0-50 ; fill 2 stretch 0,22 @top 45-95
+timer: 2 jab 0,14 0-28 ; 0 squash 5 @128,224 8-38 ; 1 turn 360 @128,136 15-88 ; 2 jab 0,12 76-100
+watch: 3 turn 360 @128,128 0-97

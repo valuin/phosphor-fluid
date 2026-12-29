@@ -1,0 +1,55 @@
+swap  0[80,40,216,160] 1[80,136,104,184] 2[40,96,176,216] 3[152,72,176,120]  | filled: solid 1,3; ink line 0,2
+swatches  0[64,168,88,192] 1[40,24,136,216] 2[76,156,232,216] 3[76,96,232,216]  | filled: solid 1,2; ink line 3; cut out, moves on its own 0
+swimming-pool  0[88,56,168,56] 1[88,88,168,88] 2[88,120,168,120] 3[88,32,88,141] 4[168,32,168,143] 5[32,168,224,184] 6[32,208,224,224]  | filled: solid 5,6; ink line 0,1,2,3,4
+synagogue  0[184,64,216,216] 1[184,112,216,112] 2[40,64,72,216] 3[40,112,72,112] 4[56,32,56,64] 5[200,32,200,64] 6[72,160,184,216] 7[72,104,184,136] 8[128,72,128,104]  | filled: solid 0,2,7; ink line 4,5,6,8; absent 1,3
+t-shirt  0[192,40,248,120] 1[8,40,64,120] 2[64,40,192,216]  | filled: solid 0,1,2
+table  0[32,56,224,200] 1[32,104,224,104] 2[32,152,224,152] 3[88,104,88,200]  | filled: solid 0; ink line 1,2,3
+tabs  0[8,88,152,168] 1[160,88,200,168] 2[208,88,248,168] 3[8,168,248,168]  | filled: solid 0,1,2; ink line 3
+tag  0[40,40,240,240] 1[72,72,96,96]  | filled: solid 0; cut out, moves on its own 1
+tag-chevron  0[32,56,240,200]  | filled: solid 0
+tag-simple  0[32,56,240,200]  | filled: solid 0
+target  0[128,32,224,128] 1[32,32,224,224] 2[80,80,176,176]  | filled: solid 2; ink line 0,1
+taxi  0[16,112,240,112] 1[184,176,224,208] 2[32,176,72,208] 3[64,144,80,144] 4[176,144,192,144] 5[32,56,224,176] 6[96,16,160,56]  | filled: solid 1,2,5,6; ink line 0; cut out, moves on its own 3,4
+tea-bag  0[48,80,160,224] 1[104,16,224,168]  | filled: solid 0,1
+telegram-logo  0[16,32,224,216] 1[80,32,223,135] 2[80,135,124,208]  | filled: solid 0,1,2
+television  0[32,72,224,208] 1[80,24,176,72] 2[176,104,200,128] 3[176,152,200,176] 4[152,72,152,208]  | filled: solid 0,1,2,3; ink line 4
+tennis-ball  0[32,32,224,224] 1[32,32,128,128] 2[128,128,224,224]  | filled: solid 0; cut out, moves on its own 1,2
+tent  0[8,48,136,192] 1[72,48,248,192]  | filled: solid 0,1
+terminal  0[40,64,112,192] 1[120,192,216,192]  | filled: cut out, moves on its own 0,1
+terminal-window  0[80,96,120,160] 1[136,160,176,160] 2[32,48,224,208]  | filled: solid 2; cut out, moves on its own 0,1
+test-tube  0[32,32,232,224] 1[73,128,167,144]  | filled: solid 0,1
+text-a-underline  0[64,32,192,168] 1[83,128,173,128] 2[40,216,216,216]  | filled: cut out, moves on its own 0,1,2
+text-aa  0[16,56,144,192] 1[168,136,232,192] 2[176,104,232,192] 3[35,152,125,152]  | filled: cut out, moves on its own 0,1,2,3
+text-align-center  0[40,64,216,64] 1[64,104,192,104] 2[40,144,216,144] 3[64,184,192,184]  | filled: cut out, moves on its own 0,1,2,3
+text-align-justify  0[40,64,216,64] 1[40,104,216,104] 2[40,144,216,144] 3[40,184,216,184]  | filled: cut out, moves on its own 0,1,2,3
+text-align-left  0[40,64,216,64] 1[40,104,168,104] 2[40,144,216,144] 3[40,184,168,184]  | filled: cut out, moves on its own 0,1,2,3
+text-align-right  0[40,64,216,64] 1[88,104,216,104] 2[40,144,216,144] 3[88,184,216,184]  | filled: cut out, moves on its own 0,1,2,3
+text-b  0[80,48,200,200]  | filled: cut out, moves on its own 0
+text-columns  0[40,64,112,64] 1[40,104,112,104] 2[40,144,112,144] 3[40,184,112,184] 4[144,64,216,64] 5[144,104,216,104] 6[144,144,216,144] 7[144,184,216,184]  | filled: cut out, moves on its own 0,1,2,3,4,5,6,7
+text-h  0[56,56,56,200] 1[56,128,200,128] 2[200,56,200,200]  | filled: cut out, moves on its own 0,1,2
+text-h-five  0[40,56,40,176] 1[40,116,144,116] 2[144,56,144,176] 3[192,112,240,208]  | filled: cut out, moves on its own 0,1,2,3
+text-h-one  0[40,56,40,176] 1[40,116,144,116] 2[144,56,144,176] 3[200,112,224,208]  | filled: cut out, moves on its own 0,1,2,3
+text-h-three  0[40,56,40,176] 1[40,116,144,116] 2[144,56,144,176] 3[192,112,240,208]  | filled: cut out, moves on its own 0,1,2,3
+text-h-two  0[40,56,40,176] 1[40,116,144,116] 2[144,56,144,176] 3[192,112,240,208]  | filled: ink line 0,2; absent 1,3
+text-indent  0[112,128,216,128] 1[112,64,216,64] 2[40,192,216,192] 3[40,56,80,136]  | filled: solid 3; ink line 0,1,2
+text-italic  0[104,56,152,200] 1[64,200,144,200] 2[112,56,192,56]  | filled: cut out, moves on its own 0,1,2
+text-outdent  0[112,128,216,128] 1[112,64,216,64] 2[40,192,216,192] 3[32,56,72,136]  | filled: solid 3; ink line 0,1,2
+text-strikethrough  0[40,128,216,128] 1[75,48,176,96] 2[72,128,184,208]  | filled: cut out, moves on its own 0,1,2
+text-subscript  0[192,112,240,208] 1[40,56,144,176] 2[40,56,144,176]  | filled: cut out, moves on its own 0,1,2
+text-superscript  0[192,48,240,144] 1[40,80,144,200] 2[40,80,144,200]  | filled: cut out, moves on its own 0,1,2
+text-t  0[128,56,128,200] 1[56,56,200,88] 2[96,200,160,200]  | filled: cut out, moves on its own 0,1,2
+text-t-slash  0[48,40,208,216] 1[96,200,160,200] 2[128,128,128,200] 3[128,56,128,80] 4[106,56,200,88] 5[56,56,63,88]  | filled: cut out, moves on its own 0,1,2,3,4,5
+text-underline  0[64,224,192,224] 1[72,56,184,192]  | filled: cut out, moves on its own 0,1
+textbox  0[112,48,112,208] 1[144,72,240,184] 2[16,72,112,184] 3[48,112,80,112] 4[64,112,64,144]  | filled: solid 1,2; ink line 0; cut out, moves on its own 3,4
+thermometer-hot  0[120,48,120,160] 1[96,160,144,208] 2[64,16,176,240] 3[184,72,240,80] 4[184,104,240,112]  | filled: solid 1,2,3,4; ink line 0
+thermometer-simple  0[128,88,128,160] 1[104,160,152,208] 2[72,16,184,240]  | filled: solid 1,2; ink line 0
+threads-logo  0[48,32,200,224]  | filled: cut out, moves on its own 0
+three-d  0[56,80,104,176] 1[136,80,208,176] 2[32,48,224,48] 3[32,208,224,208]  | filled: ink line 2,3; cut out, moves on its own 0,1
+thumbs-down  0[24,48,80,152] 1[80,48,232,232]  | filled: solid 1; ink line 0
+thumbs-up  0[24,104,80,208] 1[80,24,232,208]  | filled: solid 1; ink line 0
+tidal-logo  0[8,56,88,136] 1[88,56,168,136] 2[88,136,168,216] 3[168,56,248,136]  | filled: solid 0,1,2,3
+tiktok-logo  0[32,24,224,224]  | filled: solid 0
+tilde  0[40,104,216,152]  | filled: cut out, moves on its own 0
+tip-jar  0[48,56,208,232] 1[80,24,176,56] 2[112,24,112,56] 3[144,24,144,56] 4[104,112,152,176] 5[128,96,128,112] 6[128,176,128,192]  | filled: solid 0,1; ink line 2,3; cut out, moves on its own 4,5,6
+tipi  0[24,16,232,216] 1[72,128,184,216]  | filled: solid 0,1
+tire  0[152,88,184,168] 1[112,32,216,224] 2[40,32,232,224] 3[40,88,113,116] 4[47,152,121,181]  | filled: solid 2; ink line 1; cut out, moves on its own 3,4; absent 0

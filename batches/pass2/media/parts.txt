@@ -1,0 +1,111 @@
+airplay  0[80,160,176,216] 1[32,48,224,192]  | filled: solid 0,1
+aperture  0[32,32,224,224] 1[128,32,165,135] 2[45,80,152,100] 3[45,93,115,176] 4[91,121,128,224] 5[104,156,211,176] 6[141,80,211,163]  | filled: solid 0; ink line 1,2,3,4,5,6
+article  0[32,48,224,208] 1[80,96,176,96] 2[80,128,176,128] 3[80,160,176,160]  | filled: solid 0; cut out, moves on its own 1,2,3
+article-medium  0[24,56,40,56] 1[120,56,136,56] 2[24,136,48,136] 3[112,136,136,136] 4[168,104,232,104] 5[168,136,232,136] 6[80,168,232,168] 7[80,200,232,200] 8[40,56,120,136]  | filled: cut out, moves on its own 0,1,2,3,4,5,6,7,8
+article-ny-times  0[128,104,232,104] 1[128,136,232,136] 2[80,168,232,168] 3[80,200,232,200] 4[32,56,128,72] 5[64,136,96,136] 6[80,56,80,136]  | filled: cut out, moves on its own 0,1,2,3,4,5,6
+camera  0[32,40,224,208] 1[92,96,164,168]  | filled: solid 0; cut out, moves on its own 1
+camera-plus  0[128,104,128,168] 1[96,136,160,136] 2[32,40,224,208]  | filled: solid 2; cut out, moves on its own 0,1
+camera-rotate  0[32,40,224,208] 1[144,96,168,120] 2[88,144,112,168] 3[104,96,168,120] 4[88,144,152,168]  | filled: solid 0; cut out, moves on its own 1,2,3,4
+camera-slash  0[48,40,208,216] 1[92,104,154,168] 2[94,40,224,186] 3[32,64,201,208]  | filled: solid 2,3; ink line 0,1
+cassette-tape  0[24,56,232,200] 1[64,168,192,200] 2[152,88,200,136] 3[56,88,104,136] 4[80,88,176,88] 5[80,136,176,136]  | filled: solid 0; cut out, moves on its own 2,3,4,5; absent 1
+closed-captioning  0[24,56,232,200] 1[64,96,112,160] 2[144,96,192,160]  | filled: solid 0; cut out, moves on its own 1,2
+copyleft  0[32,32,224,224] 1[96,88,168,168]  | filled: solid 0; cut out, moves on its own 1
+copyright  0[32,32,224,224] 1[88,88,160,168]  | filled: solid 0; cut out, moves on its own 1
+corners-in  0[160,48,208,96] 1[48,160,96,208] 2[160,160,208,208] 3[48,48,96,96]  | filled: solid 0,1,2,3
+corners-out  0[168,48,208,88] 1[48,168,88,208] 2[168,168,208,208] 3[48,48,88,88]  | filled: solid 0,1,2,3
+disc  0[32,32,224,224] 1[96,96,160,160] 2[160,128,224,128] 3[151,60,196,105]  | filled: solid 0; ink line 1; absent 2,3
+ear  0[48,24,208,232] 1[88,64,174,176]  | filled: cut out, moves on its own 0,1
+ear-slash  0[48,40,208,216] 1[87,24,208,104] 2[48,57,160,232] 3[88,88,91,104] 4[115,64,168,120] 5[144,148,169,176]  | filled: solid 1,2,4; absent 0,3,5
+eject  0[40,160,216,200] 1[40,32,216,128]  | filled: solid 1; absent 0
+eject-simple  0[32,200,224,200] 1[32,32,224,152]  | filled: solid 1; ink line 0
+equalizer  0[24,96,72,96] 1[24,128,72,128] 2[24,160,72,160] 3[24,192,72,192] 4[104,128,152,128] 5[104,160,152,160] 6[104,192,152,192] 7[184,96,232,96] 8[184,64,232,64] 9[184,128,232,128] 10[184,160,232,160] 11[184,192,232,192]  | filled: ink line 0,1,2,3,4,5,6,7,8,9,10,11
+faders  0[128,120,128,216] 1[128,40,128,88] 2[200,200,200,216] 3[200,40,200,168] 4[176,168,224,168] 5[56,168,56,216] 6[56,40,56,136] 7[32,136,80,136] 8[104,88,152,88]  | filled: ink line 0,1,2,3,4,5,6,7,8
+faders-horizontal  0[184,80,216,80] 1[40,80,152,80] 2[120,176,216,176] 3[40,176,88,176] 4[152,56,152,104] 5[88,152,88,200]  | filled: ink line 0,1,2,3,4,5
+fast-forward  0[40,64,144,192] 1[144,64,248,192]  | filled: solid 0,1
+fast-forward-circle  0[32,32,224,224] 1[144,92,192,164] 2[80,92,128,164]  | filled: solid 0; cut out, moves on its own 1,2
+film-reel  0[32,32,224,224] 1[128,224,232,224] 2[112,64,144,96] 3[112,160,144,192] 4[160,112,192,144] 5[64,112,96,144]  | filled: solid 0; ink line 1; cut out, moves on its own 2,3,4,5
+film-script  0[48,32,208,224] 1[72,64,96,88] 2[72,168,96,192] 3[72,116,96,140]  | filled: solid 0; cut out, moves on its own 1,2,3
+film-slate  0[40,112,216,208] 1[32,32,208,112] 2[68,65,116,92] 3[127,49,174,77]  | filled: solid 0,1; absent 2,3
+film-strip  0[32,48,224,208] 1[128,48,128,208] 2[32,80,224,80] 3[32,176,224,176] 4[80,48,80,80] 5[176,48,176,80] 6[80,176,80,208] 7[176,176,176,208]  | filled: solid 0; ink line 1,2,3,4,5,6,7
+four-k  0[32,48,224,48] 1[32,208,224,208] 2[144,80,144,176] 3[144,80,200,144] 4[166,118,200,176] 5[40,80,112,176]  | filled: ink line 0,1,5; cut out, moves on its own 2,3,4
+frame-corners  0[160,80,192,112] 1[64,144,96,176] 2[32,48,224,208]  | filled: solid 2; cut out, moves on its own 0,1
+gif  0[136,72,136,184] 1[176,72,232,184] 2[176,128,224,128] 3[32,72,96,184]  | filled: cut out, moves on its own 0,1,2,3
+guitar  0[204,12,244,52] 1[176,56,200,80] 2[16,80,176,240] 3[56,168,88,200] 4[88,120,136,168] 5[112,20,212,120] 6[136,44,236,144]  | filled: solid 2; ink line 0,1,5,6; cut out, moves on its own 3; absent 4
+headphones  0[32,32,224,200]  | filled: ink line 0
+headset  0[136,200,224,240] 1[32,32,224,200]  | filled: solid 0; ink line 1
+high-definition  0[152,80,224,176] 1[120,80,120,176] 2[48,80,48,176] 3[32,48,224,48] 4[32,208,224,208] 5[48,128,120,128]  | filled: solid 0; ink line 1,3,4; cut out, moves on its own 2,5
+image  0[32,48,224,208] 1[144,88,168,112] 2[147,136,224,178] 3[32,112,191,208]  | filled: solid 0; cut out, moves on its own 1; absent 2,3
+image-broken  0[32,48,224,208] 1[138,122,224,208] 2[32,112,137,169]  | filled: solid 0,1; absent 2
+image-square  0[40,40,216,216] 1[80,80,112,112] 2[57,104,216,216]  | filled: solid 1,2; ink line 0
+images  0[64,48,224,176] 1[160,72,184,96] 2[64,88,224,140] 3[32,80,192,208]  | filled: solid 0; ink line 3; cut out, moves on its own 1; absent 2
+images-square  0[72,40,216,184] 1[104,72,136,104] 2[40,72,184,216] 3[97,104,216,184]  | filled: solid 1,3; ink line 0,2
+metronome  0[48,40,208,216] 1[128,80,208,168] 2[60,168,196,168]  | filled: solid 0; ink line 1,2
+microphone  0[88,24,168,168] 1[128,200,128,240] 2[56,128,200,200]  | filled: solid 0,2; ink line 1
+microphone-slash  0[128,200,128,240] 1[48,48,208,224] 2[56,128,172,200] 3[193,128,200,160] 4[88,92,151,168] 5[91,24,168,132]  | filled: solid 2,3,4,5; ink line 0,1
+microphone-stage  0[104,24,232,152] 1[123,43,213,133] 2[96,152,104,160] 3[32,100,157,224]  | filled: solid 0,3; cut out, moves on its own 1,2
+music-note  0[48,144,128,224] 1[128,40,208,184]  | filled: solid 0,1
+music-note-simple  0[48,144,128,224] 1[128,40,208,184]  | filled: solid 0; ink line 1
+music-notes  0[152,136,208,192] 1[24,168,80,224] 2[80,72,208,104] 3[80,24,208,196]  | filled: solid 0,1,3; ink line 2
+music-notes-minus  0[176,48,224,48] 1[152,136,208,192] 2[24,168,80,224] 3[80,42,136,196] 4[208,88,208,164] 5[80,84,160,104]  | filled: solid 1,2,3; ink line 0,4,5
+music-notes-plus  0[200,24,200,72] 1[176,48,224,48] 2[152,136,208,192] 3[24,168,80,224] 4[80,42,136,196] 5[208,112,208,164] 6[80,84,160,104]  | filled: solid 2,3,4; ink line 0,1,5,6
+music-notes-simple  0[152,136,208,192] 1[24,168,80,224] 2[80,24,208,196]  | filled: solid 0,1; ink line 2
+newspaper  0[96,112,176,112] 1[96,144,176,144] 2[32,56,224,200] 3[16,88,32,200]  | filled: solid 2,3; cut out, moves on its own 0,1
+newspaper-clipping  0[32,48,224,216] 1[144,112,192,112] 2[144,144,192,144] 3[64,96,112,160]  | filled: solid 0; cut out, moves on its own 1,2,3
+panorama  0[16,56,240,200] 1[192,96,216,120] 2[16,104,161,186] 3[131,128,237,199]  | filled: solid 0; cut out, moves on its own 1; absent 2,3
+pause  0[152,40,208,216] 1[48,40,104,216]  | filled: solid 0,1
+pause-circle  0[32,32,224,224] 1[104,96,104,160] 2[152,96,152,160]  | filled: solid 0; cut out, moves on its own 1,2
+piano-keys  0[40,40,216,216] 1[96,144,96,216] 2[160,144,160,216] 3[144,40,184,144] 4[72,40,112,144]  | filled: solid 0,3,4; ink line 1,2
+picture-in-picture  0[32,56,224,200] 1[136,128,224,200]  | filled: solid 0; absent 1
+play  0[72,32,232,224]  | filled: solid 0
+play-circle  0[32,32,224,224] 1[108,88,172,168]  | filled: solid 0; cut out, moves on its own 1
+play-pause  0[176,64,176,192] 1[224,64,224,192] 2[32,64,136,192]  | filled: solid 2; ink line 0,1
+playlist  0[40,64,216,64] 1[40,128,160,128] 2[40,192,112,192] 3[152,168,200,216] 4[200,112,240,192]  | filled: cut out, moves on its own 0,1,2,3,4
+queue  0[40,64,216,64] 1[40,128,136,128] 2[40,192,136,192] 3[176,120,240,200]  | filled: cut out, moves on its own 0,1,2,3
+record  0[32,32,224,224] 1[64,64,192,192]  | filled: solid 0,1
+repeat  0[200,40,224,88] 1[32,64,224,128] 2[32,168,56,216] 3[32,128,224,192]  | filled: solid 0,2; ink line 1,3
+repeat-once  0[200,40,224,88] 1[32,64,224,128] 2[32,168,56,216] 3[32,128,224,192] 4[120,104,136,152]  | filled: solid 0,2,4; ink line 1,3
+rewind  0[120,64,224,192] 1[16,64,120,192]  | filled: solid 0,1
+rewind-circle  0[32,32,224,224] 1[64,92,112,164] 2[128,92,176,164]  | filled: solid 0; cut out, moves on its own 1,2
+screencast  0[32,48,224,208] 1[32,192,48,208] 2[32,160,80,208] 3[32,128,112,208]  | filled: solid 0,1,2; ink line 3
+shuffle  0[32,72,232,184] 1[208,48,232,96] 2[208,160,232,208] 3[148,72,232,100] 4[32,156,108,184]  | filled: solid 0,1,2,3,4
+shuffle-angular  0[32,72,232,184] 1[208,48,232,96] 2[208,160,232,208] 3[148,72,232,100] 4[32,156,108,184]  | filled: solid 0,1,2,3,4
+shuffle-simple  0[168,48,208,88] 1[168,168,208,208] 2[48,48,208,208] 3[151,48,208,105] 4[48,151,105,208]  | filled: solid 0,1; ink line 2,3,4
+skip-back  0[56,40,56,216] 1[56,40,200,216]  | filled: solid 1; ink line 0
+skip-back-circle  0[32,32,224,224] 1[96,88,160,168] 2[96,88,96,168]  | filled: solid 0; cut out, moves on its own 1,2
+skip-forward  0[200,40,200,216] 1[56,40,200,216]  | filled: solid 1; ink line 0
+skip-forward-circle  0[32,32,224,224] 1[96,88,160,168] 2[160,88,160,168]  | filled: solid 0; cut out, moves on its own 1,2
+sliders  0[32,112,80,160] 1[104,64,152,112] 2[176,144,224,192] 3[56,40,56,112] 4[200,40,200,144] 5[128,40,128,64] 6[56,160,56,216] 7[200,192,200,216] 8[128,112,128,216]  | filled: solid 0,1,2; ink line 3,4,5,6,7,8
+sliders-horizontal  0[80,56,128,104] 1[144,152,192,200] 2[128,80,216,80] 3[40,80,80,80] 4[192,176,216,176] 5[40,176,144,176]  | filled: solid 0,1; ink line 2,3,4,5
+slideshow  0[56,56,200,200] 1[232,56,232,200] 2[24,56,24,200]  | filled: solid 0; ink line 1,2
+speaker-hifi  0[56,32,200,224] 1[116,64,140,88] 2[96,120,160,184]  | filled: cut out, moves on its own 0,2; absent 1
+speaker-high  0[24,32,152,224] 1[80,88,80,168] 2[192,107,200,149] 3[222,80,240,176]  | filled: solid 0,2,3; ink line 1
+speaker-low  0[24,32,152,224] 1[80,88,80,168] 2[192,107,200,149]  | filled: solid 0,2; ink line 1
+speaker-none  0[24,32,152,224] 1[80,88,80,168]  | filled: solid 0; ink line 1
+speaker-simple-high  0[32,32,160,224] 1[200,104,200,152] 2[232,88,232,168]  | filled: solid 0; ink line 1,2
+speaker-simple-low  0[32,32,160,224] 1[200,104,200,152]  | filled: solid 0; ink line 1
+speaker-simple-none  0[32,32,160,224]  | filled: solid 0
+speaker-simple-slash  0[200,104,200,152] 1[232,88,232,168] 2[56,40,216,216] 3[120,32,160,107] 4[32,88,160,224]  | filled: solid 3,4; ink line 0,1,2
+speaker-simple-x  0[32,32,160,224] 1[200,104,248,152] 2[200,104,248,152]  | filled: solid 0; ink line 1,2
+speaker-slash  0[48,40,208,216] 1[80,88,80,168] 2[192,107,200,149] 3[24,83,152,224] 4[112,32,152,107] 5[222,80,240,176]  | filled: solid 2,3,4,5; ink line 0,1
+speaker-x  0[24,32,152,224] 1[192,104,240,152] 2[192,104,240,152] 3[80,88,80,168]  | filled: solid 0; ink line 1,2,3
+standard-definition  0[144,80,216,176] 1[32,48,224,48] 2[32,208,224,208] 3[48,80,112,176]  | filled: ink line 1,2; cut out, moves on its own 0,3
+stop  0[48,48,208,208]  | filled: solid 0
+stop-circle  0[32,32,224,224] 1[96,96,160,160]  | filled: solid 0; cut out, moves on its own 1
+subtitles  0[24,56,232,200] 1[56,136,72,136] 2[104,136,200,136] 3[56,168,152,168] 4[184,168,200,168]  | filled: solid 0; cut out, moves on its own 1,2,3,4
+subtitles-slash  0[56,136,72,136] 1[48,40,208,216] 2[179,136,200,136] 3[104,136,135,136] 4[56,168,164,168] 5[106,56,232,195] 6[24,56,193,200]  | filled: solid 5,6; ink line 1; cut out, moves on its own 0,2,3,4
+television  0[32,72,224,208] 1[80,24,176,72] 2[176,104,200,128] 3[176,152,200,176] 4[152,72,152,208]  | filled: solid 0,1,2,3; ink line 4
+television-simple  0[32,72,224,208] 1[80,24,176,72]  | filled: solid 0,1
+three-d  0[56,80,104,176] 1[136,80,208,176] 2[32,48,224,48] 3[32,208,224,208]  | filled: ink line 2,3; cut out, moves on its own 0,1
+video-camera  0[24,64,200,192] 1[200,80,248,176]  | filled: solid 0,1
+video-camera-slash  0[200,80,248,176] 1[48,40,208,216] 2[113,64,200,160] 3[24,64,186,192]  | filled: solid 0,3; ink line 1; absent 2
+video-conference  0[32,48,224,208] 1[160,48,160,208] 2[160,128,224,128] 3[180,76,204,100] 4[180,156,204,180] 5[72,96,120,144] 6[64,144,128,168]  | filled: solid 0,3,4; ink line 1,2; cut out, moves on its own 5,6
+vinyl-record  0[32,32,224,224] 1[64,64,128,128] 2[128,128,192,192] 3[104,104,152,152]  | filled: solid 0; cut out, moves on its own 1,2,3
+visor  0[8,64,248,192] 1[80,96,176,96]  | filled: solid 0; cut out, moves on its own 1
+wave-sawtooth  0[24,64,232,192]  | filled: cut out, moves on its own 0
+wave-sine  0[24,64,232,192]  | filled: cut out, moves on its own 0
+wave-square  0[24,72,232,184]  | filled: cut out, moves on its own 0
+wave-triangle  0[24,56,232,200]  | filled: cut out, moves on its own 0
+waveform  0[48,96,48,160] 1[88,32,88,224] 2[128,64,128,192] 3[168,96,168,160] 4[208,80,208,176]  | filled: cut out, moves on its own 0,1,2,3,4
+waveform-slash  0[48,96,48,160] 1[48,40,208,216] 2[88,84,88,224] 3[88,32,88,36] 4[128,128,128,192] 5[128,64,128,80] 6[168,96,168,124] 7[208,80,208,168]  | filled: cut out, moves on its own 0,1,2,3,4,5,6,7
+webcam  0[56,32,200,176] 1[96,72,160,136] 2[128,176,128,208] 3[32,208,224,208]  | filled: solid 0; ink line 2,3; cut out, moves on its own 1
+webcam-slash  0[128,176,128,208] 1[48,40,208,216] 2[56,63,163,176] 3[92,32,200,145] 4[121,72,160,114] 5[32,208,201,208] 6[96,94,135,136]  | filled: solid 2,3; ink line 0,1,5; cut out, moves on its own 6; absent 4

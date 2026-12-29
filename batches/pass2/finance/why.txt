@@ -1,0 +1,39 @@
+bank | columns shrank one by one and it ran to 100%; filled is one mass with slot cut-outs (a white band appeared). Roof lifts, the building settles
+calculator | keys and display blinked (not lights), 5 clauses; four keys are pressed in turn, the body answers
+chart-bar-horizontal | collapsed (54); sinks to 40 and rises with the fill, the mirror of chart-bar
+chart-donut, chart-pie | whole icon spun 360; a nudge of 16 to 18 degrees with a sweep fill
+chart-line | line is drawn from its far end with the tile already there
+chart-line-up, chart-line-down | up dived before it rose and the two were not mirrors; both dart along their own way, fill follows through
+chart-polar | cross-hairs turn 90 in both drawings, ring pops
+chart-scatter | filled jabbed two ways while the outline popped dots; dots pop in reading order in both, plot answers
+empty | slash tilted 42; slash is drawn, the ring closes in a little
+function | both strokes were drawn (the sign vanished); a gap runs along the curve, filled writes it on the tile, the bar swings
+graph | 5 clauses; hub pops, then the four nodes in turn, fill grows out from the hub
+greater-than, less-than, greater-than-or-equal, less-than-or-equal | the pairs were not mirrors (jab 24 against 16, one pinched 72); each darts the way it points and narrows, the bar follows
+infinity | a gap runs once round the loop, ends by 88%
+math-operations | two quarter turns on small signs jumped 2.6% when interrupted, pinch 67; each sign makes its own small move in reading order
+member-of, minus-circle, minus-square | bar collapsed (70 to 74); pinch 38, the set-wide minus
+minus | bar collapsed (74); pinch 38 and a small drop, filled presses the tile in so it shows at 24 px
+not-equals, not-member-of, not-subset-of, not-superset-of | bars slid apart or pinched 64 while filled shook 22; one idea for the four: the slash is drawn, then a firm shake
+number-zero, number-circle-zero, number-square-zero | collapsed (46, 61); a half roll that narrows by 12
+number-one, number-circle-one, number-square-one | crouch, hop, tip of the hat; same in all three, ends by 90%
+number-two, number-circle-two, number-square-two | hops twice, second higher
+number-three, number-circle-three, number-square-three | hops three times
+number-four, number-circle-four, number-square-four | leans back and stamps
+number-five, number-circle-five, number-square-five | the digit was drawn (blank tile in filled); a high five: strike and pop
+number-six, number-circle-six, number-square-six | rolled 44 degrees against its slide; rolls on its bowl the way it travels
+number-seven, number-circle-seven, number-square-seven | kicks from its corner
+number-eight, number-circle-eight, number-square-eight | the two loops swell in turn
+number-nine, number-circle-nine, number-square-nine | swings from its top
+pi | hops, legs swing apart
+plus-circle, plus-square | 4 clauses; quarter turn and pop, the frame answers
+plus-minus | 5 clauses; a quarter turn here jumped 2.5% when interrupted, so the plus rocks 45 and pops, the minus pinches 38
+radical, sigma | the only stroke was drawn (the sign vanished); a gap runs along it, filled writes it on the tile, then a pop
+subset-of, superset-of | curve was drawn and the pair differed; the curve darts the way it opens, the bar follows. Mirrors
+table | lines were drawn (nothing moves in filled, they are fused); a column is dragged wider, a row answers
+tilde | rocks both ways and flattens once
+trend-up, trend-down | whole icon tilted 32 (up dipped first); darts along its way, head pops at the tip, fill follows through
+union, intersection | the cup squeezes: union opens upward, intersection downward
+x | strokes were drawn in outline, filled turned 90; closes in to 74% and springs back (36 left only 39% of the ink)
+x-circle, x-square | counter-turn; closes in and springs back like x, the frame follows
+approximate-equals | the two waves slide past each other and rock, ends by 90%

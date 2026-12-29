@@ -1,0 +1,30 @@
+mailbox: line 1 tilt 32 @160,144 0-74 ; fill 1 slide 0,24 0-74 ; all swing -5 @128,224 43-98
+map-pin-area: 0,1 slide 0,-26 0-57 ; 2 pop -34 @128,184 0-72 ; 0 pop 30 45-95
+map-pin-line: line 1,2 tilt -17 @128,232 0-70 ; line 0 pinch 60 @128,232 0-70 ; fill all jab 0,12 0-72 ; 1 pop 23 39-95
+map-pin-simple-line: line 0,1 tilt 29 @128,216 0-75 ; line 2 pinch 46 0-72 ; line 0,1 swing -8 @128,216 44-100 ; fill 0,1 tilt 14 @128,212 0-75
+medal: all slide 0,-13 0-76 ; 2 swing -14 @128,96 12-94
+medal-military: line 0 swing 31 @128,152 0-100 ; fill 0 swing 16 @128,152 0-100
+messenger-logo: 0 jab 13,-8 0-83 ; 0 pop 14 10-90
+microsoft-outlook-logo: line 5/4 draw 0-95 ; fill 1 jab 18,0 0-83
+microsoft-powerpoint-logo: line 2 tilt -34 @152,128 0-87 ; fill 4 jab 0,-16 0-80
+money: all pinch 80 @128,128 0-62 ; 0 pop 26 48-98
+monitor: 0 pinch 58 @128,120 0-60 ; 0 pinch 34 @128,120 48-98
+mosque: 1,2 dip 45 @128,208 0-85 ; line 0 draw 15-93
+mountains: 0 slide -38,-15 0-94 ; 0 pop 12 26-87
+music-notes-minus: 2 pop 33 @80,196 0-54 ; 1,4 pop -44 @208,120 23-84 ; 0 pinch 66 @176,48 22-82
+network-slash: 3 draw 0-75 ; 4,6 slide 12,8 30-98
+not-equals: line 0 slide -22,0 0-64 ; line 1 slide 22,0 0-64 ; line 2 draw 0-88 ; fill 0,1,2 shake 22,0 0-90
+not-member-of: line 2 pinch 64 @48,128 0-60 ; line 0 draw 10-95 ; fill 0,1,2 strike 20 @128,128 0-90
+not-subset-of: line 1 slide -14,0 0-65 ; line 0 draw 10-95 ; fill 0,1 slide -22,0 0-80
+not-superset-of: line 0,2 slide 14,0 0-65 ; line 1 draw 10-95 ; fill 0,1,2 slide 22,0 0-80
+notepad: 0/1 draw 5-95 ; all swing 9 @128,32 0-90
+number-circle-one: 1 dip 20 @132,176 0-36 ; 1 slide 0,-17 20-90
+number-one: 0 dip 20 @136,208 0-36 ; 0 slide 0,-26 20-92
+number-seven: 0 tilt -24 @168,48 0-85 ; 0 slide 6,0 0-85
+number-square-one: 1 dip 20 @132,176 0-36 ; 1 slide 0,-17 20-94
+ny-times-logo: line 4 draw 0-94 ; fill 0 jab 0,-28 0-80 ; fill 0 pop 45 10-90
+office-chair: 2,3 pinch 64 @128,168 0-54 ; 2,3 pinch 50 @128,168 44-98
+option: 1 slide 0,52 0-88
+orange: all tilt -18 @128,152 0-75 ; all slide -21,0 0-75 ; 1,2 swing 20 @128,72 22-99
+package: all slide 0,-23 0-58 ; all swing 6 @128,232 36-93 ; line 3 draw 5-95
+mouse-middle-click: line 0 dip 44 @128,80 0-51 ; all jab 0,11 0-53 ; line 0 dip 33 @128,80 42-88 ; fill 0 pop 24 @128,112 0-51 ; fill 0 pop 18 @128,112 42-90

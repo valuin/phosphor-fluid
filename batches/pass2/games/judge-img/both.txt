@@ -1,0 +1,9 @@
+hand-deposit: all jab 0,-9 0-72 ; pour up through on 1
+hand-withdraw: all jab 0,9 0-72 ; pour down through on 1
+person-simple: all slide 0,-10 6-70 ; 3 swing 8 @128,108 0-90 ; pour up on 1
+user-circle-dashed: 1/4/2 pop 22 @128,128 0-88 ; pour sweep @128,128 on 1
+crown: all jab 0,12 0-66 ; line 2/0/1 pop 25 30-90 ; fill all squash 6 @128,208 40-90 ; pour down on 1
+golf: 0,1,2 jab 22,-8 0-80 ; 3,4 swing 14 @128,248 30-92 ; pour up-right through on 1
+medal-military: all swing 5 @128,48 0-80 ; 0 swing 9 @128,152 8-92 ; pour down 4-44
+tree-palm: all lean 7 @128,224 0-88 ; 0,1 swing 6 @128,104 8-90 ; 2,3 swing 8 @128,104 14-92 ; pour up 4-50
+pinwheel: 0,1,2,3 turn 360 @120,120 0-88 ; pour sweep @120,120 on 1

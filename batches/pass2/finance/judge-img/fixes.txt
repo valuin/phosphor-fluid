@@ -1,0 +1,13 @@
+bank: all slide 0,-12 0-56 ; all squash 5 @128,216 40-88
+chart-scatter: line 3/2/1/4/6/5 pop 60 0-88 ; all slide 0,-10 20-84 ; pour right 0-36
+empty: line 1 draw 0-66 ; line 0 pop -8 @128,128 30-86 ; fill 0,1 pop -16 @128,128 10-80 ; pour out @128,128 0-36
+function: line 1 flow 1 0-78 ; line 0 swing 16 @128,128 30-90 ; fill 0,1 swing 14 @128,128 0-88 ; pour right 0-36
+infinity: line 0 flow 1 0-88 ; fill 0 swing 10 @128,128 0-88 ; pour right 0-36
+number-circle-eight: 1,2 pop 18 @128,168 0-56 ; 1,2 pop 18 @128,88 28-84 ; pour out @128,128 0-36
+number-eight: 0,1 pop 13 @128,216 0-56 ; 0,1 pop 13 @128,40 28-84 ; pour right 0-36
+number-square-eight: 1,2 pop 18 @128,168 0-56 ; 1,2 pop 18 @128,88 28-84 ; pour right 0-36
+plus: line 0,1 pop 26 @128,128 0-74 ; fill 0,1 pop 36 @128,128 0-74 ; pour right 0-36
+plus-circle: 1,2 pop 38 @128,128 0-68 ; 0 pop 7 @128,128 24-84 ; pour out @128,128 0-36
+plus-minus: 1,2 pop 48 @72,72 0-58 ; 3 pinch 38 @184,184 30-88 ; all slide 0,-8 24-86 ; pour right 0-36
+plus-square: 1,2 pop 38 @128,128 0-68 ; 0 pop 6 @128,128 24-84 ; pour right 0-36
+table: line 3 slide 40,0 0-60 ; line 2 slide 0,-12 10-70 ; fill all slide 0,-9 0-70 ; pour down 4-50

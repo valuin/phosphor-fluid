@@ -1,0 +1,27 @@
+list-numbers  0[104,128,216,128] 1[104,64,216,64] 2[104,192,216,192] 3[40,40,56,104] 4[40,144,72,208]  | filled: cut out, moves on its own 0,1,2,3,4
+list-plus  0[40,64,216,64] 1[40,128,216,128] 2[40,192,144,192] 3[184,192,232,192] 4[208,168,208,216]  | filled: cut out, moves on its own 0,1,2,3,4
+note  0[96,96,160,96] 1[96,128,160,128] 2[96,160,128,160] 3[40,40,216,216] 4[160,160,215,215]  | filled: solid 3; ink line 4; cut out, moves on its own 0,1,2
+note-blank  0[40,40,216,216] 1[160,160,215,215]  | filled: solid 0; ink line 1
+note-pencil  0[96,32,224,160] 1[168,56,200,88] 2[40,40,216,216]  | filled: solid 0; ink line 1,2
+notebook  0[112,112,176,112] 1[112,144,176,144] 2[40,40,216,216] 3[80,40,80,216]  | filled: solid 2; ink line 3; cut out, moves on its own 0,1
+notepad  0[96,128,160,128] 1[96,160,160,160] 2[48,40,208,224] 3[80,24,80,56] 4[128,24,128,56] 5[176,24,176,56]  | filled: solid 2; ink line 3,4,5; cut out, moves on its own 0,1
+paperclip  0[40,32,208,224]  | filled: cut out, moves on its own 0
+paperclip-horizontal  0[16,80,240,176]  | filled: solid 0
+paragraph  0[184,48,184,208] 1[144,48,144,208] 2[40,48,208,160]  | filled: solid 2; ink line 0,1
+presentation  0[32,48,224,184] 1[160,184,192,224] 2[64,184,96,224] 3[128,24,128,48]  | filled: solid 0; ink line 1,2,3
+presentation-chart  0[32,48,224,184] 1[160,184,192,224] 2[64,184,96,224] 3[96,120,96,144] 4[128,104,128,144] 5[160,88,160,144] 6[128,24,128,48]  | filled: solid 0; ink line 1,2,6; cut out, moves on its own 3,4,5
+printer  0[64,40,192,80] 1[64,152,192,216] 2[24,80,232,176] 3[176,104,200,128]  | filled: solid 2; ink line 0,1; cut out, moves on its own 3
+projector-screen  0[48,72,48,184] 1[208,72,208,184] 2[32,40,224,72] 3[128,184,128,216] 4[112,216,144,248] 5[32,184,224,184]  | filled: solid 2,4; ink line 0,1,3,5
+projector-screen-chart  0[48,72,48,184] 1[208,72,208,184] 2[96,128,96,144] 3[128,120,128,144] 4[160,112,160,144] 5[32,40,224,72] 6[128,184,128,216] 7[112,216,144,248] 8[32,184,224,184]  | filled: solid 5,7; ink line 0,1,6,8; cut out, moves on its own 2,3,4
+push-pin  0[40,24,232,216] 1[48,160,96,208]  | filled: solid 0; ink line 1
+push-pin-simple  0[128,176,128,240] 1[64,40,192,40] 2[40,176,216,176] 3[56,40,80,176] 4[176,40,200,176]  | filled: ink line 0,1,2,3,4
+push-pin-simple-slash  0[91,40,192,40] 1[128,176,128,240] 2[48,40,208,216] 3[176,40,196,156] 4[40,176,172,176] 5[56,69,75,176]  | filled: ink line 0,1,2,3,4,5
+push-pin-slash  0[48,160,96,208] 1[48,40,208,216] 2[116,24,232,143] 3[40,80,176,216]  | filled: solid 2,3; ink line 0,1
+sort-ascending  0[48,128,120,128] 1[48,64,184,64] 2[48,192,104,192] 3[144,168,224,208] 4[184,112,184,208]  | filled: cut out, moves on its own 0,1,2,3,4
+sort-descending  0[48,128,120,128] 1[48,64,104,64] 2[48,192,184,192] 3[144,48,224,88] 4[184,48,184,144]  | filled: cut out, moves on its own 0,1,2,3,4
+text-aa  0[16,56,144,192] 1[168,136,232,192] 2[176,104,232,192] 3[35,152,125,152]  | filled: cut out, moves on its own 0,1,2,3
+text-align-center  0[40,64,216,64] 1[64,104,192,104] 2[40,144,216,144] 3[64,184,192,184]  | filled: cut out, moves on its own 0,1,2,3
+text-align-justify  0[40,64,216,64] 1[40,104,216,104] 2[40,144,216,144] 3[40,184,216,184]  | filled: cut out, moves on its own 0,1,2,3
+text-align-left  0[40,64,216,64] 1[40,104,168,104] 2[40,144,216,144] 3[40,184,168,184]  | filled: cut out, moves on its own 0,1,2,3
+text-align-right  0[40,64,216,64] 1[88,104,216,104] 2[40,144,216,144] 3[88,184,216,184]  | filled: cut out, moves on its own 0,1,2,3
+text-b  0[80,48,200,200]  | filled: cut out, moves on its own 0

@@ -1,0 +1,32 @@
+# development: Phosphor's own category. How to write a line: docs/writing-scores.md
+binary: 0,3/2,1 jab 0,-26 0-90 ; pour right 0-36
+brackets-angle: 0 slide 18,0 0-84 ; 1 slide -18,0 0-84 ; pour right 0-36
+brackets-curly: 0 slide 18,0 0-84 ; 1 slide -18,0 0-84 ; pour right 0-36
+brackets-round: 0 slide 18,0 0-84 ; 1 slide -18,0 0-84 ; pour right 0-36
+brackets-square: 0 slide 18,0 0-84 ; 1 slide -18,0 0-84 ; pour right 0-36
+bug: all jab 0,-16 0-78 ; 4 swing 30 @203,171 0-92 ; 5 swing -30 @203,85 0-92 ; 6 swing 30 @53,85 0-92 ; 7 swing -30 @53,171 0-92 ; 0,1 dip 88 40-78 ; pour up on 1
+bug-beetle: all jab 0,-18 0-78 ; 1 swing 29 @200,144 0-92 ; 2 swing 29 @56,144 0-92 ; 3 swing -29 @58,176 0-92 ; 6 swing -29 @198,176 0-92 ; pour up on 1
+bug-droid: 2,3 dip 89 0-44 ; 4 swing 32 @180,52 9-92 ; 5 swing -32 @76,52 9-92 ; all tilt 8 @128,128 16-84 ; pour up on 4
+code: 0 slide 16,0 0-74 ; 1 slide -16,0 0-74 ; 2 tilt 14 @128,128 14-88 ; pour right 0-36
+code-block: 0 slide -8,0 0-70 ; 1 slide 8,0 0-70 ; 2 slide 6,6 14-86 ; pour out @84,64 on 1
+code-simple: 0 slide 18,0 0-84 ; 1 slide -18,0 0-84 ; pour right 0-36
+cpu: 0 pop 36 0-52 ; 4,5,8,9/2,3,6,7 blink 85 14-90 ; pour out @128,128 on 1
+database: 0 slide 0,-14 0-76 ; 0,1 slide 0,-8 0-76 ; 2 dip -8 @128,222 0-76 ; pour up on 1
+git-branch: 4 pop 44 @80,192 0-46 ; line 0 flow 1 10-70 ; 3 pop 44 @200,64 36-92 ; pour out @200,64 on 3
+git-commit: 1 flow 1 0-52 ; 0 pop 24 @128,128 18-74 ; 2 flow 1 40-92 ; pour right on 2
+git-diff: 2,3,4 slide 0,18 0-78 ; 0,1,5 slide 0,-18 10-88
+git-fork: 3 pop 28 @128,192 0-42 ; 1 flow -1 8-52 ; 2,4 pop 32 34-88 ; pour up on 3
+git-merge: 2 pop 34 @208,144 0-42 ; 3 flow 1 6-80 ; 1 pop 34 @80,56 34-84 ; pour out @80,56 on 3
+git-pull-request: 3,4,5 jab -18,0 0-76 ; 1 pop 26 @72,64 30-86 ; pour left through on 1
+graphics-card: all jab 0,14 0-60 ; line 5 turn 360 @176,120 0-90 ; line 7 turn 360 @80,120 0-90 ; pour down on 1
+graphics-card@bold: all jab 0,14 0-60 ; 5 flow 1 0-90 ; 1 flow 1 0-90
+head-circuit: 3 flow 1 0-46 ; 0 pop 34 16-60 ; 4 flow 1 26-72 ; 1 pop 34 44-90 ; 2 pop 5 @128,232 44-90 ; pour down 4-54
+head-circuit@bold: 4 flow 1 0-46 ; 0 pop 26 16-60 ; 3 flow 1 26-72 ; 1 pop 26 44-90 ; 2 pop 5 @128,232 44-90
+magnet: all jab -16,16 0-66 ; all shake 5,5 30-82 ; pour down-left on 1
+magnet-straight: all jab 0,-20 0-66 ; all shake 5,0 30-82 ; pour up on 1
+markdown-logo: 2,3 jab 0,24 0-80
+robot: all tilt 6 @128,216 0-70 ; 4 swing 24 @128,56 0-88 ; 5,6 dip 88 34-72 ; pour down on 1
+terminal: 0 jab 22,0 0-52 ; 1 blink 90 20-58 ; 1 blink 90 56-92 ; pour right 0-36
+terminal-window: 0 jab 20,0 0-52 ; 1 blink 90 20-58 ; 1 blink 90 56-92 ; pour down 0-36
+tree-structure: 0 pop 24 @40,128 0-42 ; 3 flow 1 8-50 ; 1/2 pop 24 30-90 ; pour right 4-58
+webhooks-logo: all tilt 18 @128,136 0-80

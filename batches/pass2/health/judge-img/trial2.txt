@@ -1,0 +1,1 @@
+heartbeat: line 0 draw 0-75 ; all pop 6 @128,128 0-42 ; all pop 12 @128,128 32-84 ; pour out @128,128 on 3

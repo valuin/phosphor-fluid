@@ -1,0 +1,17 @@
+// node tools/scan.mjs [out.json | ''] [scores.txt] : plays every icon the way a pointer passing by does, at 24 px, in outline and filled, and measures
+// peak = most pixels that differ from rest (of 576; below 18 the eye misses it), seen = share of the time more than 6 pixels differ, start = when that begins, spill = ink outside the icon's box, faint = least ink on the way.
+import { writeFileSync } from 'node:fs'; import { pooled, player } from './browser.mjs'; import { compileAll } from './compile.mjs'; import { load, split } from './scores.mjs';
+const [out, file] = process.argv.slice(2), all = load(file ? [file] : []), names = Object.keys(all).filter(n => !n.includes('@')), N = 16;
+const rows = await pooled(names, async (page, part) => {
+  const { icons } = await compileAll(page, split(all, new Set(part))); await page.setContent('<p>'); await page.addScriptTag({ content: player() + ';window.Glyph=Glyph' });
+  return page.evaluate(async ([icons, N]) => { const S = 40, P = 8, names = Object.keys(icons), res = [];
+    for (let at = 0; at < names.length; at += 24) { const set = names.slice(at, at + 24), W = S * (N + 1), H = S * set.length * 2; let body = '';
+      set.forEach((n, r) => ['outline', 'fill'].forEach((look, l) => { const h = document.createElement('span'), y = (r * 2 + l) * S + P, put = k => { const v = h.firstElementChild.cloneNode(true); v.setAttribute('x', k * S + P); v.setAttribute('y', y); v.setAttribute('width', 24); v.setAttribute('height', 24); let s = new XMLSerializer().serializeToString(v); s = s.replace(/(id="|href="#|url\(&quot;#|url\(#)(ag\d+)/g, `$1$2f${k}_`); body += s; };
+        const g = new Glyph(h, icons[n], look); put(0); g.soft = true; g.begin('play'); for (let k = 1; k <= N; k++) { g.paint(g.c.ms * k / (N + 1), 0); put(k); } }));
+      const im = new Image(); im.src = 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}">${body}</svg>`); await im.decode(); const c = new OffscreenCanvas(W, H).getContext('2d', { willReadFrequently: true }); c.drawImage(im, 0, 0); const px = c.getImageData(0, 0, W, H).data;
+      set.forEach((n, r) => ['outline', 'filled'].forEach((look, l) => { const y0 = (r * 2 + l) * S, v = (k, x, y) => px[((y0 + y) * W + k * S + x) * 4 + 3] / 255; let ink = 0; for (let y = 0; y < S; y++) for (let x = 0; x < S; x++) ink += v(0, x, y); let peak = 0, seen = 0, start = 1, spill = 0, faint = 1;
+        for (let k = 1; k <= N; k++) { let d = 0, o = 0, s = 0; for (let y = 0; y < S; y++) for (let x = 0; x < S; x++) { const a = v(k, x, y); d += Math.abs(a - v(0, x, y)); s += a; if (x < P || y < P || x >= P + 24 || y >= P + 24) o += a; } if (d > 6) { seen += 1 / N; start = Math.min(start, k / (N + 1)); } peak = Math.max(peak, d); spill = Math.max(spill, o / ink); faint = Math.min(faint, s / ink); }
+        res.push([n, look, ...[peak, seen, start, spill, faint].map(v => +v.toFixed(3))]); })); }
+    return res; }, [icons, N]); });
+if (out) writeFileSync(out, JSON.stringify(rows)); const say = (t, f) => { for (const l of ['outline', 'filled']) { const v = rows.filter(r => r[1] === l && f(r)); console.log(`${t}, ${l}: ${v.length} of ${rows.length / 2}${v.length ? ' | ' + v.map(r => r[0] + ' ' + Math.round(r[2])).join(', ') : ''}`); } };
+say('too small to see at 24 px (under 18)', r => r[2] < 18); say('too much for a passing pointer (over 150)', r => r[2] > 150);

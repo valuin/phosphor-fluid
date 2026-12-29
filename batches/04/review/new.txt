@@ -1,0 +1,21 @@
+circuitry: line 2 flow -1 0-92 ; line 5 flow 1 0-48 ; line 3 flow -1 26-72 ; line 0/1 pop 42 22-95 ; fill 0 blink 100 0-56 ; fill 1 blink 100 42-98
+clipboard: line 1 dip 55 @128,40 0-68 ; fill 1 pinch 38 0-64 ; all tilt -7 @128,40 24-94
+cloud-moon: line 0 draw 0-92 ; fill 0 slide 14,16 0-90
+cloud-slash: line 0 draw 0-84 ; line 1,2,3 shake 8,0 58-100 ; fill 0 jab 22,24 0-90
+club: all pinch 88 0-72 ; all slide 0,-16 0-72 ; all swing 6 @128,220 58-100
+code-block: line 0 slide -10,0 0-64 ; line 1 slide 10,0 0-64 ; line 2 draw 6-98 ; fill 2 flow 1 0-98
+copy-simple: 0 slide -22,22 0-82 ; 1 slide 11,-11 0-82
+corners-in: 0 jab -16,16 0-87 ; 1 jab 16,-16 0-87 ; 2 jab -16,-16 0-87 ; 3 jab 16,16 0-87
+corners-out: 0 jab 28,-28 0-92 ; 1 jab -28,28 0-92 ; 2 jab 28,28 0-92 ; 3 jab -28,-28 0-92
+couch: line 0,4 dip 24 @128,144 0-66 ; line all squash 5 @128,200 14-76 ; fill all dip 10 @128,200 0-66 ; fill 4 dip 40 @bottom 0-66
+court-basketball: 3/1/2 draw 0-100
+currency-dollar: line 0 dip 91 @128,128 0-79 ; line 1 slide 13,0 10-84 ; fill 0,1 slide 0,-14 0-70 ; fill 0,1 pinch 60 20-98
+currency-dollar-simple: 0 dip 90 @bottom 0-60 ; 1 dip 90 @top 30-90 ; all slide 0,-14 10-85
+currency-eur: line 0/1 draw 0-96 ; fill 0,1 slide -18,0 0-89
+currency-inr: line 2 draw 0-90 ; line 1/0 slide 12,0 45-100 ; fill 0,1,2 slide 0,-17 0-79
+currency-rub: line 0 slide 0,17 0-81 ; line 0 pinch -46 @left 8-85 ; fill 0,1 tilt 16 @96,128 0-86
+database: 0,1 slide 0,-17 0-79 ; 2 dip -18 @128,222 0-79 ; 0 slide 0,-12 12-86 ; 1 dip -12 @128,176 12-86
+desktop: line 2 slide 0,-60 0-92 ; line 0 blink 68 8-53 ; fill 0,2 tilt 9 @128,200 0-90 ; fill 0,2 swing 4 @128,200 60-100
+dna: line 0/3/4/2 draw 0-98 ; fill all pinch 82 0-96
+door-open: line 2,3 slide -38,0 0-94 ; fill all pinch 32 @56,224 0-94
+dot: 0 jab 0,-39 0-83 ; line 0 squash 33 @128,140 60-100 ; fill 0 squash 12 @128,140 60-100

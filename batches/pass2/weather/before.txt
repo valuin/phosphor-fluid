@@ -1,0 +1,74 @@
+# weather: Phosphor's own category. How to write a line: docs/writing-scores.md
+acorn: 1,2 slide 0,-16 0-60 ; 2 swing 24 @128,56 10-100 ; 0 squash 8 @128,240 38-90
+atom: all turn 180 @128,128 ; line 2 pop 50 12-83
+bird: all tilt 12 @104,216 0-66 ; 0 dip 93 19-55 ; 2 tilt 12 @55,216 32-96
+bone: all turn 180 @128,128 0-98 ; all slide 0,-18 0-80
+butterfly: line 1,2 pinch 52 @128,128 0-52 ; line 1,2 pinch 44 @128,128 48-100 ; fill all pinch 52 @128,128 0-52 ; fill all pinch 44 @128,128 48-100 ; all slide 0,-16 10-88 ; all tilt -6 @128,128 10-85
+cactus: 1 lean 9 @136,216
+campfire: 3 lean 12 @128,160 0-55 ; 3 lean -10 @128,160 45-100 ; 3 dip -14 @128,160 10-70 ; 2 lean -16 @128,160 12-65 ; 2 lean 12 @128,160 55-100 ; 2 pop 26 @128,160 18-78
+cat: all tilt 12 @128,224 0-80 ; 1,2 dip 85 15-65 ; 4 pop 22 45-85 ; all slide 0,-8 50-95
+cloud: all slide 13,-17 ; all dip -9 @128,208 12-98
+cloud-fog: 0,1 slide -36,0 0-92 ; 2 slide 42,0 9-100 ; 3 slide -10,0 5-100
+cloud-lightning: 1 blink 100 0-34 ; 1 blink 90 28-62 ; 1 pop 16 @132,160 42-88 ; 0 blink 44 38-68
+cloud-moon: line 0 draw 0-92 ; fill 0 slide 14,16 0-90
+cloud-rain: 0/1 slide 13,-19 0-90 ; 0/1 blink 95 0-66 ; 0/1 slide -8,12 27-100
+cloud-snow: 0,2/1/3,4 slide 9,-17 0-100 ; 0,2/1/3,4 blink 90 0-70 ; 1/2,3/0,4 slide -14,0 19-100
+cloud-snow@bold: 2/0/1 slide 9,-18 0-100 ; 2/0/1 blink 90 0-70 ; 1/2,0 slide -14,0 19-100
+cloud-sun: 2 pop 54 @49,112 0-52 ; 1 pop 54 @57,76 14-66 ; 0 pop 54 @88,57 27-79 ; 3 pop 54 @124,65 41-93 ; 2/1/0/3 blink 68 3-88
+clover: all lean 9 @208,240 ; 0/3/2/1 pop 16 @128,120 8-100
+cow: 4,5 dip 92 8-52 ; 2 pop 40 25-75 ; 3 pop 40 25-75 ; 2 pop 26 60-96 ; 3 pop 26 60-96 ; line 6 swing -10 @178,96 5-80
+cow@bold: 2,3 dip 92 8-52 ; 4 swing -10 @178,96 5-80 ; all tilt 6 @128,192 28-98
+dog: all tilt 16 @128,132 0-94 ; 5,6 dip 90 20-55
+dog@bold: all tilt 16 @128,132 0-94 ; 0,1 dip 90 20-55
+drop: all jab 0,18 0-62 ; all squash 10 @128,224 45-98 ; 1 blink 70 40-90
+drop-simple: 0 dip -8 @128,16 0-38 ; 0 slide 0,14 20-64 ; 0 squash 10 @128,224 48-98
+feather: all swing 12 @128,128 0-100 ; all slide 0,-18 0-78 ; all slide 12,0 20-95
+fire: all lean 10 @128,224 0-52 ; all lean -8 @128,224 44-96 ; all dip -10 @128,224 10-65 ; 0 pop 28 15-78 ; 0 blink 70 15-78
+fire-simple: 0 dip -12 @128,224 0-55 ; 0 lean 11 @128,224 8-58 ; 0 lean -9 @128,224 46-98 ; 0 pinch 8 @128,224 12-62
+fish: all jab 14,-14 0-78 ; all swing 10 @144,112 0-95 ; 0 dip 80 15-55
+fish-simple: all slide 14,-14 0-75 ; all swing -11 @140,116 8-100 ; 0 pop 24 25-75
+flame: all lean 12 @128,224 ; line 1 dip 31 @128,224 5-52 ; line 1 dip -13 @128,224 38-93 ; fill all dip 16 @128,224 6-57 ; fill all dip -7 @128,224 39-95
+flower: 1/6/5/4/3/2 pop 18 @128,128 0-90 ; 0 pop 24 55-100
+flower-lotus: 3 tilt -15 @128,200 0-84 ; 4 tilt 15 @128,200 0-84 ; 1 tilt 12 @128,200 8-93 ; 2 tilt -12 @128,200 8-93 ; 0 dip -10 @128,200 25-96
+flower-tulip: all lean 9 @128,232 ; 1,2 pinch -15 @128,176 12-84 ; 4 dip -21 @128,66 19-95
+hurricane: all turn -360 @128,128 0-100 ; 0 pop 14 @128,128 20-75
+island: 1,2,3,4,5,6 lean 10 @128,192 0-95 ; 2,3,4,5,6 swing 12 @176,72 15-100 ; 7 slide 0,-14 0-80 ; 7 pop 18 10-80
+leaf: all lean 12 @40,216 0-75 ; all swing -8 @40,216 35-100 ; all slide 6,-6 10-70
+log: all slide -8,0 0-48 ; all tilt -6 @128,200 0-48 ; all slide 8,0 44-94 ; all tilt 6 @128,200 44-94
+meteor: all jab -21,21 0-98 ; 4/2/1/3 slide 15,-15 8-75 ; 3/2/1 blink 80 28-95
+moon: 0 swing 18 @128,128 0-100 ; 0 slide 0,-14 0-80 ; 0 blink 45 20-75
+moon-stars: 4 slide -11,9 0-82 ; 2,3 pop 32 @160,48 0-55 ; 0,1 pop 22 @208,96 28-88 ; 0,1 turn 90 @208,96 25-96
+mountains: 0 slide -38,-15 0-94 ; 0 pop 12 26-87
+paw-print: all slide 0,8 0-55 ; 4 squash 9 @128,216 0-60 ; 1 slide -12,-8 10-70 ; 2 slide -6,-14 15-75 ; 3 slide 6,-14 20-80 ; 0 slide 12,-8 25-85
+planet: 1 tilt -16 @128,128 0-80 ; all slide 0,-12 0-75
+plant: all lean 7 @120,224 0-85 ; 1,2 tilt -12 @120,192 15-85 ; all pop 6 @120,224 0-65
+rabbit: 4 swing -16 @96,112 0-88 ; 3 swing 16 @160,112 10-96 ; 2 shake 0,6 15-75 ; 2 pop 20 @128,206 20-70 ; 0,1 dip 85 @128,164 42-78
+rainbow: line 2/1/0 draw 0-100 ; fill all pop -36 @128,184 0-90
+rainbow@bold: line 0/2/1 draw 0-100 ; fill all dip 48 @128,184 0-96
+rainbow-cloud: line 0 slide -16,0 0-88 ; line 1/2/3 draw 5-100 ; fill 0 slide 13,-10 0-91 ; fill 3/2/1 blink 72 0-92
+rainbow-cloud@bold: line 0 slide -16,0 0-88 ; line 3/2/1 draw 5-100 ; fill 0 slide 13,-10 0-91 ; fill 1/2/3 blink 72 0-92
+shooting-star: 0 jab 21,-21 0-90 ; 0 tilt 15 8-83 ; 1/2/3 slide -16,16 7-83 ; 1/2/3 blink 86 10-92
+shooting-star@bold: 0 jab 20,-20 0-90 ; 0 tilt 15 8-83 ; 1/2/3 slide -15,15 7-83 ; 1/2/3 blink 86 10-92
+shrimp: 3 swing 16 @212,80 0-91 ; all jab -17,5 10-83 ; all tilt -11 @128,152 9-91
+snowflake: line all turn 180 @128,128 ; line all slide 0,22 0-92 ; fill 0,1,2,3,4,5,6,7,8 turn 180 @128,128
+sparkle: 0 turn 90 @112,144 0-93 ; 0 pop -19 0-68 ; 1,3/2,4 pop 31 22-100 ; 1,3/2,4 blink 82 7-94
+star-four: 0 turn 90 @128,128 0-85 ; 0 pop 20 @128,128 15-70 ; 0 pop -10 @128,128 65-95
+sun: all turn 90 @128,128 0-100 ; 0,2,3,4,5,6,7,8 pop 10 @128,128 15-75 ; 1 pop 10 @128,128 0-55
+sun-dim: 0,2,3,4,5,6,7,8 blink 80 0-80 ; 0,2,3,4,5,6,7,8 pop -25 @128,128 0-80 ; 1 pop -8 @128,128 10-80 ; 1 blink 35 15-75
+sun-horizon: 2 dip 55 @128,160 0-75 ; 4/3/6/5 blink 85 0-80 ; 4/3/6/5 pop -20 @128,160 0-80 ; 1 pinch 20 @128,200 10-85
+thermometer: 1 dip 85 @bottom 0-70 ; 2 pop 22 35-85 ; 0 pop 30 55-100
+thermometer@bold: 1 dip 85 @bottom 0-70 ; 3 pop 22 35-85 ; 0 pop 30 55-100
+thermometer-cold: 1,2,3,4,5 turn 360 @216,80 0-85 ; 0 dip 65 @120,160 15-85 ; 0,6,7 shake 7,0 25-80
+thermometer-cold@bold: 2,3,4,5,6 turn 360 @212,80 0-85 ; 1 dip 65 @108,160 15-85 ; 0,1,7 shake 7,0 25-80
+thermometer-hot: line 0 dip 70 @120,160 0-65 ; line 1 pop 18 @120,184 25-80 ; fill 0 slide 0,-18 0-70 ; 4/3 slide 0,-14 15-85 ; 4/3 shake 6,0 20-85 ; fill 2 pop 7 @120,184 20-75
+thermometer-hot@bold: 0 dip 70 @108,188 0-65 ; 2 pop 18 @108,188 25-80 ; 4/3 slide 0,-14 15-85 ; 4/3 shake 6,0 20-85 ; fill 1 pop 7 @108,188 20-75
+thermometer-simple: 0 dip -60 @128,176 0-75 ; 1 pop 18 @128,184 0-60
+thermometer-simple@bold: 0 dip -60 @128,188 0-75 ; 2 pop 18 @128,188 0-60
+tornado: line 0/1/2/3/4/5/6 shake 27,0 0-100 ; all lean -10 @128,232 10-96 ; fill all shake 14,0 0-92
+tornado@bold: line 0/1/2/3/4 shake 29,0 0-100 ; all lean -10 @128,220 10-96
+tree: all lean 8 @128,232 ; line 1 tilt 17 @128,152 8-67 ; line 2 tilt -21 @128,128 18-92
+tree-evergreen: 0 swing 10 @128,192 ; 1 lean 3 @128,240 8-95
+umbrella: 1,2 pinch 55 @128,136 0-85 ; 0 slide 0,-10 20-80
+umbrella-simple: 1 pinch 61 @128,136 0-84 ; all slide 0,-12 20-80
+waves: 2/1/0 slide 22,0 0-89 ; 2/1/0 slide -15,0 35-100
+wind: line 1/2/0 flow -1 0-99 ; 1/2/0 slide 16,0 3-89

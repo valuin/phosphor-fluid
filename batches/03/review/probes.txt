@@ -1,0 +1,19 @@
+chalkboard: 2 slide -56,0 5-78
+chalkboard-simple: 2 slide -104,0 5-88
+chalkboard-teacher: 0 slide 24,0 0-80
+caret-down: 0 jab 0,24 0-75
+caret-line-right: 0 jab 26,0 0-72
+caret-double-left: 1 jab -24,0 0-68 ; 0 slide -14,0 10-76
+chart-bar: 0/2/3 dip 80 @bottom 0-88
+chart-bar-horizontal: 1/2/3 pinch 80 @left 0-90
+chart-scatter: 3/2/1/4/6/5 pop 55 0-92 ; 3/2/1/4/6/5 blink 85 0-92
+chart-line-down: 0 draw 0-72 ; 1 jab 14,14 40-95
+calculator: 2/4/3/5 pop -55 0-72 ; 2/4/3/5 blink 75 0-72
+cards: 0 slide -14,12 5-82 ; 0 tilt -10 @112,144 5-82
+camera-slash: 1 pop -35 0-45 ; 1 blink 80 15-65
+chat-slash: 0,1 slide -10,11 4-82 ; 2 slide 10,-11 4-82
+castle-turret: 1 dip 58 @128,224 0-75
+chart-pie: 1,2 turn 360 @128,128 0-88 ; 0 pop 6 @128,128 15-70
+cardholder: 2 slide 0,-18 10-78 ; 1 slide 0,6 0-50
+cell-signal-full: 4/3/2/0/1 dip 75 @bottom 0-88
+calculator@bold: 2/4/3/5 pop -55 0-72 ; 2/4/3/5 blink 75 0-72

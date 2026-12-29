@@ -1,0 +1,10 @@
+// node trial.mjs <out.png> <lines.txt> <modeA,modeB> [size] [frames] [from] [to] [weight]: every line is a row, the same icon may come twice
+import fs from 'fs'; import { browser, player } from '../../../../tools/browser.mjs'; import { compileAll } from '../../../../tools/compile.mjs';
+const [out, file, modes, size = 88, frames = 7, from = .08, to = .72, w = 'regular'] = process.argv.slice(2);
+const rows = fs.readFileSync(file, 'utf8').split('\n').filter(l => /^[a-z0-9-]+: /.test(l)).map(l => { const i = l.indexOf(': '); return [l.slice(0, i), l.slice(i + 2)]; }), seen = {}, rounds = [];
+rows.forEach(r => { const k = seen[r[0]] = (seen[r[0]] ?? -1) + 1; r.push(k); (rounds[k] ??= {})[r[0]] = r[1]; });
+await browser(async page => { const data = []; for (const s of rounds) { const c = await compileAll(page, s, w); if (c.errors.length || c.loose.length) console.log(c.errors.join('\n'), c.loose.join(' ')); data.push(c.icons); }
+ const list = rows.map(([n, , k]) => [n + ' ' + (k + 1), data[k][n]]).filter(r => r[1]), ms = modes.split(',');
+ await page.setViewportSize({ width: 80 + ms.length * (frames * (+size + 3) + 10), height: 10 });
+ await page.setContent(`<style>body{margin:6px;font:10px system-ui}div{display:flex;gap:3px;align-items:center;height:${+size + 5}px}i{width:58px;overflow-wrap:anywhere}span{width:${size}px;height:${size}px;outline:1px solid #eee}b{width:4px}</style>`); await page.addScriptTag({ content: player() + ';window.Glyph=Glyph' });
+ await page.evaluate(([list, ms, frames, from, to]) => { for (const [n, d] of list) { const r = document.createElement('div'); r.innerHTML = `<i>${n}</i>`; document.body.append(r); for (const mode of ms) { for (let i = 0; i < frames; i++) { const h = document.createElement('span'); r.append(h); const g = new Glyph(h, d, mode === 'filled' || mode === 'unselect' ? 'fill' : 'outline'); if (mode === 'select') g.look = 1; if (mode === 'unselect') g.look = 0; g.begin('play'); g.paint((from + i / (frames - 1) * (to - from)) * g.c.ms); } r.append(document.createElement('b')); } } }, [list, ms, +frames, +from, +to]); await page.screenshot({ path: out, fullPage: true }); });

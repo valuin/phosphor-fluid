@@ -1,0 +1,12 @@
+mailbox: line 1 tilt 32 @160,144 0-74 ; line all swing -5 @128,224 43-98 ; fill 1 slide 0,24 0-74 ; fill all swing -5 @128,224 43-98
+map-pin-line: line 1,2 tilt -17 @128,232 0-70 ; line 0 pinch 60 @128,232 0-70 ; 1 pop 23 39-95 ; fill all jab 0,12 0-72
+map-pin-simple-line: line 0,1 tilt 29 @128,216 0-75 ; line 2 pinch 46 0-72 ; line 0,1 swing -8 @128,216 44-100 ; fill 0,1 tilt 14 @128,212 0-75
+map-pin-area: 0,1 slide 0,-26 0-57 ; 2 pop -34 @128,184 0-72
+microsoft-outlook-logo: line 5/4 draw 0-95 ; fill 1 jab 18,0 0-83
+microsoft-powerpoint-logo: line 2 tilt -34 @152,128 0-87 ; fill 4 jab 0,-16 0-80
+mosque: line 0 draw 0-93 ; fill 2/1 blink 100 0-95
+money: all pinch 80 @128,128 0-62 ; 0 pop 26 48-98
+number-circle-one: 1 dip 20 @132,176 0-36 ; 1 slide 0,-17 20-90
+number-square-one: 1 dip 20 @132,176 0-36 ; 1 slide 0,-17 20-94
+numpad: line 0/4/9/8 pop 51 0-98 ; line 0/4/9/8 blink 81 0-98 ; fill 4 slide 30,0 0-60 ; fill 0 slide -40,0 0-60
+oven: 1 slide 0,30 0-60 ; 2 dip 70 0-60

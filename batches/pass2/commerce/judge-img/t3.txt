@@ -1,0 +1,10 @@
+fork-knife: 0,1,3 jab 0,14 0-52 ; 2 slide 0,-14 26-56 ; 2 slide 0,12 50-88
+fork-knife: 0,1,3 jab 0,16 0-60 ; 2 strike 9 @208,224 24-88
+gift: all slide 0,-10 0-56 ; 0,3,4 slide 0,-10 18-84 ; pour up on 1
+gift: 0,3,4 slide 0,-16 0-72 ; 3,4 pop 12 @128,80 0-72 ; all squash 5 @128,208 50-90 ; pour up on 1
+cheers: 3,4,5,7 slide -8,0 0-56 ; 0,1,2,6 slide 8,0 0-56 ; 8,9,10,11 pop 35 40-88 ; pour up wet 20-58
+cheers: line 3,4,5,7 tilt -8 @64,204 0-60 ; line 0,1,2,6 tilt 8 @192,228 0-60 ; fill 0,1,2,3,4,5,6,7 swing 7 @128,228 0-84 ; 8,9,10,11 pop 35 40-88 ; pour up wet 20-58
+lamp: 3 slide 0,14 0-42 ; 3 swing 14 @200,152 36-90 ; 0 pop 8 @128,152 30-84 ; pour out @128,152 14-50
+popcorn: all squash 6 @128,216 0-32 ; 3 slide 0,-14 16-76 ; pour up on 2
+washing-machine: 3,4 turn 360 @128,128 0-88 ; pour sweep @128,128 on 1
+windmill: 0,1 turn 180 @128,96 0-88 ; pour sweep @128,96 on 1

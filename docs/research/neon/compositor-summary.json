@@ -1,0 +1,46 @@
+{
+  "adaptiveLinearSpring": {
+    "maxStopsUsed": 54,
+    "maxApproxErrPct": 9.156
+  },
+  "mountContained1000": {
+    "mountMs": 53.7,
+    "domNodes": 6180
+  },
+  "anim5_htmlClipWaapi": {
+    "setupMs": 4.7,
+    "frames": 45,
+    "scriptMs": 2.89,
+    "recalcStyleMs": 53.42,
+    "layoutMs": 5.47,
+    "taskMs": 139.2,
+    "mainThreadPerFrameMs": 3.093
+  },
+  "anim5_curtainTransformWaapi": {
+    "setupMs": 2.7,
+    "frames": 45,
+    "scriptMs": 3.46,
+    "recalcStyleMs": 50.76,
+    "layoutMs": 5.51,
+    "taskMs": 115.68,
+    "mainThreadPerFrameMs": 2.571
+  },
+  "anim5_multiPartCompositorWaapi": {
+    "setupMs": 4.5,
+    "frames": 45,
+    "scriptMs": 1.59,
+    "recalcStyleMs": 39.91,
+    "layoutMs": 4.72,
+    "taskMs": 95.35,
+    "mainThreadPerFrameMs": 2.119
+  },
+  "anim25_multiPartCompositorWaapi": {
+    "setupMs": 19.4,
+    "frames": 45,
+    "scriptMs": 5.42,
+    "recalcStyleMs": 115.14,
+    "layoutMs": 5.57,
+    "taskMs": 282.76,
+    "mainThreadPerFrameMs": 6.283
+  }
+}

@@ -1,0 +1,2 @@
+mouse-middle-click: all jab 0,11 0-53 ; 0 slide 0,-12 0-51 ; 0 slide 0,-10 42-88
+microphone-slash: line 1 pop 17 @128,136 0-68 ; all shake 6,0 20-73 ; fill 1 draw 0-78

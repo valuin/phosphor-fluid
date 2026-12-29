@@ -1,0 +1,45 @@
+biohazard  0[72,76,184,188] 1[128,112,232,216] 2[24,112,128,216] 3[76,28,180,126]  | filled: solid 0,1,2,3
+detective  0[8,120,248,120] 1[48,152,104,208] 2[152,152,208,208] 3[104,184,152,184] 4[40,48,216,120]  | filled: solid 1,2,4; ink line 0,3
+exclamation-mark  0[112,184,144,216] 1[128,48,128,152]  | filled: cut out, moves on its own 0,1
+fallout-shelter  0[32,32,224,224] 1[96,80,160,128] 2[128,128,192,176] 3[64,128,128,176]  | filled: solid 0; cut out, moves on its own 1,2,3
+fingerprint  0[51,78,88,185] 1[104,128,128,221] 2[96,96,160,223] 3[27,32,224,184] 4[75,160,93,208] 5[120,64,192,160] 6[179,192,184,210]  | filled: solid 3; cut out, moves on its own 0,1,2,4,5; absent 6
+fingerprint-simple  0[158,128,176,219] 1[62,80,164,198] 2[96,32,224,192] 3[23,56,64,168] 4[104,208,111,221] 5[122,128,128,176]  | filled: solid 0,1,2,3,4,5
+fire-extinguisher  0[96,64,176,240] 1[64,168,176,168] 2[136,32,136,64] 3[136,8,216,56] 4[64,32,136,208]  | filled: solid 0,3,4; ink line 1,2
+info  0[32,32,224,224] 1[120,120,136,176] 2[112,72,136,96]  | filled: solid 0; cut out, moves on its own 1,2
+key  0[32,24,232,224] 1[168,64,192,88]  | filled: solid 0; cut out, moves on its own 1
+keyhole  0[32,32,224,224] 1[32,32,224,224] 2[96,80,160,176]  | filled: solid 0,1; ink line 2
+lock  0[40,88,216,216] 1[116,140,140,164] 2[88,16,168,88]  | filled: solid 0; ink line 2; cut out, moves on its own 1
+lock-key  0[108,120,148,160] 1[128,160,128,184] 2[40,88,216,216] 3[88,16,168,88]  | filled: solid 2; ink line 3; cut out, moves on its own 0,1
+lock-key-open  0[40,88,216,216] 1[88,16,168,88] 2[108,120,148,160] 3[128,160,128,184]  | filled: solid 0; ink line 1; cut out, moves on its own 2,3
+lock-laminated  0[40,120,216,120] 1[40,152,216,152] 2[40,184,216,184] 3[40,88,216,216] 4[88,16,168,88]  | filled: solid 3; ink line 4; cut out, moves on its own 0,1,2
+lock-laminated-open  0[40,120,216,120] 1[40,152,216,152] 2[40,184,216,184] 3[40,88,216,216] 4[88,16,168,88]  | filled: solid 3; ink line 4; cut out, moves on its own 0,1,2
+lock-open  0[40,88,216,216] 1[116,140,140,164] 2[88,16,168,88]  | filled: solid 0; ink line 2; cut out, moves on its own 1
+lock-simple  0[40,88,216,216] 1[88,16,168,88]  | filled: solid 0; ink line 1
+lock-simple-open  0[40,88,216,216] 1[88,16,168,88]  | filled: solid 0; ink line 1
+password  0[40,56,40,200] 1[112,96,112,128] 2[82,118,112,128] 3[93,128,112,154] 4[112,128,131,154] 5[112,118,142,128] 6[208,96,208,128] 7[178,118,208,128] 8[189,128,208,154] 9[208,128,227,154] 10[208,118,238,128]  | filled: cut out, moves on its own 0,1,2,3,4,5,6,7,8,9,10
+prohibit  0[60,60,196,196] 1[32,32,224,224]  | filled: solid 1; absent 0
+prohibit-inset  0[96,96,160,160] 1[32,32,224,224]  | filled: solid 1; cut out, moves on its own 0
+question  0[116,168,140,192] 1[96,80,160,144] 2[32,32,224,224]  | filled: solid 2; cut out, moves on its own 0,1
+question-mark  0[72,48,184,160] 1[112,192,144,224]  | filled: cut out, moves on its own 0,1
+radioactive  0[32,48,110,128] 1[146,48,224,128] 2[83,159,173,224] 3[116,116,140,140]  | filled: solid 0,1,2,3
+seal  0[24,24,232,232]  | filled: solid 0
+seal-check  0[24,24,232,232] 1[88,104,168,160]  | filled: solid 0; cut out, moves on its own 1
+seal-percent  0[24,24,232,232] 1[80,80,112,112] 2[144,144,176,176] 3[88,88,168,168]  | filled: solid 0; cut out, moves on its own 1,2,3
+seal-question  0[24,24,232,232] 1[116,168,140,192] 2[96,80,160,144]  | filled: solid 0; cut out, moves on its own 1,2
+seal-warning  0[24,24,232,232] 1[128,80,128,136] 2[116,160,140,184]  | filled: solid 0; cut out, moves on its own 1,2
+security-camera  0[248,144,248,192] 1[53,37,184,168] 2[8,16,224,208] 3[166,142,248,168]  | filled: solid 2,3; ink line 0,1
+shield  0[40,48,216,232]  | filled: solid 0
+shield-check  0[40,48,216,232] 1[88,104,168,160]  | filled: solid 0; cut out, moves on its own 1
+shield-checkered  0[40,48,216,232] 1[128,48,128,232] 2[41,128,215,128]  | filled: solid 0; ink line 1; absent 2
+shield-chevron  0[40,48,216,232] 1[54,120,202,172]  | filled: solid 0,1
+shield-plus  0[96,128,160,128] 1[128,96,128,160] 2[40,48,216,232]  | filled: solid 2; cut out, moves on its own 0,1
+shield-slash  0[48,40,208,216] 1[99,48,216,165] 2[40,48,187,232]  | filled: solid 1,2; ink line 0
+shield-star  0[128,96,128,136] 1[88,120,128,136] 2[104,136,128,168] 3[128,136,152,168] 4[128,120,168,136] 5[40,48,216,232]  | filled: solid 5; cut out, moves on its own 0,1,2,3,4
+shield-warning  0[128,96,128,136] 1[116,160,140,184] 2[40,48,216,232]  | filled: solid 2; cut out, moves on its own 0,1
+siren  0[128,8,128,16] 1[200,32,208,40] 2[48,32,56,40] 3[48,48,208,168] 4[136,80,176,128] 5[32,168,224,208]  | filled: solid 3; ink line 0,1,2,5; cut out, moves on its own 4
+vault  0[192,200,192,224] 1[64,200,64,224] 2[32,48,224,200] 3[136,112,168,144] 4[152,128,224,128] 5[112,88,192,168]  | filled: solid 2,3; ink line 0,1,5; cut out, moves on its own 4
+wall  0[128,56,128,104] 1[80,104,80,152] 2[176,104,176,152] 3[128,152,128,200] 4[32,104,224,104] 5[32,152,224,152] 6[32,56,224,200]  | filled: solid 6; cut out, moves on its own 0,1,2,3; absent 4,5
+warning  0[24,32,232,216] 1[128,104,128,144] 2[116,168,140,192]  | filled: solid 0; cut out, moves on its own 1,2
+warning-circle  0[32,32,224,224] 1[128,80,128,136] 2[116,160,140,184]  | filled: solid 0; cut out, moves on its own 1,2
+warning-diamond  0[128,80,128,136] 1[116,160,140,184] 2[21,21,235,235]  | filled: cut out, moves on its own 0,1; absent 2
+warning-octagon  0[128,80,128,136] 1[32,32,224,224] 2[116,160,140,184]  | filled: solid 1; cut out, moves on its own 0,2

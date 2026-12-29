@@ -1,0 +1,511 @@
+{
+  "totalIcons": 1512,
+  "tierCounts": {
+    "articulated": 1395,
+    "directed-single": 109,
+    "generic-fallback": 8
+  },
+  "verbCounts": {
+    "squish": 293,
+    "draw": 240,
+    "thrust": 192,
+    "ring": 176,
+    "cascade": 130,
+    "spin": 100,
+    "radiate": 75,
+    "plunge": 57,
+    "beat": 53,
+    "flip": 50,
+    "wiggle": 50,
+    "hinge": 47,
+    "slash": 35,
+    "float": 6,
+    "shutter": 4,
+    "tick": 3,
+    "blink": 1
+  },
+  "modeCounts": {
+    "part-wave": 1162,
+    "direct-fill": 73,
+    "bloom-stroke": 277
+  },
+  "roleCounts": {
+    "chassis": 1450,
+    "satellite": 1352,
+    "interior": 965,
+    "lever": 576,
+    "attached-arc": 399,
+    "attached": 347,
+    "bar": 232,
+    "spoke": 219,
+    "wave": 113,
+    "core-lens": 77,
+    "shackle": 44,
+    "slash": 35,
+    "pendulum": 28,
+    "lid": 19,
+    "emitter": 6
+  },
+  "uniqueBehavioralSignatures": 893,
+  "sameCategoryDistinctRate": 98.7,
+  "rigPayloadBytes": {
+    "totalRaw": 222964,
+    "totalGzip": 32530,
+    "perIconRaw": 147.5,
+    "perIconGzip": 21.5
+  },
+  "spotChecks": [
+    {
+      "name": "bell",
+      "verb": "ring",
+      "tier": "articulated",
+      "mode": "part-wave",
+      "anchor": [
+        128,
+        38
+      ],
+      "heading": null,
+      "parts": [
+        "0:pendulum(pendulum@128,192)",
+        "1:chassis(body@127,147)"
+      ]
+    },
+    {
+      "name": "trash",
+      "verb": "hinge",
+      "tier": "articulated",
+      "mode": "part-wave",
+      "anchor": [
+        128,
+        216
+      ],
+      "heading": null,
+      "parts": [
+        "0:lid(hinge@216,56)",
+        "1:interior(follow@104,136)",
+        "2:interior(follow@152,136)",
+        "3:chassis(body@128,195)",
+        "4:lid(hinge@216,56)"
+      ]
+    },
+    {
+      "name": "wifi-high",
+      "verb": "radiate",
+      "tier": "articulated",
+      "mode": "bloom-stroke",
+      "anchor": [
+        128,
+        136
+      ],
+      "heading": null,
+      "parts": [
+        "0:emitter(pulse@128,204)",
+        "1:wave(radiate@128,220)",
+        "2:wave(radiate@128,220)",
+        "3:wave(radiate@128,220)"
+      ]
+    },
+    {
+      "name": "lock-simple",
+      "verb": "plunge",
+      "tier": "articulated",
+      "mode": "part-wave",
+      "anchor": [
+        128,
+        216
+      ],
+      "heading": null,
+      "parts": [
+        "0:chassis(body@124,149)",
+        "1:shackle(slide@128,88)"
+      ]
+    },
+    {
+      "name": "eye",
+      "verb": "blink",
+      "tier": "articulated",
+      "mode": "part-wave",
+      "anchor": [
+        128,
+        128
+      ],
+      "heading": null,
+      "parts": [
+        "0:chassis(body@128,126)",
+        "1:core-lens(iris@129,128)"
+      ]
+    },
+    {
+      "name": "camera",
+      "verb": "shutter",
+      "tier": "articulated",
+      "mode": "part-wave",
+      "anchor": [
+        128,
+        124
+      ],
+      "heading": null,
+      "parts": [
+        "0:chassis(body@129,120)",
+        "1:core-lens(iris@129,132)"
+      ]
+    },
+    {
+      "name": "gear",
+      "verb": "spin",
+      "tier": "articulated",
+      "mode": "part-wave",
+      "anchor": [
+        128,
+        128
+      ],
+      "heading": null,
+      "parts": [
+        "0:core-lens(iris@129,128)",
+        "1:chassis(body@129,127)"
+      ]
+    },
+    {
+      "name": "heart",
+      "verb": "beat",
+      "tier": "directed-single",
+      "mode": "direct-fill",
+      "anchor": [
+        128,
+        136
+      ],
+      "heading": null,
+      "parts": [
+        "0:chassis(body@128,98)"
+      ]
+    },
+    {
+      "name": "star",
+      "verb": "beat",
+      "tier": "directed-single",
+      "mode": "direct-fill",
+      "anchor": [
+        128,
+        124
+      ],
+      "heading": null,
+      "parts": [
+        "0:chassis(body@129,131)"
+      ]
+    },
+    {
+      "name": "bookmark-simple",
+      "verb": "flip",
+      "tier": "directed-single",
+      "mode": "direct-fill",
+      "anchor": [
+        128,
+        224
+      ],
+      "heading": null,
+      "parts": [
+        "0:chassis(body@126,90)"
+      ]
+    },
+    {
+      "name": "folder",
+      "verb": "plunge",
+      "tier": "articulated",
+      "mode": "part-wave",
+      "anchor": [
+        128,
+        208
+      ],
+      "heading": null,
+      "parts": [
+        "0:chassis(body@152,160)",
+        "1:shackle(slide@69,80)"
+      ]
+    },
+    {
+      "name": "paper-plane-tilt",
+      "verb": "thrust",
+      "tier": "articulated",
+      "mode": "part-wave",
+      "anchor": [
+        120,
+        136
+      ],
+      "heading": [
+        0.71,
+        -0.71
+      ],
+      "parts": [
+        "0:lever(hinge@108,148)",
+        "1:chassis(body@127,124)"
+      ]
+    },
+    {
+      "name": "image",
+      "verb": "squish",
+      "tier": "articulated",
+      "mode": "part-wave",
+      "anchor": [
+        128,
+        208
+      ],
+      "heading": null,
+      "parts": [
+        "0:chassis(body@124,125)",
+        "1:interior(follow@156,100)",
+        "2:lever(hinge@224,178)",
+        "3:attached-arc(pivot@112,188)"
+      ]
+    },
+    {
+      "name": "metronome",
+      "verb": "ring",
+      "tier": "articulated",
+      "mode": "part-wave",
+      "anchor": [
+        128,
+        46
+      ],
+      "heading": null,
+      "parts": [
+        "0:chassis(body@127,125)",
+        "1:attached(hinge@179,110)",
+        "2:attached-arc(pivot@128,168)"
+      ]
+    },
+    {
+      "name": "coat-hanger",
+      "verb": "draw",
+      "tier": "directed-single",
+      "mode": "direct-fill",
+      "anchor": [
+        128,
+        116
+      ],
+      "heading": null,
+      "parts": [
+        "0:chassis(body@129,142)"
+      ]
+    },
+    {
+      "name": "lighthouse",
+      "verb": "thrust",
+      "tier": "articulated",
+      "mode": "part-wave",
+      "anchor": [
+        128,
+        120
+      ],
+      "heading": [
+        -0.5,
+        0.86
+      ],
+      "parts": [
+        "0:attached-arc(pivot@128,56)",
+        "1:chassis(body@129,141)",
+        "2:satellite(float@128,100)",
+        "3:attached(hinge@75,112)",
+        "4:attached-arc(pivot@128,168)"
+      ]
+    },
+    {
+      "name": "acorn",
+      "verb": "ring",
+      "tier": "articulated",
+      "mode": "part-wave",
+      "anchor": [
+        128,
+        22
+      ],
+      "heading": null,
+      "parts": [
+        "0:chassis(body@128,169)",
+        "1:attached(hinge@216,112)",
+        "2:satellite(float@138,33)"
+      ]
+    },
+    {
+      "name": "gavel",
+      "verb": "plunge",
+      "tier": "articulated",
+      "mode": "part-wave",
+      "anchor": [
+        139,
+        224
+      ],
+      "heading": null,
+      "parts": [
+        "0:chassis(body@102,63)",
+        "1:satellite(float@190,151)",
+        "2:lever(hinge@146,45)",
+        "3:satellite(float@120,136)",
+        "4:satellite(float@53,203)"
+      ]
+    },
+    {
+      "name": "air-traffic-control",
+      "verb": "ring",
+      "tier": "articulated",
+      "mode": "part-wave",
+      "anchor": [
+        128,
+        30
+      ],
+      "heading": null,
+      "parts": [
+        "0:lever(hinge@128,72)",
+        "1:satellite(float@128,24)",
+        "2:lever(hinge@168,72)",
+        "3:lever(hinge@88,72)",
+        "4:chassis(body@127,116)"
+      ]
+    },
+    {
+      "name": "crane-tower",
+      "verb": "draw",
+      "tier": "articulated",
+      "mode": "part-wave",
+      "anchor": [
+        132,
+        128
+      ],
+      "heading": null,
+      "parts": [
+        "0:attached(hinge@49,216)",
+        "1:satellite(float@132,88)",
+        "2:attached-arc(pivot@76,152)",
+        "3:satellite(float@200,183)",
+        "4:chassis(body@77,101)"
+      ]
+    },
+    {
+      "name": "scales",
+      "verb": "ring",
+      "tier": "articulated",
+      "mode": "part-wave",
+      "anchor": [
+        128,
+        46
+      ],
+      "heading": null,
+      "parts": [
+        "0:satellite(float@128,128)",
+        "1:satellite(float@128,216)",
+        "2:lever(hinge@200,56)",
+        "3:satellite(float@58,170)",
+        "4:chassis(body@202,138)"
+      ]
+    },
+    {
+      "name": "windsock",
+      "missing": true
+    },
+    {
+      "name": "parachute",
+      "verb": "ring",
+      "tier": "articulated",
+      "mode": "part-wave",
+      "anchor": [
+        128,
+        30
+      ],
+      "heading": null,
+      "parts": [
+        "0:chassis(body@133,66)",
+        "1:attached-arc(pivot@128,120)",
+        "2:satellite(float@128,208)",
+        "3:satellite(float@128,224)",
+        "4:attached(hinge@128,24)"
+      ]
+    },
+    {
+      "name": "anchor",
+      "verb": "ring",
+      "tier": "articulated",
+      "mode": "part-wave",
+      "anchor": [
+        128,
+        38
+      ],
+      "heading": null,
+      "parts": [
+        "0:lever(hinge@128,232)",
+        "1:satellite(float@129,56)",
+        "2:satellite(float@128,120)",
+        "3:chassis(body@128,186)"
+      ]
+    },
+    {
+      "name": "compass-rose",
+      "verb": "radiate",
+      "tier": "articulated",
+      "mode": "part-wave",
+      "anchor": [
+        128,
+        128
+      ],
+      "heading": null,
+      "parts": [
+        "0:attached(hinge@152,104)",
+        "1:attached(hinge@152,152)",
+        "2:chassis(body@196,128)",
+        "3:interior(follow@60,128)",
+        "4:wave(radiate@128,128)",
+        "5:wave(radiate@128,128)",
+        "6:wave(radiate@128,128)",
+        "7:wave(radiate@128,128)"
+      ]
+    },
+    {
+      "name": "cactus",
+      "verb": "draw",
+      "tier": "articulated",
+      "mode": "part-wave",
+      "anchor": [
+        128,
+        120
+      ],
+      "heading": null,
+      "parts": [
+        "0:attached(hinge@97,216)",
+        "1:chassis(body@128,95)"
+      ]
+    },
+    {
+      "name": "windmill",
+      "verb": "spin",
+      "tier": "articulated",
+      "mode": "part-wave",
+      "anchor": [
+        128,
+        124
+      ],
+      "heading": null,
+      "parts": [
+        "0:satellite(float@128,96)",
+        "1:attached(hinge@85,174)",
+        "2:attached(hinge@80,232)",
+        "3:satellite(float@171,198)",
+        "4:chassis(body@85,196)"
+      ]
+    },
+    {
+      "name": "binoculars",
+      "verb": "plunge",
+      "tier": "articulated",
+      "mode": "part-wave",
+      "anchor": [
+        128,
+        208
+      ],
+      "heading": null,
+      "parts": [
+        "0:satellite(float@128,88)",
+        "1:shackle(slide@176,168)",
+        "2:satellite(float@80,76)",
+        "3:satellite(float@65,168)",
+        "4:chassis(body@193,168)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+git-branch: 4 pop 34 @80,192 0-42 ; 0 flow 1 10-70 ; 3 pop 34 @200,64 40-92 ; pour out @200,64 on 3
+git-merge: 2 pop 34 @208,144 0-42 ; 3 flow 1 6-80 ; 1 pop 34 @80,56 34-84 ; pour out @80,56 on 3
+graphics-card: all jab 0,14 0-60 ; line 5 turn 360 @176,120 0-90 ; line 7 turn 360 @80,120 0-90 ; pour down on 1
+webhooks-logo: all tilt 18 @128,136 0-80

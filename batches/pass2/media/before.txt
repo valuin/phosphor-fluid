@@ -1,0 +1,120 @@
+# media: Phosphor's own category. How to write a line: docs/writing-scores.md
+airplay: line 0 jab 0,-18 0-65 ; line 0 pop 14 @128,188 10-60 ; line 1 pop 8 @128,120 30-90 ; fill 0 jab 0,-16 0-65 ; fill 1 slide 0,-16 17-75 ; 1 blink 45 30-75
+aperture: line 1,2,3,4,5,6 tilt 36 @128,128 0-75 ; line all pop 6 @128,128 45-90 ; fill all tilt 45 @128,128 0-75 ; fill all pop -8 @128,128 0-55 ; fill all pop 6 @128,128 50-95
+article: 1/2/3 draw 0-95
+article-medium: 0,1,2,3,8 slide 0,-12 0-53 ; 4/5/6/7 draw 11-100
+article-ny-times: 4,5,6 slide 0,12 0-53 ; 0/1/2/3 draw 12-100
+article-ny-times@bold: 4,5,6 slide 0,12 0-53 ; 0/1/2/3 draw 12-100
+camera: 1 pop -60 @128,132 0-58 ; 1 pop 18 @128,132 54-92 ; all tilt -5 @128,208 10-52
+camera-plus: 0,1 turn 90 @128,136 0-85 ; 0,1 pop 28 @128,136 0-75
+camera-rotate: 1,2,3,4 turn 180 @128,132 10-92 ; 0 tilt 7 @128,132 10-80
+camera-slash: line 1 blink 90 10-65 ; all jab 13,14 0-76 ; all shake 6,0 40-88
+cassette-tape: all slide 0,12 0-36 ; line 4,5 flow 1 12-100 ; fill 2,3,4,5 slide 12,0 16-90
+closed-captioning: 1/2 slide 0,-16 0-90 ; 1/2 blink 78 0-80
+copyleft: line 1 draw 0-87 ; line 1 slide -12,0 34-94 ; fill all turn -360 @128,128 0-95
+copyright: line 1 draw 0-87 ; line 1 slide 12,0 34-94 ; fill all turn 360 @128,128 0-95
+corners-in: 0 jab -16,16 0-87 ; 1 jab 16,-16 0-87 ; 2 jab -16,-16 0-87 ; 3 jab 16,16 0-87
+corners-out: 0 jab 28,-28 0-92 ; 1 jab -28,28 0-92 ; 2 jab 28,28 0-92 ; 3 jab -28,-28 0-92
+disc: all turn 360 @128,128
+ear: all tilt -9 @128,180 0-80 ; 1 pop 14 20-75 ; 1 shake 5,0 30-85
+ear-slash: 0 blink 86 0-68 ; all jab 14,15 0-74
+eject: 1 jab 0,-26 0-78 ; 1 pop 10 @128,128 15-70 ; 0 slide 0,8 8-62
+eject-simple: 1 slide 0,-24 0-68 ; 0 slide 0,12 0-48
+equalizer: 0,1,2,3 dip 45 @48,192 0-62 ; 4,5,6 dip -40 @128,192 12-78 ; 7,8,9,10,11 dip 52 @208,192 26-95 ; 0,8 blink 60 0-55 ; 4 blink 60 20-75
+equalizer@bold: 0,1,2 dip 45 @48,188 0-62 ; 3,4 dip -40 @128,188 12-78 ; 5,6,7,8 dip 52 @208,188 26-95 ; 0,5 blink 60 0-55 ; 3 blink 60 20-75
+faders: line 7 slide 0,24 0-70 ; line 6 dip -25 @56,40 0-70 ; line 5 dip 50 @56,216 0-70 ; line 8 slide 0,24 15-85 ; line 1 dip -50 @128,40 15-85 ; line 0 dip 25 @128,216 15-85 ; line 4 slide 0,-16 28-96 ; line 3 dip 12 @200,40 28-96 ; line 2 dip -100 @200,216 28-96 ; fill 6,7 dip -22 @56,40 0-70 ; fill 5 dip 46 @56,216 0-70 ; fill 8,1 dip -36 @128,40 15-85 ; fill 0 dip 20 @128,216 15-85 ; fill 3,4 dip 15 @200,40 28-96 ; fill 2 dip -92 @200,216 28-96
+faders-horizontal: line 4 slide -32,0 0-78 ; line 1 pinch 29 @40,80 0-78 ; line 0 pinch -100 @216,80 0-78 ; line 5 slide 32,0 18-96 ; line 3 pinch -67 @40,176 18-96 ; line 2 pinch 33 @216,176 18-96 ; fill all lean -12 @128,128 0-90 ; fill 0 pinch -56 @216,80 0-75 ; fill 2 pinch 25 @216,176 16-92
+fast-forward: all slide -18,0 0-54 ; all jab 12,0 24-84 ; 0/1 blink 65 0-76
+fast-forward-circle: 1,2 jab 14,0 0-65 ; 1,2 jab 14,0 36-98 ; all jab 16,0 12-78
+film-reel: 2,3,4,5 turn 180 @128,128 0-100 ; 1 pinch -12 @128,224 10-80
+film-script: all pinch 18 @48,128 0-68 ; all tilt -4 @48,128 0-68 ; 1/3/2 pop 28 10-85
+film-slate: 1,2,3 strike 15 @40,112 0-76 ; all slide 0,9 35-82
+film-strip: line 1,4,5,6,7 slide -27,0 0-50 ; line 1,4,5,6,7 slide -27,0 46-96 ; fill all jab -23,0 0-46 ; fill all jab -23,0 48-94
+four-k: line 0 slide 0,-17 0-79 ; line 1 slide 0,17 0-79 ; line 5/2,3,4 pop 15 10-89 ; fill all pop 14 @128,128 0-89 ; fill 2,3,4 pop 12 @172,128 18-79
+frame-corners: 0 slide -32,24 0-74 ; 1 slide 32,-24 0-74 ; 0,1 pop 12 @128,128 38-92
+gif: 3/0/1,2 slide 0,-21 0-94 ; 3/0/1,2 blink 55 6-92
+guitar: all strike -9 @132,132 0-72 ; 3 shake 6,-6 29-84 ; 4 pop 25 32-65 ; 4 pop 16 58-96
+headphones: 0 pinch -10 @128,48 0-42 ; 0 pop 7 @128,128 0-42 ; 0 pinch -8 @128,48 45-85 ; 0 pop 6 @128,128 45-85 ; 0 swing 7 @128,48 15-100
+headset: 0 tilt 22 @224,200 0-58 ; all swing 7 @128,48 25-100
+high-definition: line 3 slide 0,-14 0-55 ; line 4 slide 0,14 0-55 ; line 1,2,5 pop 18 @84,128 18-68 ; line 0 pop 18 @188,128 34-84 ; fill 1,2,5 pop 18 @84,128 0-55 ; fill 0 pop 14 @224,128 32-90
+image: line 3 draw 0-68 ; line 2 draw 22-82 ; 1 slide 0,-18 10-85 ; 1 pop 38 15-80
+image-broken: 1 slide 10,12 0-72 ; 1 tilt 9 @184,168 0-72 ; 0,2 tilt -5 @96,112 0-68 ; all shake 5,0 40-78
+image-square: line 2 draw 0-70 ; 1 slide 0,-16 10-82 ; 1 pop 30 15-80
+images: line 0,1,2 slide 8,-10 0-72 ; line 0,1,2 tilt 6 @144,112 0-72 ; line 3 slide -8,10 0-72 ; line 3 tilt -6 @112,144 0-72 ; fill 3 slide -10,10 0-72 ; 1 pop 30 20-75
+images@bold: 0,1,3 slide 8,-10 0-72 ; 0,1,3 tilt 6 @144,112 0-72 ; 2 slide -8,10 0-72 ; 2 tilt -6 @112,144 0-72 ; 0 pop 30 20-75
+images-square: line 0,1,3 slide 8,-10 0-70 ; line 0,1,3 tilt 5 @144,112 0-70 ; line 2 slide -8,10 0-70 ; line 2 tilt -5 @112,144 0-70 ; fill 2 slide -10,10 0-70 ; 1 pop 28 20-75
+metronome: 1 tilt -84 @128,168 0-55 ; 1 tilt -84 @128,168 45-100
+microphone: 0 tilt -16 @128,128 0-84 ; 0 shake 4,0 17-75
+microphone-slash: 1 pop 17 @128,136 0-68 ; all shake 6,0 20-73
+microphone-stage: all tilt -28 @80,176 0-78 ; 2 slide 10,-10 12-63 ; all shake 3,-3 32-85
+microphone-stage@bold: all tilt -28 @80,176 0-78 ; all shake 3,-3 32-85
+music-note: all tilt -13 @88,184 0-68 ; 0 pop 31 @128,184 0-54 ; 0 pop 17 @128,184 46-89
+music-note-simple: all slide 0,-24 0-65 ; all swing 12 @88,184 4-94 ; 0 pop 23 @128,184 42-89
+music-notes: 1 pop 35 @80,196 0-47 ; 0 pop 40 @208,164 26-77 ; 1 pop 21 @80,196 55-95 ; all tilt -6 @80,196 10-75
+music-notes-minus: 2 pop 33 @80,196 0-54 ; 1,4 pop -44 @208,120 23-84 ; 0 pinch 66 @176,48 22-82
+music-notes-plus: 3 pop 29 @80,196 0-53 ; 2 pop 30 @208,164 24-77 ; 0,1 pop 25 @200,48 35-91 ; 0,1 slide 6,-6 35-91
+music-notes-simple: all tilt 11 @180,164 0-58 ; 1 pop 30 @80,196 0-52 ; all tilt -10 @52,196 36-95 ; 0 pop 32 @208,164 37-90
+newspaper: all tilt -7 @128,200 0-68 ; 0/1 draw 8-97
+newspaper-clipping: 3 pop 23 @88,128 0-55 ; 1/2 pinch 78 @144,128 14-96
+panorama: 1 slide -66,-12 0-90 ; 1 pop 45 10-80
+pause: 1 slide 12,0 0-55 ; 0 slide -12,0 0-55 ; all pop 6 @128,128 45-90
+pause-circle: 0 pop -10 @128,128 0-48 ; 1 slide 10,0 10-65 ; 2 slide -10,0 10-65
+piano-keys: 4 dip -32 @92,32 0-40 ; line 4 blink 70 0-40 ; 3 dip -32 @164,32 24-64 ; line 3 blink 70 24-64 ; 4 dip -32 @92,32 50-96 ; line 4 blink 70 50-96
+piano-keys@bold: 3,4 dip -16 @128,40 0-46 ; 3,4 blink 65 0-46 ; 3,4 dip -16 @128,40 46-94 ; 3,4 blink 65 46-94
+picture-in-picture: line 1 pop -50 @224,200 0-60 ; line 1 pop 16 @224,200 48-95 ; fill all pop -46 @224,200 0-85
+play: 0 jab 22,0 0-72 ; 0 pop 10 @128,128 15-75
+play-circle: 0 pop -7 @128,128 0-48 ; 1 jab 18,0 12-80 ; 1 pop 18 @136,128 20-75
+play-pause: 2 jab 16,0 0-52 ; 2 pop 10 @84,128 0-50 ; 0 slide 8,0 45-95 ; 1 slide -8,0 45-95 ; 0,1 pop 8 @200,128 45-95
+playlist: 0/1/2 slide 12,0 0-72 ; 3,4 slide 0,-16 15-68 ; 3,4 swing 12 @176,192 20-95
+queue: 0/1/2 slide 12,0 0-68 ; 3 jab 12,0 22-88 ; 3 pop 16 @208,160 22-75
+record: line 1 pop -31 0-54 ; line 0 pop 11 17-73 ; line 1 pop 12 45-96 ; fill 0 pop -12 0-50 ; fill 0 pop 11 32-92
+repeat: 0,1 slide 10,0 0-35 ; 2,3 slide -10,0 0-35 ; all turn 180 @128,128 15-100
+repeat-once: 0,1,2,3 turn 180 @128,128 0-91 ; 4 pop 33 47-98
+rewind: all jab -14,0 0-57 ; line 0 slide 20,0 0-66 ; all jab -12,0 44-97
+rewind-circle: 1,2 jab -14,0 0-57 ; 1,2 jab -14,0 43-100 ; line 2 blink 68 18-83
+rewind-circle@bold: line 1,2 jab -14,0 0-57 ; line 1,2 jab -14,0 43-100 ; fill all jab -15,0 0-57 ; fill all jab -13,0 43-100
+screencast: 1/2/3 pop 23 @32,208 0-86 ; 1/2/3 blink 72 8-88 ; line 0 flow 1 27-100
+screencast@bold: 1/2/3 pop 19 @36,204 0-86 ; 1/2/3 blink 72 8-88 ; line 0 flow 1 27-100
+shuffle: 0,2 jab 16,0 0-74 ; 4,3,1 jab 16,0 22-96 ; line 2 pop 29 @232,184 18-68 ; line 1 pop 29 @232,72 42-96
+shuffle-angular: 1,3,4 jab 16,0 0-73 ; 0,2 jab 16,0 24-99 ; line 1 pop 32 @232,72 17-65 ; line 2 pop 32 @232,184 41-95
+shuffle-simple: 2,1 jab 17,17 0-71 ; 4,3,0 jab 17,-17 24-96 ; line 1 pop 26 @208,208 21-78 ; line 0 pop 26 @208,48 47-100
+skip-back: line 1 slide 26,0 0-64 ; all jab -24,0 13-86
+skip-back-circle: line 1 slide 16,0 0-62 ; 1,2 jab -17,0 22-88
+skip-forward: line 1 slide -26,0 0-64 ; all jab 24,0 13-86
+skip-forward-circle: line 1 slide -16,0 0-62 ; 1,2 jab 17,0 22-88
+sliders: 0 slide 0,-34 0-76 ; 3 dip 39 @56,32 0-76 ; 6 dip -47 @56,224 0-76 ; 1 slide 0,22 12-88 ; 5 dip -55 @128,32 12-88 ; 8 dip 18 @128,224 12-88 ; 2 slide 0,-22 24-100 ; 4 dip 18 @200,32 24-100 ; 7 dip -55 @200,224 24-100
+sliders-horizontal: 0 slide 32,0 0-78 ; 3 pinch -57 @32,80 0-78 ; 2 pinch 31 @224,80 0-78 ; 1 slide -20,0 18-96 ; 4 pinch -50 @224,176 18-96 ; 5 pinch 17 @32,176 18-96
+slideshow: 0 pinch 26 @left 0-80 ; 1 slide -40,0 0-80 ; 1 pinch -15 0-80 ; 2 blink 78 14-86
+speaker-hifi: 2 pop 32 0-45 ; 1 pop 34 12-50 ; 2 pop 24 45-92 ; all shake 5,0 10-48
+speaker-high: 0,1 jab 10,0 0-50 ; 2/3 slide 14,0 12-85 ; 2/3 pop 24 12-85 ; 2/3 blink 60 25-95
+speaker-low: 0,1 jab 6,0 0-45 ; 2 slide 10,0 14-82 ; 2 pop 18 14-82 ; 2 blink 55 28-92
+speaker-none: 0,1 tilt 18 @56,168 0-75 ; 0,1 slide 0,10 5-75 ; 0,1 squash 6 @80,224 60-95
+speaker-simple-high: 0 jab 10,0 0-50 ; 1/2 slide 14,0 12-85 ; 1/2 pop 24 12-85 ; 1/2 blink 60 25-95
+speaker-simple-low: 0 jab 6,0 0-45 ; 1 slide 10,0 14-82 ; 1 pop 18 14-82 ; 1 blink 55 28-92
+speaker-simple-none: 0 tilt 18 @56,168 0-75 ; 0 slide 0,10 5-75 ; 0 squash 6 @80,224 60-95
+speaker-simple-slash: 0/1 slide 8,0 0-35 ; 2 draw 15-75 ; 0,1 blink 85 30-85 ; 0,1 dip 60 30-85 ; all shake 8,0 45-90
+speaker-simple-x: 1/2 draw 0-55 ; 1,2 pop 20 @224,128 35-80 ; 0 jab -10,0 20-70 ; all shake 6,0 45-90
+speaker-slash: 2/5 slide 8,0 0-35 ; 0 draw 15-75 ; 2,5 blink 85 30-85 ; 2,5 pop -30 30-85 ; all shake 8,0 45-90
+speaker-x: 1/2 draw 0-55 ; 1,2 pop 20 @216,128 35-80 ; 0,3 jab -10,0 20-70 ; all shake 6,0 45-90
+standard-definition: line 1,2 draw 0-55 ; line 3/0 pop 14 15-85 ; line 3/0 blink 45 15-75 ; fill all dip 60 @128,128 0-60 ; fill all pop 6 @128,128 50-95
+stop: 0 slide 20,0 0-90 ; 0 tilt 10 @208,208 18-66
+stop-circle: 1 pop -24 @128,128 0-50 ; 0 pop -6 @128,128 8-55 ; 1 pop 10 @128,128 50-88
+subtitles: 1/2/3/4 draw 0-90 ; 1/2/3/4 pop 16 15-95 ; 0 pop 5 @128,128 0-45
+subtitles-slash: 1 draw 0-65 ; 0,2,3,4 blink 85 20-85 ; all shake 8,0 38-88
+television: 2 pop 32 @188,116 0-38 ; 1 swing 24 @128,72 8-95 ; 0 blink 55 20-58 ; 3 pop 26 @188,164 42-78 ; 0 pop 5 @128,140 55-95
+television-simple: 1 swing 24 @128,72 0-85 ; 0 blink 70 10-55 ; 0 blink 50 55-80 ; 0 pop 6 @128,72 65-100
+three-d: line 0,1 pinch 24 @128,128 0-65 ; line 0/1 pop 16 15-85 ; line 2,3 draw 0-55 ; fill all pinch 45 @128,128 0-75
+video-camera: 1 pinch 59 @200,128 0-78 ; all tilt -8 @80,144 15-87
+video-camera-slash: 1 pop 12 @128,128 0-61 ; 0 pinch 53 @200,128 12-82 ; all tilt 7 @128,128 14-83
+video-conference: 3 pop 45 0-49 ; 4 pop 45 17-68 ; 5,6 pop 26 @96,168 35-95
+video-conference@bold: line 5 pop 37 0-49 ; line 6 pop 37 17-68 ; line 0,1 pop 18 @64,168 35-95
+vinyl-record: 1,2 turn 360 @128,128 0-100 ; 3 pop 16 @128,128 20-70 ; 0 pop 5 @128,128 25-75
+visor: all tilt 12 @32,96 0-84 ; 1 slide 24,0 6-66 ; 1 pinch 36 @176,96 10-75
+wave-sawtooth: 0 draw 0-78 ; 0 slide 14,0 62-98
+wave-sine: 0 flow 1 0-98
+wave-square: 0 flow -1 0-98
+wave-triangle: 0 draw 0-78 ; 0 slide 0,-14 58-98
+waveform: 0/3 dip -76 0-62 ; 1/2/4 dip 68 3-89 ; 0/3 dip -55 43-99
+waveform-slash: 0/2/4/5/6/7 dip 72 0-90 ; 1 pop 11 @128,128 20-75
+webcam: 1 slide 19,0 0-55 ; 1 slide -19,0 39-97 ; 1 pop -33 24-80
+webcam-slash: 4,6 pop -42 @128,104 0-68 ; 1 pop 14 @128,128 16-80

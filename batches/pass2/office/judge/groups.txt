@@ -1,0 +1,19 @@
+archive box-arrow-down box-arrow-up briefcase briefcase-metal cards cards-three
+clipboard clipboard-text copy copy-simple files folders cursor-text
+file file-text file-dashed file-archive file-arrow-down file-arrow-up file-cloud
+file-plus file-minus file-x file-lock file-magnifying-glass file-code file-image
+file-audio file-video file-c file-c-sharp file-cpp file-css file-csv
+file-doc file-html file-ini file-jpg file-js file-jsx file-md
+file-pdf file-png file-ppt file-py file-rs file-sql file-svg
+file-ts file-tsx file-txt file-vue file-xls file-zip floppy-disk
+floppy-disk-back folder folder-open folder-simple folder-dashed folder-simple-dashed folder-lock
+folder-simple-lock folder-minus folder-simple-minus folder-plus folder-simple-plus folder-star folder-simple-star
+folder-user folder-simple-user funnel funnel-simple funnel-simple-x funnel-x kanban
+list list-bullets list-checks list-dashes list-numbers list-plus note
+note-blank note-pencil notebook notepad paperclip paperclip-horizontal paragraph
+presentation presentation-chart printer projector-screen projector-screen-chart push-pin push-pin-simple
+push-pin-simple-slash push-pin-slash sort-ascending sort-descending text-aa text-b text-italic
+text-align-center text-align-justify text-align-left text-align-right text-columns text-indent text-outdent
+text-h text-h-one text-h-two text-h-three text-h-four text-h-five text-h-six
+text-strikethrough text-subscript text-superscript text-t text-t-slash text-underline textbox
+trash trash-simple tray tray-arrow-down tray-arrow-up

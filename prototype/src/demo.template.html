@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Animated Phosphor prototype</title>
+<!-- Icon geometry: Phosphor Icons, MIT License, Copyright (c) 2023 Phosphor Icons -->
+<style>
+:root{color-scheme:light dark;--fg:var(--foreground,light-dark(#1c1c1f,#f3f3f5));--mut:var(--muted-foreground,light-dark(#6b6b74,#a0a0aa));--line:var(--border,light-dark(#e2e2e7,#34343b));--hov:var(--muted,light-dark(#f2f2f5,#26262b))}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 var(--font-sans,system-ui);color:var(--fg)}
+h2{font-size:14px;font-weight:600;margin:32px 0 2px}p{margin:0 0 12px;color:var(--mut)}
+.hero{display:grid;grid-template-columns:200px 1fr;gap:32px;align-items:center}
+.hero svg{width:100%;height:auto;display:block}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;padding:3px;gap:2px}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;border-radius:8px}
+.seg button{padding:7px 14px;color:var(--mut)}.seg [aria-pressed=true]{background:var(--hov);color:var(--fg)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--ring,#5b8def);outline-offset:2px}
+label{display:block;margin-top:20px;color:var(--mut)}input{width:100%;accent-color:var(--fg);margin:8px 0 0;display:block}
+.strip{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:24px}.strip svg{width:100%;height:auto;max-width:72px;display:block;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(80px,1fr));gap:4px}
+.grid button{aspect-ratio:1;display:grid;place-items:center}
+.grid svg,.strip svg,.hero svg{pointer-events:none}
+@media(hover:hover){.grid button:hover{background:var(--hov)}}
+@media(max-width:480px){.hero{grid-template-columns:1fr;gap:20px}.hero>div:first-child{width:150px;margin:auto}.strip{gap:6px}}
+</style></head><body>
+<div class="hero"><div id="big"></div><div><div class="seg" id="seg" role="group" aria-label="Weight"></div>
+<label>Drag through the transition<input id="scrub" type="range" min="0" max="1000" value="0"></label></div></div>
+<div class="strip" id="strip" aria-hidden="true"></div>
+<h2>Hand-tuned</h2><p>Hover to play, click to fill.</p><div class="grid" id="tuned"></div>
+<h2>Automatic</h2><p>Same transition, with no per-icon work.</p><div class="grid" id="auto"></div>
+<h2>Hard cases</h2><p>The filled version is a different shape, so these need their own treatment.</p><div class="grid" id="hard"></div>
+<script>/*ENGINE*/
+/*DATA*/
+const $=i=>document.getElementById(i),label=n=>n.replace(/-/g,' ');let hero,strip=[];const all=[];
+const sync=()=>[...$('seg').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===hero.state));
+function show(def){hero=createIcon(def,{size:200});$('big').replaceChildren(hero.svg);$('strip').replaceChildren(...[0,.3,.42,.55,.7,1].map(p=>{const i=createIcon(def,{size:72});i.seek(p);return i.svg}))}
+for(const s of['outline','duotone','fill']){const b=document.createElement('button');b.dataset.s=s;b.textContent=s[0].toUpperCase()+s.slice(1);b.onclick=()=>{hero.to(s);all.forEach(i=>i.set(s));$('scrub').value=s==='fill'?1000:0;sync()};$('seg').append(b)}
+$('scrub').oninput=e=>{hero.seek(e.target.value/1000);sync()};
+function cell(n,def,box){const i=createIcon(def,{size:44}),b=document.createElement('button');b.setAttribute('aria-label',label(n));b.title=label(n);b.setAttribute('aria-pressed',false);b.append(i.svg);
+i.set=s=>{i.to(s);b.setAttribute('aria-pressed',s==='fill')};all.push(i);
+b.onpointerenter=e=>{if(e.pointerType==='mouse')i.play()};b.onclick=()=>{const s=i.state==='fill'?'outline':'fill',was=i.state;i.set(s);show(def);hero.jump(was);hero.to(s);$('scrub').value=s==='fill'?1000:0;sync()};box.append(b)}
+for(const n in TUNED)cell(n,TUNED[n],$('tuned'));for(const n in AUTO)cell(n,AUTO[n],$(HARD.includes(n)?'hard':'auto'));
+show(TUNED.image);sync();
+</script></body></html>

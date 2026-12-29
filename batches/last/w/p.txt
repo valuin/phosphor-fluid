@@ -1,0 +1,3 @@
+path: 1 flow 1 0-70 ; 0 pop 24 @200,200 60-100
+apple-logo: 1 swing 26 @136,40 0-100
+apple-logo@bold: 1 swing 26 @138,40 0-100

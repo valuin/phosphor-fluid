@@ -1,0 +1,22 @@
+cloud-arrow-up: line 1,2 jab 0,-36 0-85 ; line 0,3 slide 0,-10 38-98 ; fill 1,2 jab 0,-24 0-88 ; fill all slide 0,-10 38-98
+cloud-arrow-down: line 2,3 jab 0,30 0-90 ; line 0,1 slide 0,-7 26-86 ; fill 2,3 jab 0,22 0-90 ; fill all slide 0,8 36-96
+code-block: line 0 slide -10,0 0-64 ; line 1 slide 10,0 0-64 ; line 2 draw 6-98 ; fill 0 slide -9,0 0-85 ; fill 1 slide 9,0 0-85 ; fill 0,1 dip -14 0-85
+barcode: line 4/7/6/5 dip 64 0-84 ; line 3,1 slide 9,0 0-50 ; line 0,2 slide -9,0 43-93 ; fill 3 slide 11,10 0-88 ; fill 1 slide 11,-10 0-88 ; fill 0 slide -11,10 0-88 ; fill 2 slide -11,-10 0-88
+chart-scatter: line 3/1/2/4/6/5 pop 60 0-92 ; line 3/1/2/4/6/5 slide 0,-12 0-92 ; fill 5 pop 85 0-88
+cardholder: 2 slide 0,-14 10-78 ; 1 slide 0,8 0-60 ; all tilt -6 @128,200 10-80
+dots-three: 2/0/1 pop 38 0-95 ; line 2/0/1 slide 0,-22 0-95 ; fill 0,1,2 slide 0,-14 0-90
+currency-inr: line 2 draw 0-90 ; line 1/0 slide 12,0 45-100 ; fill all slide 0,-22 0-88 ; fill all dip 84 @128,128 4-84
+currency-jpy: line 0 slide 0,21 0-84 ; line 1 pinch 46 12-78 ; line 0 pinch 46 23-89 ; fill all pinch 84 0-50 ; fill all pinch 84 44-96
+currency-krw: line 1 pinch 19 0-87 ; line 0 dip 21 @bottom 18-74 ; fill all pinch 86 0-90
+currency-ngn: line 1 slide 0,-25 0-86 ; line 0 slide 0,25 0-86 ; fill all jab 0,-24 0-70 ; fill all squash 8 @128,224 40-95
+currency-rub: line 0 slide 0,17 0-81 ; line 0 pinch -46 @left 8-85 ; fill all slide 22,0 0-90 ; fill all tilt 44 @128,128 0-90
+currency-gbp: line 0 slide 22,0 0-72 ; line 0 pinch -36 @right 0-72 ; line 1 tilt -8 @84,208 28-94 ; fill all tilt 24 @128,128 0-85 ; fill all pinch 70 5-85
+film-strip: line 1,4,5,6,7 slide -27,0 0-50 ; line 1,4,5,6,7 slide -27,0 46-96 ; fill all jab -23,0 0-46 ; fill all jab -23,0 48-94
+selection: all pop -28 @40,40 0-90 ; line 0 slide 18,0 0-90 ; line 3 slide 0,18 0-90 ; line 1 slide -18,0 0-90 ; line 5 slide 0,-18 0-90
+solar-roof: line 5/1/2 draw 0-84 ; line 3 flow 1 40-100 ; fill all shake 0,6 0-50 ; fill all pop 10 @128,192 28-94
+record: line 1 pop -31 0-54 ; line 0 pop 11 17-73 ; line 1 pop 12 45-96 ; fill 0 pop -15 0-50 ; fill 0 pop 11 32-92
+paperclip-horizontal: line 0 draw 0-94 ; fill all jab -14,0 0-70 ; fill all swing 14 @128,128 20-100
+pencil-line: all slide 20,0 0-92 ; all shake 9,-8 4-80
+barn: line 2,3,4 pinch 56 @72,160 0-92 ; line 2,3,4 slide 0,-7 0-92 ; fill 3,4 blink 100 0-90 ; fill 5 pinch -40 0-88
+sidebar-simple: line 0 slide -46,0 0-93 ; fill all pinch 32 @32,128 0-92
+shipping-container: line 2 tilt 83 @72,128 0-60 ; all slide 0,-24 24-94 ; all swing 5 @128,0 24-100

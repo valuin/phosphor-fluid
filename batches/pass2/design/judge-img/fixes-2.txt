@@ -1,0 +1,4 @@
+compass-tool: 2 tilt 16 @128,80 0-82 ; all tilt 8 @64,224 22-90
+magic-wand: 6,7 strike -9 @60,196 0-62 ; 2,3/0,1/4,5 pop 36 28-90 ; pour up-right on 1
+layout: 1 slide 0,16 0-56 ; 0 dip 15 @104,208 0-56 ; line 0 slide -26,0 30-88 ; pour right 46-80
+rectangle-dashed: line 7/6/5/4/3/2/1/0 pop 46 0-90 ; fill 7/6/5/4/3/2/1/0 pop 60 0-90 ; pour sweep 0-40

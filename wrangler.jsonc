@@ -1,0 +1,10 @@
+// The gallery online: node tools/site.mjs, then bunx wrangler deploy
+{
+  "name": "phosphor-fluid",
+  "account_id": "3f9b5eb4116447a7109cacef6de4320e",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist/web" },
+  "routes": [{ "pattern": "phosphorfluid.valtrizt.com", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false
+}

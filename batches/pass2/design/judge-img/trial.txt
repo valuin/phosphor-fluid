@@ -1,0 +1,2 @@
+compass-tool: 2 tilt 16 @128,80 0-82 ; all tilt 8 @64,224 22-90
+rectangle-dashed: line 7/6/5/4/3/2/1/0 pop 46 0-90 ; fill 7/6/5/4/3/2/1/0 pop 60 0-90 ; pour sweep 0-40

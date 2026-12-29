@@ -1,0 +1,36 @@
+arrow-arc-left  0[24,88,88,152] 1[24,88,224,184]  | filled: solid 0; ink line 1
+arrow-arc-right  0[168,88,232,152] 1[32,88,232,184]  | filled: solid 0; ink line 1
+arrow-bend-double-up-left  0[32,56,80,152] 1[80,56,128,152] 2[80,104,224,200]  | filled: solid 0,1; ink line 2
+arrow-bend-double-up-right  0[176,56,224,152] 1[128,56,176,152] 2[32,104,176,200]  | filled: solid 0,1; ink line 2
+arrow-bend-down-left  0[32,104,80,200] 1[32,56,224,152]  | filled: solid 0; ink line 1
+arrow-bend-down-right  0[176,104,224,200] 1[32,56,224,152]  | filled: solid 0; ink line 1
+arrow-bend-left-down  0[56,176,152,224] 1[104,32,200,224]  | filled: solid 0; ink line 1
+arrow-bend-left-up  0[56,32,152,80] 1[104,32,200,224]  | filled: solid 0; ink line 1
+arrow-bend-right-down  0[104,176,200,224] 1[56,32,152,224]  | filled: solid 0; ink line 1
+arrow-bend-right-up  0[104,32,200,80] 1[56,32,152,224]  | filled: solid 0; ink line 1
+arrow-bend-up-left  0[32,56,80,152] 1[32,104,224,200]  | filled: solid 0; ink line 1
+arrow-bend-up-right  0[176,56,224,152] 1[32,104,224,200]  | filled: solid 0; ink line 1
+arrow-circle-down  0[32,32,224,224] 1[96,136,160,168] 2[128,88,128,168]  | filled: solid 0; cut out or absent 1,2
+arrow-circle-down-left  0[32,32,224,224] 1[96,112,144,160] 2[96,96,160,160]  | filled: solid 0; cut out or absent 1,2
+arrow-circle-down-right  0[32,32,224,224] 1[96,96,160,160] 2[112,112,160,160]  | filled: solid 0; cut out or absent 1,2
+arrow-circle-left  0[32,32,224,224] 1[88,128,168,128] 2[88,96,120,160]  | filled: solid 0; cut out or absent 1,2
+arrow-circle-right  0[32,32,224,224] 1[88,128,168,128] 2[136,96,168,160]  | filled: solid 0; cut out or absent 1,2
+arrow-circle-up  0[32,32,224,224] 1[96,88,160,120] 2[128,88,128,168]  | filled: solid 0; cut out or absent 1,2
+arrow-circle-up-left  0[32,32,224,224] 1[96,96,144,144] 2[96,96,160,160]  | filled: solid 0; cut out or absent 1,2
+arrow-circle-up-right  0[32,32,224,224] 1[96,96,160,160] 2[112,96,160,144]  | filled: solid 0; cut out or absent 1,2
+arrow-clockwise  0[184,56,232,104] 1[40,40,232,216]  | filled: solid 0; ink line 1
+arrow-counter-clockwise  0[24,56,72,104] 1[24,40,216,216]  | filled: solid 0; ink line 1
+arrow-down  0[128,40,128,216] 1[56,144,200,216]  | filled: solid 1; ink line 0
+arrow-down-left  0[64,64,192,192] 1[64,88,168,192]  | filled: solid 1; ink line 0
+arrow-down-right  0[64,64,192,192] 1[88,88,192,192]  | filled: solid 1; ink line 0
+arrow-elbow-down-left  0[48,128,96,224] 1[48,32,192,176]  | filled: solid 0; ink line 1
+arrow-elbow-down-right  0[168,128,216,224] 1[72,32,216,176]  | filled: solid 0; ink line 1
+arrow-elbow-left  0[24,80,96,152] 1[24,80,232,192]  | filled: solid 0; ink line 1
+arrow-elbow-left-down  0[40,168,136,216] 1[88,72,232,216]  | filled: solid 0; ink line 1
+arrow-elbow-left-up  0[40,48,136,96] 1[88,48,232,192]  | filled: solid 0; ink line 1
+arrow-elbow-right  0[160,80,232,152] 1[24,80,232,192]  | filled: solid 0; ink line 1
+arrow-elbow-right-down  0[128,160,224,208] 1[32,64,176,208]  | filled: solid 0; ink line 1
+arrow-elbow-right-up  0[120,48,216,96] 1[24,48,168,192]  | filled: solid 0; ink line 1
+arrow-elbow-up-left  0[48,80,192,224] 1[48,32,96,128] 2[48,80,192,224]  | filled: solid 1; ink line 0,2
+arrow-elbow-up-right  0[168,32,216,128] 1[72,80,216,224]  | filled: solid 0; ink line 1
+arrow-fat-down  0[32,40,224,232]  | filled: solid 0

@@ -1,0 +1,13 @@
+vendor/
+node_modules/
+dist/
+*.local.*
+.DS_Store
+.wrangler/
+# Pictures and test runs from reviewing the icons; the notes beside them are kept.
+batches/**/*.png
+batches/**/*.webp
+batches/**/*.jpg
+batches/pass3/opus/out/
+batches/pass3/fable/app/
+batches/pass3/fable/data/

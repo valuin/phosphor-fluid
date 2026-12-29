@@ -1,0 +1,3 @@
+#!/bin/sh
+# apply fixes, scan, print peaks (for the names given, else everything out of range) and any spill over 0.5%
+cd "$(git rev-parse --show-toplevel)" && export AG_BROWSERS=2 && D=batches/pass2/system/judge-img && node $D/apply.mjs && node tools/scan.mjs $D/scan.json src/scores/system.txt >/dev/null && node $D/peaks.mjs $D/scan.json "$@" && node -e 'const m={};for(const x of JSON.parse(require("fs").readFileSync(process.argv[1])))m[x[0]]=Math.max(m[x[0]]||0,x[5]);const r=Object.entries(m).filter(e=>e[1]>.005);console.log("spill:",r.map(e=>e[0]+" "+e[1]).join(", ")||"none over 0.5%")' $D/scan.json

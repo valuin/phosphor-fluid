@@ -1,0 +1,1 @@
+sidebar@bold: 0 slide -40,0 0-86 ; 2,3 pinch 77 @32,128 0-86

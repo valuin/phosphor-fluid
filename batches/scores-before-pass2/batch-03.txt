@@ -1,0 +1,135 @@
+building: 7/8/5/6/3/4 blink 95 0-95 ; 7/8/5/6/3/4 pop 42 0-95
+building-apartment: 6/9/5/8/7/4/3/2 blink 95 0-95 ; 6/9/5/8/7/4/3/2 pop 40 0-95
+building-apartment@bold: 5/7/6/4/3/2 blink 95 0-95 ; 5/7/6/4/3/2 pop 40 0-95
+building-office: 6,7/4,5 blink 95 0-90 ; 6/7/4/5 pop 45 0-90
+bulldozer: all shake 0,4 0-28 ; 2,5 tilt -24 @192,176 0-65 ; all jab 12,0 24-95 ; 3 shake 5,0 20-85
+bulldozer@bold: all shake 0,4 0-28 ; 0,3 tilt -24 @188,176 0-65 ; all jab 12,0 24-95
+bus: all slide 0,6 0-45 ; all swing 5 @128,216 15-95 ; 7 slide -5,0 15-70 ; 8 slide 5,0 15-70 ; 5,6 pop 38 10-55 ; 5,6 blink 90 10-50 ; 5,6 blink 90 50-88
+bus@bold: all slide 0,6 0-45 ; all swing 5 @128,216 15-95 ; 6 slide -5,0 15-70 ; 7 slide 5,0 15-70 ; 4,5 pop 38 10-55 ; 4,5 blink 90 10-50 ; 4,5 blink 90 50-88
+butterfly: line 1,2 pinch 52 @128,128 0-52 ; line 1,2 pinch 44 @128,128 48-100 ; fill all pinch 52 @128,128 0-52 ; fill all pinch 44 @128,128 48-100 ; all slide 0,-16 10-88 ; all tilt -6 @128,128 10-85
+cable-car: 1,2,3,4,5 slide 28,-5 0-82 ; 1,2,3,4,5 swing 11 @128,52 10-100
+cake: 3 lean 20 @128,72 0-50 ; 3 lean -16 @128,72 42-95 ; 3 dip -22 @128,72 10-65 ; 3 pop 12 @128,72 45-90
+calculator: 2/6/4/7 pop -55 0-72 ; 2/6/4/7 blink 75 0-72 ; line 0 pop 18 @128,88 55-95 ; line 0 blink 80 55-95 ; fill 0,1 blink 85 55-95
+calculator@bold: line 2/4/3/5 pop -55 0-72 ; line 2/4/3/5 blink 75 0-72 ; line 1 pop 18 @128,76 55-95 ; line 1 blink 80 55-95 ; fill 0,2,3 blink 85 0-48 ; fill 0,2,3 blink 90 45-92
+calendar-blank: all dip 54 @128,40 0-82 ; all swing 5 @128,40 35-100
+calendar-dot: 1,2 slide 0,-10 0-40 ; 4 pop 55 15-75 ; 4 blink 45 20-70 ; 0,3 squash 5 @128,216 45-95
+calendar-dots: 1,2 slide 0,-10 0-40 ; 4/5/6/7/8 pop 45 10-95 ; 4/5/6/7/8 blink 75 10-95
+calendar-heart: 3 pop 22 8-50 ; 3 pop 15 44-90 ; all slide 0,-8 10-68
+calendar-minus: 4 pinch 77 @left 0-75 ; 4 slide -6,0 0-75 ; all slide 0,7 20-72
+calendar-plus: 1,2 slide 0,-10 0-40 ; 4,5 turn 90 @128,152 10-82 ; 4,5 pop 26 @128,152 10-75 ; 0,3 squash 5 @128,216 45-95
+calendar-slash: 1,4 slide -9,10 12-82 ; 0,2,3 slide 10,-9 12-82
+calendar-slash@bold: all slide 10,-9 12-82 ; 1 slide -19,19 12-82
+calendar-star: 1,2 slide 0,-10 0-40 ; 3 pop 26 @128,136 10-75 ; 3 swing 18 @128,136 10-95 ; all slide 0,-8 12-65
+calendar-x: 1,2 slide 0,-10 0-40 ; 4/5 draw 8-75 ; 4,5 pop 24 @128,152 15-75 ; all shake 8,0 38-95
+call-bell: 2 dip 70 @128,64 0-38 ; 3 slide 0,22 0-38 ; 0,2,3,4 shake 10,0 24-95
+camera: 1 pop -60 @128,132 0-58 ; 1 pop 18 @128,132 54-92 ; all tilt -5 @128,208 10-52
+camera-plus: 0,1 turn 90 @128,136 0-85 ; 0,1 pop 28 @128,136 0-75
+camera-rotate: 1,2,3,4 turn 180 @128,132 10-92 ; 0 tilt 7 @128,132 10-80
+camera-slash: line 1 blink 90 10-65 ; all jab 13,14 0-76 ; all shake 6,0 40-88
+campfire: 3 lean 12 @128,160 0-55 ; 3 lean -10 @128,160 45-100 ; 3 dip -14 @128,160 10-70 ; 2 lean -16 @128,160 12-65 ; 2 lean 12 @128,160 55-100 ; 2 pop 26 @128,160 18-78
+car: 0,3,4,5 shake 0,4 0-35 ; 0,3,4,5 slide 0,8 25-75 ; 1,2 dip 25 @128,208 25-75 ; 3,4 blink 90 10-48 ; 3,4 blink 90 48-85 ; 3,4 pop 45 15-80
+car@bold: 0,3 shake 0,4 0-35 ; 0,3 slide 0,8 25-75 ; 1,2 dip 20 @128,208 25-75 ; all tilt -5 @128,208 25-80
+car-battery: 4,5 pop 16 @bottom 0-45 ; 0,1 blink 90 10-42 ; 0,1 pop 30 10-45 ; 2 blink 90 35-68 ; 2 pop 30 35-70 ; 0,1 blink 85 60-90 ; all shake 5,0 15-65
+car-profile: all jab 12,0 0-88 ; line 2,3,4 tilt -4 @64,176 5-52 ; line 2,3,4 tilt 4 @192,176 48-92 ; fill all tilt -4 @64,176 5-52 ; fill all tilt 4 @192,176 48-92
+car-simple: all slide 18,0 0-75 ; all tilt -7 @48,208 8-78 ; all swing 4 @208,208 48-100
+cardholder: line 2 slide 0,-18 10-78 ; line 1 slide 0,6 0-50 ; fill all slide 0,-18 10-78 ; all tilt -6 @128,200 10-80
+cardholder@bold: line 1 slide 0,-12 10-78 ; fill all slide 0,-18 10-78 ; all tilt -6 @128,200 10-80
+cards: line 1 slide 16,-14 5-82 ; line 1 tilt 8 @144,112 5-82 ; line 0 slide -10,8 5-82 ; line 0 tilt -6 @112,144 5-82 ; fill all jab -21,12 0-87 ; fill all strike -9 @112,208 0-87
+cards-three: 2 slide 0,-20 0-72 ; 1 slide 0,-10 8-76 ; 0 slide 0,12 16-88
+caret-circle-double-down: 2 jab 0,18 0-68 ; 1 jab 0,18 14-82 ; 0 slide 0,6 15-75 ; 0 pop 5 0-50
+caret-circle-double-left: 2 jab -18,0 0-68 ; 1 jab -18,0 14-82 ; 0 slide -6,0 15-75 ; 0 pop 5 0-50
+caret-circle-double-right: 2 jab 18,0 0-68 ; 1 jab 18,0 14-82 ; 0 slide 6,0 15-75 ; 0 pop 5 0-50
+caret-circle-double-up: 2 jab 0,-18 0-68 ; 1 jab 0,-18 14-82 ; 0 slide 0,-6 15-75 ; 0 pop 5 0-50
+caret-circle-down: 1 jab 0,20 0-72 ; 1 pop 14 15-65 ; 0 slide 0,8 12-78
+caret-circle-left: 1 jab -20,0 0-72 ; 1 pop 14 15-65 ; 0 slide -8,0 12-78
+caret-circle-right: 1 jab 20,0 0-72 ; 1 pop 14 15-65 ; 0 slide 8,0 12-78
+caret-circle-up: 1 jab 0,-20 0-72 ; 1 pop 14 15-65 ; 0 slide 0,-8 12-78
+caret-circle-up-down: 1 jab 0,-14 0-75 ; 2 jab 0,14 0-75 ; 0 pop 6 10-75
+caret-double-down: line 0 jab 0,24 0-68 ; line 1 slide 0,14 10-76 ; line 0 pop 10 20-70 ; fill all jab 0,30 0-60 ; fill all jab 0,19 40-100
+caret-double-left: line 1 jab -24,0 0-68 ; line 0 slide -14,0 10-76 ; line 1 pop 10 20-70 ; fill all jab -30,0 0-60 ; fill all jab -19,0 40-100
+caret-double-right: line 1 jab 24,0 0-68 ; line 0 slide 14,0 10-76 ; line 1 pop 10 20-70 ; fill all jab 30,0 0-60 ; fill all jab 19,0 40-100
+caret-double-up: line 1 jab 0,-24 0-68 ; line 0 slide 0,-14 10-76 ; line 1 pop 10 20-70 ; fill all jab 0,-30 0-60 ; fill all jab 0,-19 40-100
+caret-down: all jab 0,24 0-75 ; all pop 12 @128,176 20-75
+caret-left: all jab -24,0 0-75 ; all pop 12 @80,128 20-75
+caret-line-down: all jab 0,26 0-72 ; 1 jab 0,-26 0-72 ; 1 slide 0,8 28-76 ; 1 pop 8 28-76
+caret-line-left: all jab -26,0 0-72 ; 1 jab 26,0 0-72 ; 1 slide -8,0 28-76 ; 1 pop 8 28-76
+caret-line-right: all jab 26,0 0-72 ; 1 jab -26,0 0-72 ; 1 slide 8,0 28-76 ; 1 pop 8 28-76
+caret-line-up: all jab 0,-26 0-72 ; 1 jab 0,26 0-72 ; 1 slide 0,-8 28-76 ; 1 pop 8 28-76
+caret-right: all jab 24,0 0-75 ; all pop 12 @176,128 20-75
+caret-up: all jab 0,-24 0-75 ; all pop 12 @128,80 20-75
+caret-up-down: 1 jab 0,-18 0-72 ; 0 jab 0,18 10-82 ; 1 pop 12 15-65 ; 0 pop 12 25-75
+carrot: 0,2,3 swing 14 @184,72 0-50 ; all jab 12,-12 15-82 ; 3 tilt -14 @184,72 20-85 ; 2 tilt 14 @184,72 20-85 ; 0 pop 14 @184,72 25-80
+cash-register: 2/6/7 blink 85 0-58 ; 2/6/7 pop 45 0-58 ; 8 dip -50 @100,64 28-85 ; all shake 5,0 38-82
+cash-register@bold: 2/3/4 blink 85 0-58 ; 2/3/4 pop 45 0-58 ; 5 dip -50 @100,68 28-85 ; all shake 5,0 38-82
+cassette-tape: all slide 0,12 0-36 ; line 4,5 flow 1 12-100 ; fill 2,3,4,5 slide 12,0 16-90
+castle-turret: line 1 dip 58 @128,224 0-75 ; fill 1 dip -32 @128,224 0-75 ; all shake 0,7 38-86
+cat: all tilt 12 @128,224 0-80 ; 1,2 dip 85 15-65 ; 4 pop 22 45-85 ; all slide 0,-8 50-95
+cell-signal-full: line 4 dip -70 @bottom 0-46 ; line 3/2/0/1 dip 63 @bottom 10-88 ; fill all dip 66 @32,208 0-92
+cell-signal-high: line 3 dip -70 @bottom 0-46 ; line 2/1/0 dip 63 @bottom 10-88 ; fill all dip 51 @32,208 0-85
+cell-signal-low: line 1 dip -70 @bottom 0-46 ; line 0 dip 48 @bottom 10-65 ; line 0 blink 85 20-58 ; line 0 blink 85 58-95 ; fill all dip 24 @32,208 0-65 ; fill all blink 70 20-58 ; fill all blink 70 58-95
+cell-signal-medium: line 2 dip -70 @bottom 0-46 ; line 1/0 dip 63 @bottom 10-88 ; line 0 blink 75 40-95 ; fill all dip 38 @32,208 0-78 ; fill all blink 50 42-88
+cell-signal-none: line 0 jab 0,-38 0-60 ; line 0 shake 18,0 45-95 ; line 0 pop 60 10-68 ; fill all blink 85 0-46 ; fill all blink 85 46-95 ; fill all shake 12,0 15-88
+cell-signal-slash: line 1/0/6/3 blink 90 0-70 ; line 4,5 blink 90 35-85 ; all jab 14,15 0-70 ; all shake 8,0 38-90
+cell-signal-x: line 6/5/4/2/3 dip 50 @bottom 0-65 ; 0,1 pop 30 @184,176 25-85 ; all shake 9,0 35-95
+cell-tower: 1 pop 22 @128,88 0-58 ; 1 blink 75 10-65 ; 2 pop 18 @128,88 22-85 ; 2 blink 75 32-92 ; 0,3,4 pop 4 @128,232 0-40
+cell-tower@bold: 2 pop 22 @128,92 0-58 ; 2 blink 75 10-65 ; 3 pop 18 @128,92 22-85 ; 3 blink 75 32-92 ; 0,1,4 pop 4 @128,232 0-40
+certificate: 1/0 draw 0-62 ; line 4 swing 16 @196,158 35-100 ; all jab 0,12 12-82
+chair: all tilt -14 @64,224 0-72 ; all swing 4 @192,224 58-96
+chalkboard: line 2 slide -48,0 0-78 ; fill all swing 12 @128,48 0-96
+chalkboard-simple: line 2 slide -104,0 5-88 ; line 2 pop 8 15-75 ; line 0,1 shake 4,0 25-75 ; fill all slide 0,-24 0-72 ; fill all shake 0,5 52-95
+chalkboard-teacher: line 0 tilt 34 @104,176 0-72 ; line 2 draw 5-94 ; fill all tilt -9 @104,208 0-70 ; fill all slide 10,0 0-70
+champagne: 0,1,2,6 tilt -10 @120,240 0-75 ; 5 slide 0,-18 10-75 ; 3 slide 0,-16 25-88 ; 4 slide 0,-8 38-95 ; 5/3/4 pop 38 12-95 ; 5/3/4 blink 75 20-95
+charging-station: 3 swing 10 @168,128 0-75 ; 3 pop 8 @168,128 15-70 ; 0 pop 32 10-50 ; 0 jab 0,8 10-50 ; 0 pop 26 48-90 ; 0 blink 65 15-45 ; 0 blink 65 52-82 ; 1 pop 4 @112,216 15-65
+chart-bar: all dip 54 @128,208 0-86
+chart-bar-horizontal: all pinch 54 @48,128 0-88 ; all dip 9 @48,128 0-88
+chart-donut: all turn 360 @128,128 0-88 ; all pop 9 @128,128 15-75
+chart-line: 1 draw 0-82 ; 0 squash 4 @128,208 50-95
+chart-line-down: line 0,1 dip 48 @32,64 0-85 ; fill 0,1,2 dip 30 @32,48 0-85
+chart-pie: line 1,2 turn 360 @128,128 0-88 ; line 0 pop 6 @128,128 15-70 ; fill all turn 360 @128,128 0-88 ; fill all pop 6 @128,128 15-70
+chart-pie-slice: 0 slide -18,-14 5-82 ; 0 pop 10 @64,92 10-75 ; 1 slide 6,5 5-82
+chart-polar: line 2,3 turn 90 @128,128 0-82 ; line 1 pop 24 @128,128 10-75 ; line 0 pop 6 @128,128 25-85 ; fill all turn 90 @128,128 0-82
+chart-scatter: line 3/1/2/4/6/5 pop 60 0-92 ; line 3/1/2/4/6/5 slide 0,-12 0-92 ; fill all jab 10,-14 0-51 ; fill all jab 12,9 42-92
+chat: 0 pop 12 @32,232 0-55 ; 0 swing 10 @32,232 12-95
+chat-centered: 0 pop 13 @128,224 0-55 ; 0 slide 0,-12 10-75 ; 0 squash 6 @128,224 55-98
+chat-centered-dots: 1/0/2 slide 0,-16 0-88 ; 1/0/2 pop 25 0-88 ; 3 pop 6 @128,224 0-55
+chat-centered-dots@bold: 0/1 slide 0,-16 0-85 ; 0/1 pop 25 0-85 ; 2 pop 6 @128,224 0-55
+chat-centered-slash: all slide 10,-11 0-76 ; 0,1 slide -20,22 0-76
+chat-centered-text: 0/1 pinch 75 @left 8-88 ; 2 pop 8 @128,224 0-60
+chat-circle: 0 pop 12 @32,224 0-55 ; 0 swing 11 @32,224 12-95 ; 0 slide 0,-8 10-70
+chat-circle-dots: 1/0/2 slide 0,-16 0-88 ; 1/0/2 pop 25 0-88 ; 3 swing 7 @32,224 10-90
+chat-circle-dots@bold: 0/1 slide 0,-16 0-85 ; 0/1 pop 25 0-85 ; 2 swing 7 @32,224 10-90
+chat-circle-slash: all slide 11,-10 5-80 ; 0,2 slide -22,20 5-80
+chat-circle-text: 0/1 pinch 75 @left 8-88 ; 2 swing 7 @32,224 0-85
+chat-dots: 1/0/2 slide 0,-16 0-88 ; 1/0/2 pop 25 0-88 ; 3 pop 7 @32,232 0-60
+chat-dots@bold: 0/1 slide 0,-16 0-85 ; 0/1 pop 25 0-85 ; 2 pop 7 @32,232 0-60
+chat-slash: all slide 10,-11 4-82 ; 0,1 slide -20,22 4-82
+chat-teardrop-dots: 2/1/3 slide 0,-16 0-88 ; 2/1/3 pop 25 0-88 ; 0 swing 8 @40,216 10-90
+chat-teardrop-dots@bold: 1/2 slide 0,-16 0-85 ; 1/2 pop 25 0-85 ; 0 swing 8 @40,216 10-90
+chat-teardrop-slash: all slide 12,-10 4-80 ; 0,1 slide -24,20 4-80
+chat-teardrop-text: 0/1 pinch 75 @left 8-88 ; 2 pop 8 @40,216 0-55 ; 2 swing 7 @40,216 15-92
+chat-text: 1/2 pinch 75 @left 8-88 ; 0 pop 8 @32,232 0-60
+chats: 0 pop 13 @176,144 0-58 ; 1 pop -12 @176,144 36-94
+chats-circle: 0 pop 13 @146,148 0-58 ; 1 pop -13 @146,148 36-96
+chats-teardrop: 0 pop 14 @148,148 0-56 ; 1 pop -13 @148,148 38-94
+check: 0 draw 0-78 ; 0 pop 12 @96,192 50-95
+check-circle: 0 draw 0-75 ; 1 pop 9 @128,128 45-95 ; 0 pop 12 @116,156 50-95
+check-fat: 0 squash 9 @104,216 0-35 ; 0 pop 16 @104,216 18-75 ; 0 tilt -8 @104,216 20-80
+check-square: 0 draw 0-75 ; 1 pop 6 @128,128 48-95 ; 0 pop 14 @116,156 48-95
+check-square-offset: 1 draw 0-75 ; 1 pop 22 @72,208 40-92 ; 0 pop 7 @128,128 35-85
+checkerboard: all turn 180 @128,128 0-85 ; all pop 8 @128,128 15-70
+checks: 0 draw 0-62 ; 1 draw 26-88 ; 0 pop 14 @72,168 35-78 ; 1 pop 14 @168,168 58-98
+cheers: line 3,4,5,7 tilt -10 @64,204 0-62 ; line 0,1,2,6 tilt 10 @192,228 0-62 ; fill all slide 0,15 0-62 ; 8,9 slide 12,-8 38-92 ; 10,11 slide -12,-8 38-92 ; 8,9 pop 35 38-92 ; 10,11 pop 35 38-92 ; 8,9,10,11 blink 90 0-68
+cheese: all tilt -10 @24,192 0-58 ; all squash 8 @128,192 48-95 ; 2,3 pop 10 48-90
+chef-hat: 3,4,0,1,2 dip -18 @128,160 0-62 ; 4 pop 14 @128,80 10-72 ; all tilt 10 @128,216 30-95
+cherries: all swing 14 @124,31 0-100 ; 0,1 swing 8 @88,140 10-90 ; 4,2 swing -8 @176,124 10-90
+church: 1,2 pop 36 @128,72 0-80
+cigarette: 2 lean 18 @208,104 0-65 ; 2 lean -14 @208,104 55-100 ; 2 slide 0,-12 10-80 ; 3 lean -18 @168,104 12-72 ; 3 lean 14 @168,104 60-100 ; 3 slide 0,-12 22-90 ; 2,3 blink 50 30-85
+circle: line 0 draw 0-85 ; line 0 pop 8 55-95 ; fill 0 pop 14 0-55 ; fill 0 pop -8 50-95
+circle-dashed: all turn 180 @128,128 0-90 ; all pop 7 @128,128 15-75
+circle-half: all pinch 85 @128,128 10-85 ; all pop 6 @128,128 0-50
+circle-half-tilt: all swing 28 @128,128 0-100 ; all pop 8 @128,128 15-70
+circle-notch: all turn 360 @128,128 0-92
+circles-four: all turn 90 @128,128 0-85 ; 0/1/3/2 pop 18 0-90
+circles-three: 0 slide 0,-14 0-65 ; 1 slide 12,10 14-78 ; 2 slide -12,10 28-92 ; 0/1/2 pop 20 0-92
+circles-three-plus: 0/1/2 pop 14 0-62 ; 3,4 turn 90 @176,176 20-92 ; 3,4 pop 28 @176,176 20-85
+circles-three-plus@bold: 0/1/2 pop 14 0-62 ; 3,4 turn 90 @178,178 20-92 ; 3,4 pop 28 @178,178 20-85

@@ -1,0 +1,41 @@
+caret-double-down  0[48,136,208,216] 1[48,56,208,136]  | filled: solid 0,1
+caret-double-left  0[120,48,200,208] 1[40,48,120,208]  | filled: solid 0,1
+caret-double-right  0[56,48,136,208] 1[136,48,216,208]  | filled: solid 0,1
+caret-double-up  0[48,120,208,200] 1[48,40,208,120]  | filled: solid 0,1
+caret-down  0[48,96,208,176]  | filled: solid 0
+caret-left  0[80,48,160,208]  | filled: solid 0
+caret-line-down  0[48,72,208,152] 1[48,192,208,192]  | filled: solid 0; ink line 1
+caret-line-left  0[112,48,192,208] 1[72,48,72,208]  | filled: solid 0; ink line 1
+caret-line-right  0[64,48,144,208] 1[184,48,184,208]  | filled: solid 0; ink line 1
+caret-line-up  0[48,112,208,192] 1[48,72,208,72]  | filled: solid 0; ink line 1
+caret-right  0[96,48,176,208]  | filled: solid 0
+caret-up  0[48,80,208,160]  | filled: solid 0
+caret-up-down  0[80,176,176,224] 1[80,32,176,80]  | filled: solid 0,1
+carrot  0[184,32,224,72] 1[32,56,200,224] 2[183,72,232,72] 3[184,24,184,73] 4[112,152,142,182] 5[104,72,144,112]  | filled: solid 1; ink line 0,2,3; cut out, moves on its own 4,5
+cash-register  0[24,160,232,160] 1[24,64,232,200] 2[72,96,88,96] 3[120,96,136,96] 4[168,96,184,96] 5[72,128,88,128] 6[120,128,136,128] 7[168,128,184,128] 8[72,32,128,64]  | filled: solid 1,8; ink line 0; cut out, moves on its own 2,3,4,5,6,7
+cassette-tape  0[24,56,232,200] 1[64,168,192,200] 2[152,88,200,136] 3[56,88,104,136] 4[80,88,176,88] 5[80,136,176,136]  | filled: solid 0; cut out, moves on its own 1,2,3,4,5
+castle-turret  0[48,40,208,224] 1[104,144,152,224] 2[40,224,216,224]  | filled: solid 0; ink line 1,2
+cat  0[128,192,128,224] 1[72,128,96,152] 2[160,128,184,152] 3[128,48,128,88] 4[112,176,144,192] 5[96,53,96,88] 6[160,53,160,88] 7[32,40,224,224]  | filled: solid 7; cut out, moves on its own 1,2,3,4,5,6; absent 0
+cell-signal-full  0[160,72,160,200] 1[200,32,200,200] 2[120,112,120,200] 3[80,152,80,200] 4[40,192,40,200]  | filled: ink line 0,1,2,3,4
+cell-signal-high  0[160,72,160,200] 1[120,112,120,200] 2[80,152,80,200] 3[40,192,40,200]  | filled: ink line 0,1,2,3
+cell-signal-low  0[80,152,80,200] 1[40,192,40,200]  | filled: ink line 0,1
+cell-signal-medium  0[120,112,120,200] 1[80,152,80,200] 2[40,192,40,200]  | filled: ink line 0,1,2
+cell-signal-none  0[40,192,40,200]  | filled: cut out, moves on its own 0
+cell-signal-slash  0[80,152,80,200] 1[40,192,40,200] 2[48,40,208,216] 3[160,163,160,200] 4[160,72,160,116] 5[200,32,200,160] 6[120,119,120,200]  | filled: ink line 0,1,2,3,4,5,6
+cell-signal-x  0[160,152,208,200] 1[160,152,208,200] 2[160,72,160,112] 3[200,32,200,112] 4[120,112,120,200] 5[80,152,80,200] 6[40,192,40,200]  | filled: ink line 0,1,2,3,4,5,6
+cell-tower  0[56,88,200,232] 1[88,48,168,95] 2[56,16,200,131] 3[72,200,184,200] 4[88,168,168,168]  | filled: solid 0; ink line 1,2,3,4
+certificate  0[72,136,120,136] 1[72,104,120,104] 2[152,80,240,168] 3[32,48,224,192] 4[168,158,224,224]  | filled: solid 3,4; ink line 2; cut out, moves on its own 0,1
+chair  0[56,32,200,96] 1[40,144,216,176] 2[88,96,88,144] 3[168,96,168,144] 4[192,176,192,224] 5[64,176,64,224]  | filled: solid 0,1; ink line 2,3,4,5
+chalkboard  0[32,48,224,200] 1[16,200,240,200] 2[120,168,192,200] 3[64,80,192,200]  | filled: solid 0,3; ink line 1; cut out, moves on its own 2
+chalkboard-simple  0[32,48,224,200] 1[16,200,240,200] 2[160,168,224,200]  | filled: solid 0; ink line 1; cut out, moves on its own 2
+chalkboard-teacher  0[72,112,136,176] 1[32,48,224,208] 2[64,80,192,176]  | filled: solid 1,2; cut out, moves on its own 0
+champagne  0[96,240,144,240] 1[80,16,160,176] 2[120,176,120,240] 3[208,40,232,64] 4[184,8,208,32] 5[184,88,208,112] 6[84,72,156,72]  | filled: solid 1,3,4,5; ink line 0,2,6
+charging-station  0[96,88,128,168] 1[56,40,168,216] 2[32,216,192,216] 3[168,56,240,184]  | filled: solid 1; ink line 2,3; cut out, moves on its own 0
+chart-bar  0[48,136,96,208] 1[32,208,224,208] 2[96,88,152,208] 3[152,40,208,208]  | filled: solid 0,2; ink line 1; absent 3
+chart-bar-horizontal  0[48,40,48,216] 1[48,56,176,104] 2[48,104,224,152] 3[48,152,144,200]  | filled: solid 1,3; ink line 0; absent 2
+chart-donut  0[128,168,128,224] 1[32,32,224,224] 2[35,138,89,153]  | filled: solid 1; cut out, moves on its own 0,2
+chart-line  0[32,48,224,208] 1[32,96,224,160]  | filled: cut out, moves on its own 0,1
+chart-line-down  0[32,64,200,168] 1[160,128,200,168] 2[32,48,224,208]  | filled: cut out, moves on its own 0,1,2
+chart-pie  0[32,32,224,224] 1[128,32,128,128] 2[45,80,211,176]  | filled: solid 0,2; cut out, moves on its own 1
+chart-pie-slice  0[32,38,96,146] 1[45,32,224,224]  | filled: solid 1; ink line 0
+chart-polar  0[32,32,224,224] 1[72,72,184,184] 2[128,32,128,224] 3[32,128,224,128]  | filled: solid 0; cut out, moves on its own 2,3; absent 1

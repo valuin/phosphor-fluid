@@ -1,0 +1,10 @@
+number-eight: 0,1 lean 10 @128,216 0-90 ; 0,1 dip 14 @128,216 0-46 ; pour right 0-36
+number-eight: 0,1 jab 0,10 0-46 ; 0,1 pop 12 @128,128 24-84 ; pour right 0-36
+number-eight: 0,1 dip 16 @128,40 0-46 ; 0,1 dip 16 @128,216 38-86 ; pour right 0-36
+chart-line: line 1 flow -1 0-78 ; fill 1 draw -1 4-78 ; pour right 0-36
+chart-bar: 0,2,3 dip 40 @128,208 0-80 ; pour up 26-66
+chart-bar-horizontal: 1,2,3 pinch 40 @48,128 0-80 ; pour right 26-66
+function: line 1 flow 1 0-78 ; fill 0,1 swing 14 @128,128 0-88 ; line 0 swing 16 @128,128 30-90 ; pour right 0-36
+graph: 0 pop 24 0-50 ; 1/2/3/4 pop 26 12-90 ; pour out @128,128 on 1
+trend-up: all slide 14,-14 0-78 ; all pop 8 @232,56 28-85 ; pour up-right through on 1
+trend-up: all jab 14,-14 0-78 ; all pop 8 @232,56 28-85 ; pour up-right through on 1

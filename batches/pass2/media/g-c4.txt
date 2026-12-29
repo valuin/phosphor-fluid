@@ -1,0 +1,1 @@
+faders-horizontal: line 4 slide -32,0 0-74 ; line 1 pinch 29 @40,80 0-74 ; line 0 pinch -100 @216,80 0-74 ; line 5 slide 32,0 16-90 ; line 3 pinch -67 @40,176 16-90 ; line 2 pinch 33 @216,176 16-90 ; fill 0 pinch -56 @216,80 0-74 ; fill 2 pinch 25 @216,176 16-90 ; pour right on 1

@@ -1,0 +1,3 @@
+// node batches/pass2/system/judge-img/peaks.mjs <scan.json> [icon ...] : outline and filled peaks from tools/scan.mjs, flagged when outside 18..150.
+import { readFileSync } from 'node:fs'; const [f, ...want] = process.argv.slice(2), m = {}; for (const x of JSON.parse(readFileSync(f))) (m[x[0]] ??= {})[x[1]] = x;
+for (const [n, v] of Object.entries(m)) { const o = Math.round(v.outline[2]), s = Math.round(v.filled[2]), bad = o < 18 || s < 18 || o > 150 || s > 150; if (want.length ? want.some(w => n.startsWith(w)) : bad) console.log(`${bad ? '*' : ' '} ${n.padEnd(30)} ${String(o).padStart(4)} ${String(s).padStart(4)}`); }

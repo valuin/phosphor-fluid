@@ -1,0 +1,1 @@
+graphics-card: all jab 0,14 0-60 ; line 5 turn 360 @176,120 0-90 ; line 7 turn 360 @80,120 0-90 ; fill 5,7 flow 1 0-90 ; pour up on 1

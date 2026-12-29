@@ -1,0 +1,63 @@
+arrow-bend-up-left: all jab -20,0 0-78 ; all tilt -9 @224,200 0-68 ; all pop 8 @32,104 30-85 ; pour left through on 1
+arrow-elbow-right: all slide 8,8 0-70 ; all jab 16,-16 14-84 ; all pop 8 @232,80 40-88 ; pour up-right through on 2
+arrow-line-down: 0,1 jab 0,22 0-70 ; 2 slide 0,8 35-82 ; 2 pop 8 @128,216 35-82 ; pour down through on 1
+arrow-right: all jab 26,0 0-78 ; all pop 8 @216,128 28-85 ; pour right through on 1
+arrow-u-up-left: all tilt -9 @224,144 0-58 ; all jab -22,0 10-82 ; all pop 8 @32,88 35-85 ; pour left through on 2
+arrow-up-right: all jab 20,-20 0-78 ; all pop 8 @192,64 28-85 ; pour up-right through on 1
+caret-double-right: all jab 10,0 0-50 ; all jab 18,0 30-88 ; pour right through on 2
+caret-down: all jab 0,24 0-75 ; all pop 12 @128,176 20-75 ; pour down through on 1
+caret-up-down: 1 jab 0,-18 0-72 ; 0 jab 0,18 10-82 ; pour out through on 2
+credit-card: all tilt -9 @232,200 0-80 ; 2/1 draw 10-90 ; pour right 6-50
+shopping-cart: all jab 20,0 0-86 ; all tilt -8 @92,204 14-76 ; pour up on 1
+tag: all slide 0,-8 0-40 ; all swing 16 @84,84 0-90 ; pour down-right on 2
+chat-circle: all pop 14 @32,224 0-60 ; all swing 8 @32,224 14-90 ; pour out @32,224 on 1
+envelope: 0 dip 50 @128,56 0-70 ; 2,3 dip -51 @128,198 0-70 ; all squash 5 @128,200 50-92 ; pour down 26-64
+phone: 0 jab 0,-18 0-66 ; 0 swing 12 @128,128 14-92 ; pour up on 1
+share: 0,2 jab 20,-6 0-78 ; 0 pop 12 @224,104 26-84 ; pour right through on 1
+star: all pop 14 @128,128 0-58 ; all swing 12 @128,128 12-92 ; pour out @128,132 on 1
+star-half: all pop 14 @128,128 0-58 ; all swing 12 @128,128 12-92 ; pour right on 1
+eye: 1 slide 14,0 0-46 ; all dip 78 @128,128 38-90 ; pour out @128,128 on 2
+pencil: all jab -8,8 0-30 ; all shake 10,-4 20-82 ; all tilt 12 @40,216 15-85 ; pour down-left 10-50
+bookmark: all jab 0,24 0-79 ; 1 slide 0,-22 23-84 ; pour down on 1
+calculator: 2/3/4/7 pop 55 0-66 ; all slide 0,-8 44-90
+calculator@bold: 2/3/4/5 pop 55 0-66 ; all slide 0,-8 44-90
+trend-up: all jab 14,-14 0-78 ; all pop 8 @232,56 28-85 ; pour up-right through on 1
+heart: all pop 8 0-40 ; all pop 14 28-88 ; pour out @128,140 on 2
+heart-half: all pop 8 0-40 ; all pop 14 28-88 ; line 1/2/3/4 pop 20 30-90 ; pour right on 2
+flag: 1 pinch 24 @48,56 0-62 ; 1 pinch -11 @48,56 38-92 ; pour right wet 6-50
+globe: all tilt 16 @128,128 0-88 ; line 1 pinch 55 @128,128 0-46 ; line 1 dip 9 @128,128 0-46 ; pour right through 26-58
+house: 0 slide 0,-18 0-54 ; 0 pop 7 @128,128 0-50 ; 0 squash 6 @128,216 44-90
+map-pin: all slide 0,-21 0-56 ; all squash 7 @128,232 46-90 ; 0 pop 26 40-88 ; pour down 22-56
+camera: 1 pop -60 @128,132 0-58 ; 1 pop 18 @128,132 54-92 ; all tilt -5 @128,208 10-52 ; pour out @128,132 on 1
+image: all slide 0,-8 0-66 ; 1 slide 0,-14 10-85 ; 1 pop 36 15-80 ; pour out @156,100 on 3
+microphone: 0 tilt -16 @128,128 0-80 ; 0 shake 4,0 17-75 ; pour up on 1
+play: 0 jab 22,0 0-72 ; 0 pop 10 @128,128 15-75 ; pour right through on 1
+speaker-none: 0,1 jab 8,0 0-60 ; pour right on 1
+speaker-x: 1/2 draw 0-55 ; 1,2 pop 18 @216,128 34-80 ; 0,3 jab -8,0 20-70 ; pour right on 3
+file-text: 2/3 draw 0-88 ; all slide 0,-8 20-88 ; pour down 4-44
+folder: 0 dip 18 @128,208 0-88 ; 1 dip -72 @80,48 0-88 ; pour up on 1
+list-bullets: 3/4/5 pop 40 0-70 ; 0/1/2 pinch 60 @left 8-80 ; all slide 0,-8 24-90 ; pour right 0-40
+list-plus: 0/1/2 pinch 60 @left 0-72 ; 3,4 pop 34 @208,192 30-88 ; all slide 0,-8 24-90 ; pour right 0-38
+note: 0/1/2 draw 0-90 ; all tilt -5 @40,40 20-88 ; pour down 4-44
+note@bold: 0/1 draw 0-90 ; all tilt -5 @40,40 20-88
+trash: 0,4 tilt -24 @56,56 0-85 ; 1,2 slide 0,14 10-72 ; pour up 8-48
+user: 0,1 lean 8 @128,208 0-79 ; 0,1 dip 9 @128,208 8-57
+key: all jab -14,14 0-46 ; all tilt 16 @128,128 28-88 ; pour down-left on 1
+lock: 2 tilt -26 @88,88 0-60 ; all squash 6 @128,216 46-92 ; pour down 26-60
+shield-check: all jab 0,-14 0-66 ; 1 draw 8-88 ; pour up on 1
+battery-full: line 4/3/2/1 dip 40 0-70 ; fill 1,2,3,4 pinch 30 @56,128 0-70 ; all slide -7,0 40-92 ; pour right on 1
+bell: all swing 16 @128,32 0-94 ; 0 shake 14,0 8-96 ; pour down on 1
+cell-signal-high: line 3/2/1/0 dip 34 @bottom 0-72 ; line 3/2/1/0 blink 60 0-72 ; fill all pinch 22 @32,208 0-72 ; pour right on 1
+check: line 0 flow 1 0-60 ; fill 0 draw 0-70 ; 0 pop 12 @96,192 44-90 ; 0 tilt -7 @96,192 44-90 ; pour right 0-34
+gear: all turn 90 @128,128 0-82 ; pour sweep @128,128 on 1
+lightning: 0 jab -5,15 0-58 ; 0 squash 7 @112,240 24-72 ; pour down on 1
+magnifying-glass: all tilt -10 @224,224 0-52 ; all tilt 9 @224,224 34-88 ; pour out @112,112 10-58
+wifi-high: line 0 pop 40 0-45 ; line 3/2/1 blink 55 4-84 ; line 3/2/1 pop 8 @128,204 4-84 ; fill all pop 5 @128,216 0-44 ; fill all pop 9 @128,216 34-90 ; pour out @128,204 on 2
+wifi-slash: line 1/6/4,5/2,3 blink 60 0-70 ; fill all pop 5 @128,216 0-50 ; 0 jab 11,12 20-82 ; pour out @128,204 on 3
+calendar: 4,5 dip 80 @128,88 0-55 ; all swing 8 @128,40 42-96 ; 4/5 pop 16 50-92 ; pour down on 1
+calendar-slash: 1,4 slide -9,10 12-82 ; 0,2,3 slide 10,-9 12-82 ; pour down on 1
+calendar-slash@bold: all slide 10,-9 12-82 ; 1 slide -19,19 12-82
+clock: 1 turn 360 @128,128 0-90 ; pour sweep @128,128 on 1
+cloud: all slide 18,0 0-88 ; all dip -8 @128,208 10-86 ; pour right through on 1
+moon: 0 slide 0,-14 0-80 ; 0 swing 15 @128,128 0-90 ; pour left on 1
+sun: 1 pop 12 @128,128 0-58 ; 0,2,3,4,5,6,7,8 pop 13 @128,128 14-78 ; 0,2,3,4,5,6,7,8 turn 90 @128,128 0-88 ; pour out @128,128 4-46

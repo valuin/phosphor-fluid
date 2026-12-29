@@ -1,0 +1,13 @@
+tornado@bold: line 0/1/2/3/4 shake 29,0 0-100 ; all lean -10 @128,220 10-96
+trademark@bold: 1,2 slide 0,-18 0-55 ; 3 slide 0,-18 18-73 ; all jab 0,9 45-95
+treasure-chest@bold: 2 slide 0,-20 0-70 ; all jab 0,-12 22-93
+unite@bold: line 4,3/0/6,5 draw 0-98
+user-circle-gear@bold: line 0,1,2,3,4 turn 360 @200,56 0-91 ; 5 tilt 12 @128,160 8-80
+user-gear@bold: line 2,3,4,5,6 turn -360 @220,136 0-95 ; 0 tilt 12 @104,160 0-78
+user-switch@bold: line 1,2,3,4 turn 180 @128,128 0-98 ; line 0,5 pop -27 @128,128 0-73
+users-four@bold: line 1 dip 26 @80,88 0-47 ; line 3 dip 26 @176,88 12-60 ; line 2 dip 26 @176,200 24-74 ; line 0 dip 26 @80,200 36-87
+users-three@bold: line 3 slide -11,-9 0-68 ; line 2 slide 11,-9 11-76 ; 0,1 pop 17 @128,216 25-91
+vibrate@bold: 0 shake 11,0 0-55 ; 1,2 dip -42 4-57 ; 0 shake 8,0 48-97 ; 1,2 blink 90 42-96
+video-conference@bold: line 5 pop 37 0-49 ; line 6 pop 37 17-68 ; line 0,1 pop 18 @64,168 35-95
+vignette@bold: line 1 pop -47 @128,128 0-84
+wechat-logo@bold: line 0/1 dip 90 0-75

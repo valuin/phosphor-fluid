@@ -1,0 +1,36 @@
+translate: 2,3,4,5 pop 16 @152,152 0-52 ; 0,1 pop 12 @136,112 38-94
+trend-up: all tilt 32 @24,184 0-72 ; all jab 9,-9 55-100
+trend-down: all tilt -32 @24,64 0-72 ; all jab 9,9 55-100
+unite: line 7,4/8,0,1,5/9,6 draw 0-98 ; fill 2,7,8,9 slide -9,-9 0-85 ; fill 3,4,5,6 slide 9,9 0-85
+unite: line 7,4/8,0,1,5/9,6 draw 0-98 ; fill 2 slide -8,-8 0-85 ; fill 3 slide 8,8 0-85
+unite-square: line 1/2/3 draw 0-92 ; fill all turn 180 @128,128 0-90
+upload: 3 pop 45 0-49 ; 1,2 jab 0,-27 8-95
+users: 2,3 slide 15,0 0-74
+users: 0,1 slide -10,0 0-74
+users: 0 dip 14 @84,160 0-60 ; 3 dip 14 @160,150 30-95
+vector-two: 2 pop 36 @64,40 0-60 ; 1 pop 36 @216,192 30-92
+vector-two: 0 draw 0-90 ; 2,1 pop 30 50-100
+wall: 3/1,2/0 draw 0-96
+wall: 0,3 slide 24,0 0-80 ; 1,2 slide -24,0 0-80
+warehouse: 3 slide 0,-14 0-80
+warehouse: 2,3 dip 71 @128,128 0-93
+warehouse: 3/2 draw
+wave-sawtooth: 0 flow 1 0-98
+wave-sawtooth: 0 draw 0-95
+wave-sine: 0 flow 1 0-98
+wave-square: 0 draw 0-95
+wave-triangle: 0 draw 0-95
+wave-triangle: 0 dip 40 @128,128 0-60 ; 0 dip -14 @128,128 45-95
+webhooks-logo: 1/2/0 pop 34 0-96
+webhooks-logo: all swing 14 @128,136
+wifi-low: 0 pop 52 0-47 ; 1 pop 24 @128,204 9-78 ; 1 blink 85 20-82
+wifi-low: 0,1 pop 30 @128,216 0-85
+wifi-medium: 0,1,2 pop 20 @128,216 0-85
+wifi-none: 0 pop 60 0-44 ; 0 blink 95 20-87
+wifi-slash: 2,3/4,5/6/1 blink 94 0-92 ; 0 pop 12 @128,128 18-76
+wifi-slash: 0 draw 0-90
+x: 0/1 draw 0-92
+x-square: 1/2 draw 0-92
+x-square: 1,2 pop -45 0-55 ; 1,2 pop 30 40-95
+yarn: 1,2,3,4,5,6,7 turn 360 @128,128 0-98 ; 0 pinch 62 @128,224 0-84
+yarn: fill all slide 20,0 0-90 ; fill 3,7 tilt 20 @128,128 0-90

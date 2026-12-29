@@ -1,0 +1,25 @@
+play: 0 jab 22,0 0-72 ; 0 pop 10 @128,128 15-75 ; pour right through on 1
+play-circle: 0 pop -7 @128,128 0-48 ; 1 jab 18,0 12-80 ; 1 pop 18 @136,128 20-75 ; pour right through on 2
+play-pause: 2 jab 16,0 0-56 ; 0 slide 8,0 40-88 ; 1 slide -8,0 40-88 ; pour right through on 1
+pause: 1 slide 12,0 0-55 ; 0 slide -12,0 0-55 ; all pop 6 @128,128 45-90 ; pour down on 1
+pause-circle: 0 pop -10 @128,128 0-48 ; 1 slide 10,0 10-65 ; 2 slide -10,0 10-65 ; pour out @128,128 on 1
+stop: 0 slide 20,0 0-86 ; 0 tilt 10 @208,208 18-66 ; pour right on 2
+stop-circle: 1 pop -24 @128,128 0-50 ; 0 pop -6 @128,128 8-55 ; 1 pop 10 @128,128 50-88 ; pour out @128,128 on 1
+record: 1 pop -26 0-54 ; 0 pop 9 20-76 ; pour out @128,128 on 2
+eject: 1 jab 0,-26 0-78 ; 1 pop 10 @128,128 15-70 ; 0 slide 0,8 8-62 ; pour up through on 1
+eject-simple: 1 jab 0,-24 0-78 ; 0 slide 0,8 8-62 ; pour up through on 1
+fast-forward: all jab 14,0 0-52 ; all jab 18,0 30-88 ; pour right through on 2
+rewind: all jab -14,0 0-52 ; all jab -18,0 30-88 ; pour left through on 2
+fast-forward-circle: 1,2 jab 12,0 0-52 ; 1,2 jab 16,0 30-88 ; 0 slide 6,0 36-86 ; pour right through on 2
+rewind-circle: 1,2 jab -12,0 0-52 ; 1,2 jab -16,0 30-88 ; 0 slide -6,0 36-86 ; pour left through on 2
+skip-forward: 1 slide -20,0 0-55 ; all jab 20,0 18-86 ; pour right through on 2
+skip-back: 1 slide 20,0 0-55 ; all jab -20,0 18-86 ; pour left through on 2
+skip-forward-circle: 1 slide -14,0 0-55 ; 1,2 jab 14,0 18-86 ; pour right through on 2
+skip-back-circle: 1 slide 14,0 0-55 ; 1,2 jab -14,0 18-86 ; pour left through on 2
+repeat: 0,1 slide 10,0 0-35 ; 2,3 slide -10,0 0-35 ; all turn 180 @128,128 12-88 ; pour sweep @128,128 on 3
+repeat-once: 0,1,2,3 turn 180 @128,128 0-86 ; 4 pop 26 44-90 ; pour sweep @128,128 on 1
+shuffle: 0,2 jab 16,0 0-66 ; 4,3,1 jab 16,0 18-86 ; pour right through on 2
+shuffle-angular: 1,3,4 jab 16,0 0-66 ; 0,2 jab 16,0 18-86 ; pour right through on 2
+shuffle-simple: 2,1 jab 17,17 0-66 ; 4,3,0 jab 17,-17 18-86 ; pour right through on 2
+queue: 0/1/2 slide 12,0 0-68 ; 3 jab 12,0 22-88 ; 3 pop 16 @208,160 22-75 ; pour right on 1
+playlist: 0/1/2 slide 12,0 0-72 ; 3,4 slide 0,-16 15-68 ; 3,4 swing 12 @176,192 20-92 ; pour right on 1

@@ -1,0 +1,16 @@
+battery-high: line 3/2/1 dip 87 0-88 ; fill 1,2,3 pinch 78 @56,128 0-90 ; fill 4 slide -12,0 40-92
+battery-full: line 4/3/2/1 dip 90 0-93 ; fill 1,2,3,4 pinch 86 @56,128 0-93 ; 5 slide -13,0 40-96
+battery-vertical-high: line 4/3/2 pinch 82 0-88 ; fill 2,3,4 dip 78 @128,208 0-90 ; fill 0 slide 0,12 40-92
+battery-vertical-full: line 5/4/3/2 pinch 85 0-93 ; fill 2,3,4,5 dip 86 @128,208 0-93 ; 0 slide 0,13 40-96
+cloud-arrow-up: line 1,2 jab 0,-36 0-85 ; line 0,3 slide 0,-10 38-98 ; fill 1,2 jab 0,-24 0-85 ; fill 0,3 slide 0,-10 38-98
+cloud-arrow-down: line 2,3 jab 0,30 0-90 ; line 0,1 slide 0,-7 26-86 ; fill 2,3 jab 0,22 0-90 ; fill 0,1 slide 0,8 38-96
+code-block: line 0 slide -10,0 0-64 ; line 1 slide 10,0 0-64 ; line 2 draw 6-98 ; fill 0 slide -9,0 0-64 ; fill 1 slide 9,0 0-64 ; fill 2 flow 1 0-98
+line-vertical: 0 draw 0-76 ; 0 dip -8 @128,128 55-95
+barcode: 4/7/6/5 dip 64 0-84 ; 3,1 slide 9,0 0-50 ; 0,2 slide -9,0 43-93
+book-bookmark: 0 dip -34 @144,32 0-72 ; all tilt -10 @48,216 12-81
+chalkboard: line 2 slide -48,0 0-78 ; fill 3 draw 0-94
+chart-scatter: 3/1/2/4/6/5 pop 60 0-92 ; 3/1/2/4/6/5 slide 0,-12 0-92
+cards: 0 slide -12,12 0-70 ; 1 slide 12,-12 12-86
+cardholder: 2 slide 0,-14 0-76 ; 1 slide 0,8 0-60
+dresser: 1/2/0 pop 52 0-90 ; 1/2/0 slide 0,9 0-90
+faders-horizontal: 4 slide -32,0 0-78 ; 1 pinch 29 @40,80 0-78 ; 0 pinch -100 @216,80 0-78 ; 5 slide 32,0 18-96 ; 3 pinch -67 @40,176 18-96 ; 2 pinch 33 @216,176 18-96

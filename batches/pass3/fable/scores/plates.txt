@@ -1,0 +1,7 @@
+equals: 1 jab 0,12 0-64 ; 0 jab 0,-12 0-64 ; all pop 7 @128,128 42-90 ; pour right 0-36
+minus: 0 pinch 38 @128,128 0-72 ; line 0 jab 0,10 16-80 ; fill all pop -6 @128,128 16-80 ; pour right 0-36
+plus: line 0,1 pop 26 @128,128 0-74 ; fill 0,1 pop 36 @128,128 0-74 ; pour right 0-36
+x: 0,1 pop -26 @128,128 0-56 ; 0,1 pop 30 @128,128 44-90 ; pour right 0-36
+list-bullets: 3/4/5 pop 40 0-70 ; 0/1/2 pinch 60 @left 8-80 ; all slide 0,-8 24-90 ; pour right 0-40
+check: line 0 flow 1 0-60 ; fill 0 draw 0-70 ; 0 pop 12 @96,192 44-90 ; 0 tilt -7 @96,192 44-90 ; pour right 0-34
+check-square: 0 draw 0-78 ; 1 pop 6 @128,128 50-92 ; pour right 0-34

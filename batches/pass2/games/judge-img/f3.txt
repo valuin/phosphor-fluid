@@ -1,0 +1,4 @@
+pinwheel: 0,1,2,3 turn 360 @120,120 0-88 ; pour sweep @120,120 on 1
+strategy: 5,6 jab -9,-13 0-70 ; 1,2/3,4 pop 20 10-80 ; pour up on 1
+tree-palm: all lean 6 @128,224 0-88 ; 0,1 swing 5 @128,104 8-90 ; 2,3 swing 8 @128,104 14-92 ; pour up 4-50
+medal-military: all swing 8 @128,48 0-90 ; pour down 4-44

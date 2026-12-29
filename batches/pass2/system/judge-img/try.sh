@@ -1,0 +1,3 @@
+#!/bin/sh
+# try.sh "name: clauses" ... : scan peaks (outline filled spill) for candidate lines, without touching the score file
+cd "$(git rev-parse --show-toplevel)" && export AG_BROWSERS=2 && D=batches/pass2/system/judge-img && i=0 && for l in "$@"; do i=$((i+1)); echo "$l" > $D/try-$i.txt; node tools/scan.mjs $D/try-$i.json $D/try-$i.txt >/dev/null && node -e 'const r=JSON.parse(require("fs").readFileSync(process.argv[1]));console.log(String(Math.round(r[0][2])).padStart(4),String(Math.round(r[1][2])).padStart(4),"spill",Math.max(r[0][5],r[1][5]).toFixed(3)," ",process.argv[2])' $D/try-$i.json "$l"; rm -f $D/try-$i.txt $D/try-$i.json; done

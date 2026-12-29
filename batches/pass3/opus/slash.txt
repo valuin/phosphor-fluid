@@ -1,0 +1,36 @@
+cigarette-slash: 1,2 slide 0,-12 0-62 ; all shake 5,0 8-62 ; 3 jab 11,12 22-84 ; pour down-right on 3
+grains-slash: all lean 7 @128,224 0-62 ; 1 jab 11,12 22-84 ; pour down-right on 2
+chat-centered-slash: all pop 8 @128,224 0-60 ; 0 jab 11,12 22-84 ; pour down-right on 2
+chat-circle-slash: all pop 8 @32,224 0-60 ; 0 jab 11,12 22-84 ; pour down-right on 2
+chat-slash: all pop 8 @32,232 0-60 ; 0 jab 11,12 22-84 ; pour down-right on 2
+chat-teardrop-slash: all pop 8 @40,216 0-60 ; 0 jab 11,12 22-84 ; pour down-right on 2
+phone-slash: all swing 7 @128,128 0-62 ; 0 jab 11,12 22-84 ; pour down-right on 2
+drop-slash: all squash 8 @128,224 0-60 ; 0 jab 11,12 22-84 ; pour down-right on 2
+eye-slash: 1,2,3,4 dip 36 @128,128 0-60 ; 0 jab 11,12 22-84 ; pour down-right on 2
+pencil-simple-slash: all swing 8 @40,216 0-62 ; 1 jab 11,12 22-84 ; pour down-right on 2
+pencil-slash: all tilt 7 @40,216 0-62 ; 2 jab 11,12 22-84 ; pour down-right on 2
+selection-slash: all pop -11 @128,128 0-60 ; line 6 jab 11,12 22-84 ; pour down-right on 2
+gps-slash: all tilt 11 @128,128 0-62 ; 4 jab 11,12 22-84 ; pour down-right on 2
+camera-slash: 1 pop -40 @128,136 0-60 ; all tilt -5 @128,208 0-60 ; 0 jab 11,12 22-84 ; pour down-right on 3
+ear-slash: all tilt -6 @128,180 0-62 ; 0 jab 11,12 22-84 ; pour down-right on 2
+microphone-slash: all tilt -8 @128,232 0-62 ; 1 jab 11,12 22-84 ; pour down-right on 2
+speaker-simple-slash: all slide 8,0 0-60 ; 2 jab 11,12 22-84 ; pour down-right on 2
+speaker-slash: all slide 8,0 0-60 ; 0 jab 11,12 22-84 ; pour down-right on 2
+subtitles-slash: 0,2,3,4 pinch 30 0-60 ; all pop 7 @128,128 0-60 ; 1 jab 11,12 22-84 ; pour down-right on 3
+video-camera-slash: 0 pinch 26 @200,128 0-60 ; all tilt -6 @80,144 0-62 ; 1 jab 11,12 22-84 ; pour down-right on 3
+waveform-slash: 0,2,3,4,5,6,7 dip 50 @128,128 0-60 ; 1 jab 13,14 22-84 ; pour down-right on 2
+webcam-slash: 4,6 slide 9,0 0-60 ; all tilt 6 @128,208 0-62 ; 1 jab 11,12 22-84 ; pour down-right on 3
+push-pin-simple-slash: all slide 0,-10 0-60 ; 2 jab 11,12 22-84 ; pour down-right on 2
+push-pin-slash: all slide 9,-9 0-60 ; 1 jab 11,12 22-84 ; pour down-right on 2
+text-t-slash: all slide 0,-8 0-60 ; 0 jab 11,12 22-84 ; pour down-right on 2
+shield-slash: all jab 0,-9 0-62 ; 0 jab 11,12 22-84 ; pour down-right on 2
+bell-simple-slash: all swing 8 @128,32 0-62 ; 0 jab 11,12 22-84 ; pour down-right on 2
+bell-slash: all swing 8 @128,32 0-62 ; 0 jab 11,12 22-84 ; pour down-right on 2
+bluetooth-slash: all pinch 26 @128,128 0-60 ; 1 jab 11,12 22-84 ; pour down-right on 2
+cell-signal-slash: line 0,1,3,4,5,6 dip 40 @bottom 0-60 ; fill all pinch 10 @32,208 0-60 ; 2 jab 11,12 22-84 ; pour down-right on 3
+cloud-slash: all slide 9,0 0-60 ; 0 jab 11,12 22-84 ; pour down-right on 2
+device-mobile-slash: all tilt 5 @128,232 0-62 ; 0 jab 11,12 22-84 ; pour down-right on 2
+lightning-slash: all jab -3,8 0-60 ; 0 jab 11,12 22-84 ; pour down-right on 2
+network-slash: 0,1,2 pop 16 0-60 ; 3 jab 11,12 22-84 ; pour down-right on 2
+wifi-slash: all pop 6 @128,216 0-60 ; 0 jab 11,12 22-84 ; pour down-right on 2
+calendar-slash: all swing 6 @128,40 0-62 ; all jab 8,9 22-84 ; pour down-right on 2

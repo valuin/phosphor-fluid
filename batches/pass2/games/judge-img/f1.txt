@@ -1,0 +1,13 @@
+castle-turret: all jab 18,0 0-74 ; pour right through on 1
+target: all jab -9,9 0-58 ; all pop 8 @128,128 30-86 ; pour in @128,128 on 1
+disco-ball: 0,1,2,3 swing 12 @112,16 0-90 ; 6,7/4,5 pop 26 10-90 ; pour out @112,152 on 2
+disco-ball@bold: 0,1,2,3 swing 12 @112,16 0-90 ; 6,7/4,5 pop 26 10-90
+racquet: all jab -10,10 0-70 ; all strike 9 @70,186 0-74 ; pour up-right on 2
+ranking: all dip -13 @128,208 0-70 ; 3 pop 40 @126,116 30-86 ; pour up on 1
+strategy: line 6 draw -1 0-70 ; fill 5,6 pop 16 @152,96 0-70 ; line 5 pop 26 @164,60 46-88 ; 1,2/3,4 pop 20 10-80 ; pour up on 1
+pinwheel: 0,1,2,3 turn 180 @120,120 0-88 ; pour sweep @120,120 on 1
+medal-military: 0 swing 10 @128,152 0-90 ; pour down 4-44
+horse: all slide 0,-6 10-55 ; all tilt 14 @144,216 0-58 ; 1 dip 80 55-90
+virtual-reality: 0,2,3 slide 14,0 6-60 ; 0,2,3 slide -10,0 40-88 ; all tilt -7 @128,128 0-74 ; pour right 0-40
+bomb: 1 blink 78 24-63 ; all shake 5,0 42-86 ; 1 swing 14 @112,64 0-70 ; pour down-left on 2
+hockey: all shake 6,0 42-78 ; 0,1 strike 14 @128,144 0-65 ; 2,3,4 strike -14 @128,144 0-65 ; pour down on 2

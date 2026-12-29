@@ -1,0 +1,28 @@
+toilet: 1 tilt 52 @96,64 0-46 ; 1 slide 0,7 0-46 ; all shake 7,0 30-95
+tornado: 0/1/2/3/4/5/6 shake 27,0 0-100 ; all lean -10 @128,232 10-96
+trademark: 1,2 slide 0,-18 0-55 ; 3 slide 0,-18 18-73 ; all jab 0,9 45-95
+trademark: 1/2/3 draw 0-95
+trademark-registered: 1 draw 0-80 ; 2 draw 40-95
+train-regional: 3 pinch 70 0-54 ; all pop -36 @128,200 0-90
+train-simple: 4,5 pop 60 0-50 ; all swing 7 @128,240 5-100
+translate: 2,3,4,5 pop 20 @32,104 0-52 ; 0,1 pop 20 @240,216 38-94
+tray: 1 slide 0,-36 0-90
+tray: 1 slide 0,18 0-70 ; all jab 0,10 30-95
+treasure-chest: 3 dip 64 @128,96 0-64 ; 1,2,3 slide 0,-18 15-90
+treasure-chest: 3 slide 0,-20 0-70 ; all jab 0,-12 22-93
+trend-up: 0 draw 0-90 ; 1 slide 10,-10 50-100
+trend-up: 1 jab 14,-14 0-80
+trend-up: 0,1 draw
+trend-up: all jab 22,-22 0-80
+triangle: 0 draw 0-86
+triangle-dashed: 4/3/1/0/2/5 draw 0-100
+trolley-suitcase: all slide -17,0 0-92 ; 4,5 jab 0,-18 8-74 ; 4,5 tilt 7 @152,152 14-82
+union: 0 draw 0-95
+unite: 2 slide -14,-14 0-80 ; 3 slide 14,14 0-80
+unite-square: line 1/2/3 draw 0-92 ; fill 0 slide 10,10
+upload: 3 pop 45 0-49 ; 3 blink 95 18-77 ; 1,2 jab 0,-27 8-95
+user-check: 0 dip 16 @108,160 0-53 ; 2 draw 12-84
+user-circle-check: 3 draw 0-72 ; 0 dip 17 @128,160 40-92
+user-gear: 2,3,4,5,6,7,8 turn -360 @224,136 0-95 ; 0 tilt 12 @108,160 0-78
+user-switch: 2,3,4,5 turn 180 @128,128 0-98 ; 0,1 pop -27 @128,128 0-73
+users: 2,3 slide 15,0 0-74 ; 0,1 slide -9,0 14-92 ; 0 tilt 10 @84,160 27-92

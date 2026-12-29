@@ -1,0 +1,10 @@
+storefront: 2/3/4 dip 24 @top 20-88 ; all slide 0,-8 0-48 ; all squash 6 @128,216 38-84
+warehouse: line 2,3 dip 60 @128,128 0-84 ; fill 3 slide 0,-14 0-84 ; all squash 5 @128,192 34-84 ; pour down 34-72
+garage: line 2,3,4 dip 60 @128,136 0-84 ; all slide 0,-8 0-46 ; all squash 5 @128,200 38-84 ; pour down 34-72
+barn: line 2,3,4 pinch 45 @72,160 0-88 ; fill 5 pop 40 0-60 ; all squash 6 @128,200 26-84 ; pour right on 1
+jar: line 1,2,3 slide 0,-14 0-62 ; all slide 0,-6 0-60 ; all tilt -8 @128,232 6-66 ; pour up on 1
+jar-label: line 1,2,3 slide 0,-14 0-62 ; all slide 0,-6 0-60 ; all tilt 8 @128,232 6-66 ; pour up on 1
+bathtub: 4 swing 12 @56,104 0-70 ; all squash 5 @128,216 24-86 ; pour up wet 16-62
+cheese: all tilt -9 @24,192 0-58 ; all squash 6 @128,192 46-88
+cherries: all swing 14 @124,31 0-90 ; all dip -8 @128,31 6-66 ; pour down on 1
+desk: 5,6 slide 0,12 0-76 ; 5/6 pinch -40 20-86 ; all squash 5 @128,192 0-76

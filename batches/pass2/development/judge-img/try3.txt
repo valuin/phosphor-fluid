@@ -1,0 +1,1 @@
+graphics-card: all jab 0,14 0-60 ; 5 turn 180 @176,120 0-90 ; 7 turn 180 @80,120 0-90 ; pour up on 1

@@ -1,0 +1,16 @@
+file-archive: line 5/3/4 slide 0,-12 0-78 ; line 5/3/4 pop 38 0-78 ; fill all pinch 22 @128,128 0-60 ; fill all dip 10 @128,224 10-66 ; fill all pop 6 50-94
+film-strip: 1,4,5,6,7 slide -28,0 0-88 ; 2,3 flow -1 0-95
+dots-three: 2/0/1 slide 0,-22 0-95 ; 2/0/1 pop 38 0-95
+door-open: 2,3 slide -38,0 0-94
+currency-inr: 2 draw 0-90 ; 1/0 slide 12,0 45-100
+currency-jpy: 0 slide 0,21 0-84 ; 1 pinch 46 12-78 ; 0 pinch 46 23-89
+currency-krw: 1 pinch 19 0-87 ; 0 dip 21 @bottom 18-74
+currency-ngn: 1 slide 0,-25 0-86 ; 0 slide 0,25 0-86
+currency-rub: 0 slide 0,17 0-81 ; 0 pinch -46 @left 8-85
+currency-gbp: 0 slide 22,0 0-72 ; 0 pinch -36 @right 0-72 ; 1 tilt -8 @84,208 28-94
+selection: 0 slide 22,0 0-90 ; 3 slide 0,22 0-90 ; 1 slide -22,0 0-90 ; 5 slide 0,-22 0-90
+selection-plus: line 7,8 turn 90 @216,216 0-70 ; line 7,8 pop 25 @216,216 0-66 ; 0 slide 20,0 10-90 ; 3 slide 0,20 10-90 ; 1 slide -20,0 10-90 ; 4 slide 0,-20 10-90
+selection-foreground: 0,1,2,3,4,5,6,7 slide -12,12 0-88 ; 8 slide 12,-12 10-94
+sidebar-simple: line 0 slide -46,0 0-93 ; fill 0 slide -30,0 0-93
+solar-roof: 5/1/2 draw 0-84 ; line 3 flow 1 40-100
+shipping-container: 2 tilt 83 @72,128 0-60 ; all slide 0,-24 27-94 ; all swing 5 @128,0 28-100

@@ -1,0 +1,4 @@
+person: all slide 0,-10 14-80 ; 0 tilt 14 @128,64 0-66 ; pour up on 1
+person-simple: all slide 0,-9 6-70 ; 3 swing 12 @128,112 0-90 ; pour up on 1
+smiley-meh: 2,3 slide 11,-12 0-76 ; all slide 0,7 14-84 ; 1 tilt -13 8-80
+smiley-wink: 2 pinch -45 4-62 ; all slide 7,-5 8-80 ; 3 tilt -10 0-74 ; pour out @164,108 on 1

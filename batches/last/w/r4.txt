@@ -1,0 +1,19 @@
+cloud-arrow-up: fill 1,2 jab 0,-24 0-90
+cloud-arrow-down: fill 2,3 jab 0,22 0-90 ; fill all slide 0,8 36-96
+code-block: fill 0 slide -9,0 0-64 ; fill 1 slide 9,0 0-64 ; fill 2 slide 10,10 14-90
+barcode: fill 3,1 slide 9,0 0-50 ; fill 0,2 slide -9,0 43-93 ; fill 4,5,6,7 dip 60 10-88
+chart-scatter: fill 1,2,3,4,5,6 slide 9,-9 0-90
+faders-horizontal: fill 0,1,4 slide -20,0 0-80 ; fill 2,3,5 slide 20,0 14-96
+dots-three: fill 2 slide 0,-16 0-50 ; fill 0 slide 0,-16 20-70 ; fill 1 slide 0,-16 40-92
+currency-inr: fill 1/0 slide 12,0 0-90
+currency-gbp: fill 0 slide 14,0 0-72 ; fill all pinch 80 0-90
+currency-krw: fill all pinch 88 0-90
+selection: fill 7 slide 12,12 0-88 ; fill 2 slide -12,12 0-88 ; fill 4 slide -12,-12 0-88 ; fill 6 slide 12,-12 0-88
+solar-roof: fill 5/1/2 pop 40 0-90 ; fill 0 slide 0,-12 0-90
+record: fill 1 pop -40 0-60 ; fill 0 pop 9 30-90
+paperclip-horizontal: fill 0 draw 0-90
+at: fill all turn 360 0-92
+barn: line 2,3,4 pinch 52 @72,160 0-92 ; fill 3,4 draw 0-92
+apple-logo: 1 swing 26 @136,40 0-100
+film-strip: line 1,4,5,6,7 slide -46,0 0-88 ; fill 2,3,4,5,6,7,1 slide -20,0 0-88
+sidebar-simple: line 0 slide -56,0 0-92 ; fill 1 pinch 26 @32,128 0-92

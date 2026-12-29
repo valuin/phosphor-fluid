@@ -1,0 +1,27 @@
+app-window  0[32,48,224,208] 1[56,72,80,96] 2[96,72,120,96]  | filled: solid 0; cut out, moves on its own 1,2
+backspace  0[16,48,224,208] 1[112,104,160,152] 2[112,104,160,152]  | filled: solid 0; cut out, moves on its own 1,2
+battery-charging  0[16,64,216,192] 1[248,96,248,160] 2[100,96,132,160]  | filled: solid 0; ink line 1; cut out, moves on its own 2
+battery-charging-vertical  0[112,104,144,168] 1[96,8,160,8] 2[64,40,192,240]  | filled: solid 2; ink line 1; cut out, moves on its own 0
+battery-empty  0[16,64,216,192] 1[248,96,248,160]  | filled: ink line 0,1
+battery-full  0[16,64,216,192] 1[176,96,176,160] 2[136,96,136,160] 3[96,96,96,160] 4[56,96,56,160] 5[248,96,248,160]  | filled: solid 0; ink line 1,2,3,4,5
+battery-high  0[16,64,216,192] 1[136,96,136,160] 2[96,96,96,160] 3[56,96,56,160] 4[248,96,248,160]  | filled: solid 0; ink line 1,2,3,4
+battery-low  0[16,64,216,192] 1[56,96,56,160] 2[248,96,248,160]  | filled: ink line 0,1,2
+battery-medium  0[16,64,216,192] 1[96,96,96,160] 2[56,96,56,160] 3[248,96,248,160]  | filled: ink line 0,1,2,3
+battery-plus  0[116,100,116,156] 1[88,128,144,128] 2[16,64,216,192] 3[248,96,248,160]  | filled: solid 2; ink line 3; cut out, moves on its own 0,1
+battery-plus-vertical  0[96,8,160,8] 1[64,40,192,240] 2[128,112,128,168] 3[100,140,156,140]  | filled: solid 1; ink line 0; cut out, moves on its own 2,3
+battery-vertical-empty  0[96,8,160,8] 1[64,40,192,240]  | filled: ink line 0,1
+battery-vertical-full  0[96,8,160,8] 1[64,40,192,240] 2[96,80,160,80] 3[96,120,160,120] 4[96,160,160,160] 5[96,200,160,200]  | filled: solid 1; ink line 0,2,3,4,5
+battery-vertical-high  0[96,8,160,8] 1[64,40,192,240] 2[96,120,160,120] 3[96,160,160,160] 4[96,200,160,200]  | filled: solid 1; ink line 0,2,3,4
+battery-vertical-low  0[96,8,160,8] 1[64,40,192,240] 2[96,200,160,200]  | filled: ink line 0,1,2
+battery-vertical-medium  0[96,8,160,8] 1[64,40,192,240] 2[96,160,160,160] 3[96,200,160,200]  | filled: ink line 0,1,2,3
+battery-warning  0[248,96,248,160] 1[16,64,216,192] 2[116,96,116,124] 3[104,144,128,168]  | filled: solid 1; ink line 0; cut out, moves on its own 2,3
+battery-warning-vertical  0[128,96,128,136] 1[116,160,140,184] 2[96,8,160,8] 3[64,40,192,240]  | filled: solid 3; ink line 2; cut out, moves on its own 0,1
+bell  0[96,192,160,224] 1[40,32,216,192]  | filled: solid 0,1
+bell-ringing  0[96,192,160,224] 1[184,24,220,64] 2[36,24,72,64] 3[40,40,216,192]  | filled: solid 0,1,2,3
+bell-simple  0[96,224,160,224] 1[40,32,216,192]  | filled: solid 1; ink line 0
+bell-simple-ringing  0[96,224,160,224] 1[184,24,220,64] 2[36,24,72,64] 3[40,40,216,192]  | filled: solid 1,2,3; ink line 0
+bell-simple-slash  0[48,40,208,216] 1[96,224,160,224] 2[40,63,186,192] 3[92,32,211,172]  | filled: solid 2,3; ink line 0,1
+bell-simple-z  0[96,224,160,224] 1[112,96,144,144] 2[40,32,216,192]  | filled: solid 2; ink line 0; cut out, moves on its own 1
+bell-slash  0[48,40,208,216] 1[96,192,160,224] 2[92,32,211,172] 3[40,63,186,192]  | filled: solid 1,2,3; ink line 0
+bell-z  0[112,96,144,144] 1[96,192,160,224] 2[40,32,216,192]  | filled: solid 1,2; cut out, moves on its own 0
+bluetooth  0[128,32,192,128] 1[128,128,192,224] 2[64,80,128,128] 3[64,128,128,176]  | filled: solid 0,1; ink line 2,3

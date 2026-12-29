@@ -1,0 +1,23 @@
+# Lines copied from src/scores on 2026-12-29, with the clause this pass proposes at the end: wait = a waiting sign, runs whenever it is on the page; loop = may keep going while its control is busy. check, clock and timer are here unchanged, for the tests.
+arrow-clockwise: all turn 360 @128,128 0-88 ; all pop 7 @128,128 58-90 ; pour sweep @128,128 34-98 ; loop
+arrow-counter-clockwise: all turn -360 @128,128 0-88 ; all pop 7 @128,128 58-90 ; pour unsweep @128,128 34-98 ; loop
+arrows-clockwise: all turn 180 @128,128 0-88 ; all pop -9 0-62 ; pour sweep @128,128 on 1 ; loop
+arrows-counter-clockwise: all turn -180 @128,128 0-88 ; all pop -9 0-62 ; pour unsweep @128,128 on 1 ; loop
+circle-notch: all turn 360 @128,128 0-90 ; pour sweep @128,128 on 1 ; wait
+check: line 0 flow 1 0-60 ; fill 0 draw 0-70 ; 0 pop 12 @96,192 44-90 ; 0 tilt -7 @96,192 44-90 ; pour right 0-34
+cloud-arrow-down: 2,3 jab 0,15 0-72 ; all slide 0,7 28-86 ; pour down through on 1 ; loop
+cloud-arrow-up: 1,2 jab 0,-15 0-72 ; all slide 0,-7 28-86 ; pour up through on 1 ; loop
+dots-three: 2/0/1 slide 0,-18 0-84 ; 2/0/1 pop 24 0-84 ; all slide 0,-6 36-90 ; pour right 0-38 ; loop
+download: 1,2 jab 0,20 0-68 ; 0,3 slide 0,8 28-84 ; 3 pop 40 42-90 ; pour down through on 1 ; loop
+download-simple: 0,2 jab 0,22 0-72 ; 1 slide 0,8 28-86 ; pour down through on 1 ; loop
+gear: all turn 90 @128,128 0-82 ; pour sweep @128,128 on 1 ; loop
+spinner: all turn 90 @128,128 0-88 ; pour sweep @128,128 on 1 ; wait
+spinner-ball: all turn 360 @128,128 0-90 ; pour sweep @128,128 on 1 ; wait
+spinner-gap: all turn 360 @128,128 0-90 ; 0/1/2/3/4/5/6 blink 50 0-88 ; pour sweep @128,128 4-58 ; wait
+upload: 1,2 jab 0,-20 0-68 ; 0,3 slide 0,-8 28-84 ; 3 pop 40 42-90 ; pour up through on 1 ; loop
+upload-simple: 0,2 jab 0,-22 0-72 ; 1 slide 0,-8 28-86 ; pour up through on 1 ; loop
+clock: 1 turn 360 @128,128 0-90 ; pour sweep @128,128 on 1
+hourglass: all slide 0,-12 0-54 ; all turn 180 @128,128 0-76 ; pour down wet 30-86 ; loop
+hourglass-medium: all tilt -8 @128,128 0-46 ; line 2 stretch 0,24 @top 8-74 ; 3 slide 0,14 14-82 ; 3 pinch 30 @128,88 14-82 ; pour down wet on 3 ; loop
+hourglass-simple: all slide 0,-10 0-52 ; all turn 180 @128,128 0-76 ; pour down wet 30-86 ; loop
+timer: 2 jab 0,14 0-28 ; 0 squash 5 @128,224 8-38 ; 1 turn 360 @128,136 15-88 ; 2 jab 0,12 76-100 ; pour sweep @128,136 on 3

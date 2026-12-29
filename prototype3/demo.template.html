@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Afterglow: one script line per icon</title>
+<!-- Icon geometry: Phosphor Icons, MIT License, Copyright (c) 2023 Phosphor Icons -->
+<style>
+:root{color-scheme:light dark;--fg:var(--foreground,light-dark(#1c1c1f,#f3f3f5));--mut:var(--muted-foreground,light-dark(#6b6b74,#a0a0aa));--line:var(--border,light-dark(#e2e2e7,#34343b));--hov:var(--muted,light-dark(#f2f2f5,#26262b))}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 var(--font-sans,system-ui);color:var(--fg)}
+.top{display:grid;gap:8px;justify-items:start}h2{font-size:14px;font-weight:600;margin:0}section{margin-top:26px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:6px}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;border-radius:8px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;padding:3px;gap:2px}.seg button{padding:9px 12px;color:var(--mut)}.seg [aria-pressed=true]{background:var(--hov);color:var(--fg)}
+.play{padding:10px 14px;border:1px solid var(--line);white-space:nowrap}button:focus-visible{outline:2px solid var(--ring,#5b8def);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(8,1fr);gap:4px}.grid button{aspect-ratio:1;display:grid;place-items:center}.grid span{display:block;width:44px;height:44px;pointer-events:none}.grid svg{display:block;width:100%;height:100%}
+.calm{--ag-tempo:1.25;--ag-force:.5;--ag-bounce:0}.normal{--ag-tempo:1;--ag-force:1;--ag-bounce:.5}.loud{--ag-tempo:.85;--ag-force:1.35;--ag-bounce:1}
+@media(hover:hover){.grid button:hover,.play:hover{background:var(--hov)}}@media(max-width:560px){.grid{grid-template-columns:repeat(4,1fr)}}
+</style></head><body><div class="top"><div class="seg" id="ver" role="group" aria-label="Version"></div><div class="seg" id="feel" role="group" aria-label="Character"></div></div><main id="m" class="normal"></main>
+<script>/*CODE*/
+/*OLD*/
+const m=document.getElementById('m'),pairs=[];let now=true;
+const seg=(id,opts,on,f)=>opts.forEach(([v,l])=>{const b=document.createElement('button');b.textContent=l;b.setAttribute('aria-pressed',v===on);b.onclick=()=>{[...b.parentNode.children].forEach(x=>x.setAttribute('aria-pressed',x===b));f(v)};document.getElementById(id).append(b)});
+seg('ver',[[false,'Shared recipes'],[true,'Own script']],true,v=>{now=v;pairs.forEach(p=>{const a=p.g,b=v?p.b:p.a;cancelAnimationFrame(a.raf);b.fill=a.fill;b.level=a.fill;b.stage=null;b.rest();p.g=b})});
+seg('feel',[['calm','Calm'],['normal','Normal'],['loud','Loud']],'normal',v=>{m.className=v});
+for(const[t,l]of[['Health','heartbeat pill syringe stethoscope thermometer first-aid bell calendar-check'],['Play','game-controller trophy rocket sword heart lightning barbell dice-five'],['Money','wallet vault bank chart-line-up lock credit-card coins piggy-bank'],['Everything else','cactus scissors acorn windmill metronome umbrella fork-knife wifi-high']]){const s=document.createElement('section');s.innerHTML='<div class="row"><h2>'+t+'</h2><button class="play">Play row</button></div><div class="grid"></div>';const mine=[];
+for(const n of l.split(' ')){const b=document.createElement('button'),h=document.createElement('span');b.setAttribute('aria-label',n.replace(/-/g,' '));b.setAttribute('aria-pressed',false);b.append(h);const p={a:oldGlyph(h,n),b:new Glyph(h,D[n])};p.g=p.b;pairs.push(p);const go=t=>{p.g.play(t);b.setAttribute('aria-pressed',!!p.g.fill)};mine.push(go);b.onpointerenter=e=>{if(e.pointerType==='mouse')p.g.play()};b.onclick=()=>go(true);s.lastChild.append(b)}
+s.querySelector('.play').onclick=()=>mine.forEach((g,i)=>setTimeout(()=>g(true),i*130));m.append(s)}
+</script></body></html>

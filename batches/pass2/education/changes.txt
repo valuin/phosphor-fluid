@@ -1,0 +1,1 @@
+graduation-cap: all slide 0,-16 0-84 ; all tilt -9 @128,96 4-84 ; line 1 swing 18 @128,96 11-90 ; pour up on 1

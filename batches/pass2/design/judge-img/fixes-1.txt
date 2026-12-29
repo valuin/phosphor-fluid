@@ -1,0 +1,11 @@
+align-center-horizontal: 3 pinch 24 @128,84 0-70 ; 4 pinch 24 @128,172 8-78 ; pour in @128,128 on 1
+align-center-horizontal-simple: 0 pinch 26 @128,128 0-78 ; pour in @128,128 on 1
+align-center-vertical: 4 dip 24 @84,128 0-70 ; 3 dip 24 @172,128 8-78 ; pour in @128,128 on 1
+align-center-vertical-simple: 0 dip 26 @128,128 0-78 ; pour in @128,128 on 1
+scissors: line 0,4 tilt -14 @136,128 0-48 ; line 1,2,3 tilt 14 @136,128 0-48 ; fill all dip 18 @136,128 0-48 ; all jab 18,0 30-88 ; pour right 40-76
+sidebar: line 0 slide -46,0 0-86 ; line 2/3/4 pinch 60 @24,128 0-86 ; fill 2/3/4 draw 0-86 ; fill all slide -10,0 0-80 ; pour right 34-70
+sidebar-simple: line 0 slide -46,0 0-86 ; fill all slide -10,0 0-80 ; pour right 34-70
+layout: line 0 slide -26,0 0-60 ; 1 slide 0,16 40-90 ; 0 dip 15 @104,208 40-90 ; pour right 28-62
+intersect: line 0 slide 9,9 0-74 ; line 1 slide -9,-9 0-74 ; line 2,3 pop 20 @128,128 16-78 ; fill all pop -9 @128,128 0-74 ; pour out @128,128 on 1
+subtract: line 0 slide -14,-14 0-80 ; fill all pop 8 @211,211 0-80 ; pour down-right on 1
+subtract-square: line 0 slide -14,-14 0-80 ; fill all pop 8 @216,216 0-80 ; pour down-right on 1

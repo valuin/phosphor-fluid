@@ -1,0 +1,8 @@
+bell: all swing 16 @128,32 ; 0 shake 15,0 8-100
+trash: 0,4 tilt -24 @56,56 0-85 ; 1,2 slide 0,16 10-72 ; 0,4 swing -4 @56,56 60-100
+house: 0 slide 0,-18 0-54 ; 0 pop 7 @128,128 0-50 ; 0 squash 6 @128,216 44-94
+cooking-pot: 3,4,5 shake 0,5 0-80 ; 0,2/1 dip 83 @bottom 0-77 ; 0/2/1 blink 88 19-96
+user: 0 tilt 15 @128,160 0-79 ; 0 dip 12 @128,160 8-57 ; line 1 pinch -8 @128,160 24-84
+gear: all turn 90 @128,128 0-89
+camera: 1 pop -60 @128,132 0-58 ; 1 pop 18 @128,132 54-92 ; all tilt -5 @128,208 10-52
+folder: 0 dip 18 @128,208 0-88 ; 1 dip -72 @80,48 0-88

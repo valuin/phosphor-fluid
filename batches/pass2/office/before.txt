@@ -1,0 +1,138 @@
+# office: Phosphor's own category. How to write a line: docs/writing-scores.md
+archive: line 0 slide 0,-20 0-60 ; line 0 tilt -8 @128,76 8-62 ; fill 2 slide 0,28 0-76 ; fill all slide 0,10 20-92
+box-arrow-down: 2,3 jab 0,17 0-76 ; 3 pop 19 @128,184 12-66 ; 0,1 slide 0,8 33-83
+box-arrow-up: 0,1 squash 9 @128,216 0-48 ; 2,3 slide 0,-26 12-80 ; 3 pop 18 @128,104 25-75 ; 0,1 squash 5 @128,216 62-100
+briefcase: all slide 0,-20 0-80 ; all tilt 8 @128,32 7-84 ; line 3 slide 0,9 19-79
+briefcase-metal: 1 dip 67 @128,64 0-65 ; all jab 0,-17 26-92
+cards: line 1 slide 16,-14 5-82 ; line 1 tilt 8 @144,112 5-82 ; line 0 slide -10,8 5-82 ; line 0 tilt -6 @112,144 5-82 ; fill all jab -21,12 0-87 ; fill all strike -9 @112,208 0-87
+cards-three: 2 slide 0,-20 0-72 ; 1 slide 0,-10 8-76 ; 0 slide 0,12 16-88
+clipboard: line 1 dip 55 @128,40 0-68 ; fill 1 pinch 38 0-64 ; all tilt -7 @128,40 24-94
+clipboard-text: line 3 dip 50 @128,40 0-46 ; 1/0 draw 8-98
+copy: 0 draw 0-85 ; 1 pop 7 @104,152 0-45
+copy-simple: 0 slide -22,22 0-82 ; 1 slide 11,-11 0-82
+cursor-text: line all slide 42,0 0-95 ; fill 0,1,2,3 slide 40,0 0-95 ; 0,1,2,3 blink 98 10-42 ; 0,1,2,3 blink 98 52-85
+file: all slide 0,-14 0-62 ; all tilt -6 @48,224 10-72 ; all squash 6 @128,224 52-96 ; line 1 draw 15-80
+file-archive: line 5/3/4 slide 0,-12 0-78 ; line 5/3/4 pop 38 0-78 ; fill all pinch 22 @128,128 0-60 ; fill all dip 10 @128,224 10-66 ; fill all pop 4 50-94
+file-archive@bold: 3/4 slide 0,-12 0-78 ; 3/4 pop 38 0-78
+file-arrow-down: 2,3 jab 0,12 0-68 ; 2,3 slide 0,-16 0-44 ; all slide 0,9 40-92
+file-arrow-up: 2,3 jab 0,-16 12-78 ; all slide 0,-12 32-90
+file-audio: 0 jab 8,0 0-50 ; 1 slide 14,0 12-82 ; 1 pop 24 12-82 ; 1 blink 65 25-92
+file-c: 0 slide 0,10 0-58 ; 0 pop 16 @60,180 10-68 ; 1,2 slide 0,-8 35-92
+file-c-sharp: 0 slide 0,10 0-48 ; 3,4,5,6 slide 0,10 22-72 ; 3,4,5,6 pop 14 @144,176 28-78 ; 1,2 slide 0,-8 52-96
+file-cloud: 2 slide 10,-12 0-78 ; 2 pop 8 @92,180 12-72 ; 1,0 slide 0,-6 32-90
+file-code: 2 jab 8,0 0-72 ; 1 jab -8,0 0-72 ; 1,2 pop 21 @128,152 15-70
+file-cpp: 0 slide 0,15 0-50 ; 3,4 turn 90 @128,180 12-74 ; 5,6 turn 90 @196,180 30-92 ; 3,4/5,6 pop 16 14-92
+file-cpp@bold: 0 slide 0,15 0-50 ; 3,4 turn 90 @128,180 12-74 ; 5,6 turn 90 @200,180 30-92 ; 3,4/5,6 pop 16 14-92
+file-css: 2/3/4 lean 18 @128,208 0-96 ; 2/3/4 slide 0,12 0-96
+file-csv: 0 slide -7,10 0-52 ; 1 slide 0,10 18-68 ; 4 slide 7,10 36-86 ; 2,3 slide 0,-8 56-98
+file-dashed: 2/1/4/6/0/5 blink 80 0-92 ; 3 blink 80 15-48 ; all pop 8 @128,128 10-75
+file-doc: 0,4,1 slide 0,20 0-68 ; 0/4/1 blink 68 12-90
+file-html: 2,3,6 slide 0,11 0-36 ; 4,5 slide 0,11 16-52 ; 7 slide 0,11 32-68 ; 8 slide 0,11 48-84 ; 0,1 slide 0,-7 62-100
+file-image: 0 dip -16 @88,224 0-68 ; 0 pop 10 @88,224 10-72 ; 1,2 slide 0,-6 32-90
+file-ini: 0,2 slide 0,21 0-62 ; 1 slide 0,-10 12-74 ; 0,2 slide 0,-9 44-94 ; 1 slide 0,16 45-96
+file-jpg: 4,2,3 blink 94 0-55 ; 4,2,3 pop 15 @128,180 22-78
+file-js: 3 slide 0,11 0-48 ; 2 slide 0,11 24-72 ; 3/2 pop 14 10-78 ; 0,1 slide 0,-8 52-96
+file-jsx: 3 slide 0,14 0-42 ; 2 slide 0,14 18-60 ; 4,5 tilt 20 @188,180 32-92 ; 4,5 pop 14 @188,180 38-82
+file-lock: line 1 tilt 34 @104,184 0-66 ; fill 0,1 tilt 15 @104,184 0-66 ; 0,1 slide 0,10 38-84
+file-magnifying-glass: 2,3 slide -14,-10 0-52 ; 2,3 slide 12,8 35-88 ; 2,3 pop 18 @128,152 20-78
+file-md: 3 slide 0,18 0-56 ; 2 slide 0,18 20-76 ; 3,2 pop 9 @106,180 15-75
+file-minus: 2 pinch -34 @128,152 0-65 ; 2 pop 16 @128,152 0-65 ; 0,1 shake 7,0 20-74
+file-pdf: 2,3,0,1 slide 0,19 0-60 ; 2,3,0,1 pop 12 @128,180 12-64 ; all slide 0,7 32-80
+file-plus: 2,3 turn 90 @128,152 0-78 ; 2,3 pop 22 @128,152 0-68 ; 0,1 slide 0,-10 20-80
+file-png: 0,4,3 pop 18 @128,180 0-76 ; 4 blink 80 12-65
+file-ppt: 2,3,0,1 slide 19,0 0-78 ; 2/3/0,1 blink 65 0-88
+file-py: 2 slide 0,11 0-46 ; 3,4 slide 0,11 22-70 ; 2 tilt -8 0-52 ; 3,4 tilt 8 22-76 ; 0,1 slide 0,-8 52-96
+file-rs: 1,3 slide 0,11 0-46 ; 4 slide 0,11 22-70 ; 1,3 pop 12 @66,180 5-50 ; 4 pop 12 @130,180 28-74 ; 0,2 squash 5 @128,224 55-98
+file-sql: 3 slide 0,16 0-50 ; 4,5 tilt -26 @136,180 12-76 ; 4,5 pop 13 @136,180 12-76 ; 0 slide 0,16 36-86
+file-svg: 0 pop 16 0-46 ; 3 pop 16 18-64 ; 4 pop 16 36-82 ; 0/3/4 slide 0,8 0-82 ; 1,2 pop 8 @128,72 48-95
+file-text: line 2/3 draw 0-78 ; fill 2 pinch 40 @96,136 0-52 ; fill 3 pinch 40 @96,168 24-76 ; 0,1 slide 0,-8 52-96
+file-ts: 3,4 slide 0,11 0-48 ; 0 slide 0,11 22-70 ; 1,2 tilt 5 @128,224 46-95
+file-tsx: 5,6 slide 0,11 0-42 ; 4 slide 0,11 20-62 ; 2,3 slide 0,11 40-82 ; 0,1 slide 0,-8 60-100
+file-txt: 4,5 slide 0,11 0-42 ; 2,3 slide 0,11 20-62 ; 6,7 slide 0,11 40-82 ; 1 pop 10 @180,60 60-100
+file-video: 2,3 tilt -10 @80,184 0-75 ; 3 pop 20 @120,184 20-75 ; 2 blink 65 25-70
+file-vue: 1 slide 0,11 0-42 ; 5 slide 0,11 18-60 ; 0,4 slide 0,11 36-78 ; 1 pop 15 @60,180 5-50 ; 2,3 slide 0,-8 54-96
+file-x: 2,3 pop 26 @128,152 0-58 ; 2,3 tilt 12 @128,152 0-48 ; all shake 10,0 18-78
+file-xls: 3,4 slide -14,0 0-72 ; 5 slide 14,0 0-72 ; 3,4/0/5 slide 0,15 15-92
+file-zip: 2 slide 12,0 0-68 ; 0 slide -12,0 0-68 ; 1 pop 16 @128,180 15-72 ; 3,4 pinch 10 @128,72 10-72
+files: 1 slide 10,-10 0-68 ; 1 tilt 6 @80,192 0-68 ; 0,2,3 slide -6,6 8-75
+floppy-disk: all slide 0,-23 0-81 ; 1 dip 54 @128,216 16-77 ; 2 blink 90 34-67
+floppy-disk-back: line 2 slide 26,0 0-80 ; fill all slide 0,15 0-84 ; 1 pinch 48 @128,152 18-55 ; 1 pinch 48 @128,152 47-85
+folder: 0 dip 18 @128,208 0-88 ; 1 dip -72 @80,48 0-88
+folder-dashed: 4/3/2/1/0/5 blink 95 0-95 ; 4/3/2/1/0/5 pop 13 @128,144 0-95
+folder-lock: line 3 tilt 17 @208,168 0-57 ; line 3 slide 0,-8 0-57 ; line 1,3 jab 0,8 30-75 ; fill 1,3 jab 0,15 0-60 ; fill 1,3 swing 14 @188,136 40-100
+folder-minus: 2 pinch -56 0-55 ; 2 slide -24,0 21-86 ; 2 blink 96 33-84
+folder-open: line 1 lean -17 @32,208 0-96 ; fill all lean -11 @32,208 0-95 ; fill all dip 14 @32,208 0-82
+folder-plus: 2,3 slide 0,-21 0-57 ; 2,3 pop 30 33-88
+folder-simple: all lean -14 @32,208 0-90 ; all dip 14 @32,208 0-90
+folder-simple-dashed: 0/4/3/2/1/5 pop -35 0-93 ; 0/4/3/2/1/5 blink 80 0-93
+folder-simple-lock: line 2 slide 0,-11 0-65 ; line 1,2 jab 0,10 34-86 ; fill 1,2 slide 0,-18 0-60 ; fill 1,2 jab 0,10 40-92
+folder-simple-minus: 1 slide 23,0 0-68 ; 1 pinch 78 @right 17-80 ; 1 blink 90 22-71
+folder-simple-plus: 1,2 turn 90 @128,144 0-83 ; 1,2 pop 32 @128,144 27-91
+folder-simple-star: 1 tilt -19 @184,176 0-70 ; 1 pop 25 @149,151 16-87
+folder-simple-user: line 0,1 slide 0,-16 0-72 ; line 1 tilt 16 @192,200 11-90 ; fill 0,1 pop 24 @192,224 0-80
+folder-star: 2 pop -42 0-50 ; 2 swing 16 @184,176 23-96 ; 2 pop 22 @144,144 32-93
+folder-user: line 0,1 slide 15,0 0-70 ; line 0 dip 26 @192,200 15-72 ; fill 0 jab 0,14 0-80
+folders: line 2 tilt 9 @64,176 0-81 ; line 0,1 tilt -8 @32,208 8-90 ; fill all slide -17,13 0-80 ; fill all tilt -9 @116,144 10-89
+folders@bold: line 1 tilt 9 @68,172 0-81 ; line 0 tilt -8 @28,212 8-90 ; fill all slide -17,13 0-80 ; fill all tilt -9 @116,144 10-89
+folders@light: 1 tilt 9 @64,176 0-81 ; 0 tilt -8 @32,208 8-90
+folders@thin: 1 tilt 9 @64,176 0-81 ; 0 tilt -8 @32,208 8-90
+funnel: all shake 16,0 0-70 ; all jab 0,18 42-96
+funnel-simple: 1/0/2 pinch 49 0-94 ; 1/0/2 slide 0,15 0-94
+funnel-simple-x: 2/0/1 pinch 45 0-77 ; 3,4 turn 90 @192,200 12-93 ; 3,4 pop 23 29-79
+funnel-x: 0 tilt -12 @128,192 0-75 ; 1,2 pop -50 7-55 ; 1,2 turn 90 @216,192 18-87
+kanban: line 1 slide 0,14 0-58 ; line 3 slide 0,-14 25-85 ; line all pop 5 @128,128 55-95 ; fill 3 slide 0,-16 0-50 ; fill all jab 0,7 42-85
+list: 1/0/2 slide 14,0 0-82 ; 1/0/2 blink 60 0-72
+list-bullets: 3/4/5 pop 40 0-78 ; 0/1/2 slide 12,0 12-90
+list-checks: line 3/4/5 draw 0-78 ; line 1/0/2 slide 10,0 16-92 ; fill all slide 0,-10 0-45 ; fill all pop 8 @128,128 18-75 ; fill all squash 5 @128,216 44-90
+list-dashes: 3/4/5 jab 10,0 0-76 ; 0/1/2 slide 10,0 14-92
+list-numbers: 3 pop 28 @48,72 0-48 ; 1 slide 12,0 8-52 ; 4 pop 28 @56,176 34-82 ; 0/2 slide 12,0 42-92
+list-plus: line 3,4 turn 90 @208,192 0-58 ; line 3,4 pop 24 @208,192 0-58 ; fill 3,4 turn 90 @208,192 0-58 ; fill 3,4 pop 12 @208,192 0-58 ; 2 slide 12,0 32-85 ; 0,1 slide 0,-5 32-80
+note: 0/1/2 draw 0-100
+note@bold: line 0/1 draw 0-100 ; fill all tilt -9 @40,40 0-84
+note-blank: line 1 draw 0-84 ; all tilt -12 @40,40 0-81
+note-pencil: 0,1 slide -16,1 0-44 ; 0,1 slide 18,-3 28-81 ; 0,1 swing 5 @96,160 7-92
+notebook: all pinch 34 @80,128 0-70 ; 0/1 draw 23-98
+notepad: 0/1 draw 5-95 ; all swing 9 @128,32 0-90
+paperclip: 0 jab -14,14 0-70 ; 0 swing 10 @128,128 20-100
+paperclip-horizontal: line 0 jab -18,0 0-70 ; line 0 swing 8 @128,128 20-100 ; fill all jab -14,0 0-70 ; fill all swing 14 @128,128 20-100
+paragraph: all slide 0,14 0-48 ; all jab -18,0 24-88
+presentation: 1 tilt 14 @156,176 0-62 ; 2 tilt -14 @100,176 0-62 ; all slide 0,-16 0-60 ; all squash 6 @128,224 52-95
+presentation-chart: 3/4/5 dip 85 @bottom 0-85 ; 3/4/5 pop 16 @bottom 30-95 ; 0,6 pop 4 @128,184 55-95
+printer: 3 blink 85 0-40 ; 3 pop 28 @188,116 0-40 ; 0 dip 55 @128,80 8-62 ; 2 shake 5,0 18-68 ; 1 slide 0,24 25-92
+projector-screen: line 0,1 dip -8 @128,72 0-22 ; line 3,4,5 slide 0,9 0-22 ; line 0,1 dip 58 @128,72 20-85 ; line 3,4,5 slide 0,-65 20-85 ; fill all slide 0,14 0-38 ; fill 3,4 swing 26 @128,184 18-100
+projector-screen-chart: line 0,1 dip 25 @128,72 0-48 ; line 6,7,8 slide 0,-28 0-48 ; 2/3/4 dip 90 @bottom 30-95 ; 2/3/4 pop 18 @bottom 45-100 ; fill 6,7 swing 24 @128,184 0-70
+push-pin: all jab -22,22 0-68 ; all swing 7 @48,208 42-90
+push-pin-simple: all slide 0,-18 0-42 ; all jab 0,14 32-85
+push-pin-simple-slash: all slide 0,-18 0-52 ; 2 jab 12,13 30-95
+push-pin-slash: all slide 14,-14 0-52 ; 1 jab 14,15 30-95
+sort-ascending: 1/0/2 pinch 48 @left 0-89 ; 3,4 jab 0,19 11-89
+sort-descending: 2/0/1 pinch 48 @left 0-89 ; 3,4 jab 0,-19 11-89
+text-aa: 0,3 pop 12 @80,192 0-52 ; 1,2 pop -12 @200,192 0-52 ; 1,2 pop 16 @200,192 45-95 ; 0,3 pop -6 @80,192 45-95
+text-align-center: 1 slide -18,0 0-65 ; 3 slide 18,0 8-75 ; 0/1/2/3 pop 6 @128,128 35-90
+text-align-justify: 1 pinch 22 @40,104 0-65 ; 3 pinch 30 @40,184 12-78 ; 0,2 pinch 10 @40,128 5-60
+text-align-left: 1 slide 28,0 0-68 ; 3 slide 28,0 12-80 ; 0,2 jab -8,0 20-75
+text-align-right: 1 slide -28,0 0-68 ; 3 slide -28,0 12-80 ; 0,2 jab 8,0 20-75
+text-b: 0 pop 14 @128,128 0-65 ; 0 pinch -10 @128,128 10-70 ; 0 squash 6 @128,200 55-95
+text-columns: 0,1,2,3 slide -10,0 0-65 ; 4,5,6,7 slide 10,0 0-65 ; 0/1/2/3/4/5/6/7 pop 10 10-95
+text-h: 0,1,2 pop 14 @56,200 0-68 ; 0,1,2 squash 7 @128,200 48-95
+text-h-five: 0,1,2 pop 8 @40,176 0-65 ; 3 tilt -12 @216,160 12-80 ; 3 pop 14 @216,160 15-70 ; 0,1,2,3 squash 5 @128,208 52-98
+text-h-four: all pop 13 @40,176 0-70 ; all squash 8 @128,208 45-100
+text-h-one: 0,1,2 pop 15 @40,176 0-65 ; 3 jab 0,-14 10-70 ; 0,1,2,3 squash 7 @128,208 50-98
+text-h-six: all pop 13 @40,176 0-70 ; all squash 8 @128,208 45-100
+text-h-three: 0,1,2 pop 10 @40,176 0-65 ; 3 swing 14 @216,160 12-85 ; 0,1,2,3 squash 6 @128,208 50-98
+text-h-two: 0,1,2 pop 12 @40,176 0-65 ; 3 pop 16 @216,160 15-75 ; 0,1,2,3 squash 6 @128,208 50-98
+text-indent: 3 jab 18,0 0-68 ; 1,0 slide 14,0 16-84
+text-italic: 0,1,2 lean 14 @104,200 0-85 ; 0,1,2 pop 6 @128,128 15-70
+text-outdent: 3 jab -18,0 0-68 ; 1,0 slide -16,0 16-84
+text-strikethrough: 0 draw 0-72 ; 0 jab 10,0 45-85 ; 1,2 blink 55 25-80 ; 1,2 shake 6,0 40-80
+text-subscript: 0 jab 0,14 0-78 ; 0 pop -14 @216,160 10-70 ; 1,2 pop 8 @92,116 0-50
+text-superscript: 0 jab 0,-14 0-78 ; 0 pop -14 @216,96 10-70 ; 1,2 pop 8 @92,140 0-50
+text-t: 0,1,2 slide 0,-10 0-48 ; 0,1,2 squash 7 @128,200 38-88 ; 0,1,2 pop 6 @128,200 50-92
+text-t-slash: 0 draw 0-68 ; 1,2,3,4,5 blink 80 25-82 ; all shake 8,0 40-88
+text-underline: 1 pop 10 @128,128 0-55 ; 0 draw 15-88 ; 0 pop 10 @128,224 40-90
+textbox: 3,4 pop 28 @64,128 0-42 ; 0 slide 12,0 10-60 ; 0 blink 90 18-55 ; 0 blink 90 58-95
+trash: 0,4 tilt -24 @56,56 0-85 ; 1,2 slide 0,16 10-72 ; 0,4 swing -4 @56,56 60-100
+trash-simple: 0,1 slide 0,-19 0-80 ; 0,1 tilt 7 @128,56 5-77 ; 0,1 shake 0,3 59-100
+tray: 1 slide 0,18 0-70 ; all jab 0,10 30-95
+tray-arrow-down: 1,3 slide 0,-12 0-42 ; 1,3 jab 0,11 22-84 ; line 2 slide 0,8 38-87
+tray-arrow-up: 1,3 slide 0,-12 12-95 ; 1,3 dip 33 @128,72 0-56 ; line 2 slide 0,-10 0-62

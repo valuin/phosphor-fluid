@@ -1,0 +1,8 @@
+car-simple: all squash 7 @128,208 0-66 ; all tilt -4 @128,208 14-80 ; pour down on 1
+subway: all pop 9 @128,152 0-84 ; line 1,2,3,4,5,6 pop 8 @128,152 0-84 ; all shake 3,0 14-80 ; pour in @128,152 4-40
+map-pin-line: line 1,2 slide 0,-20 0-56 ; fill 1,2 dip -10 @128,232 0-56 ; 0 pinch 45 @128,232 0-62 ; 1 pop 24 44-90 ; pour down 22-56
+map-pin-simple-line: line 0,1 slide 0,-21 0-54 ; fill 0 slide 0,-21 0-54 ; fill 1 dip -24 @128,216 0-54 ; 0,1 swing 10 @128,216 42-92 ; 2 pinch 45 @128,216 0-62 ; pour down 20-54
+signpost: all jab 16,0 0-78 ; 0 swing 6 @128,112 20-90 ; pour right through on 1
+train-regional: 3 pinch -34 @128,88 0-52 ; all pop 13 @128,216 6-88 ; pour up on 2
+train-simple: 4,5 pop 50 0-52 ; all pop 12 @128,216 6-88 ; pour up on 2
+lighthouse: 2 slide -26,0 0-46 ; 2 slide 26,0 42-90 ; 3 pinch -22 @128,100 0-88 ; pour out @128,100 8-50

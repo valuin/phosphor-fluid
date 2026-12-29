@@ -1,0 +1,81 @@
+{
+  "springContinuity": {
+    "trials": 200,
+    "maxC0PosError": 4.44e-16,
+    "maxC1VelError": 1.42e-14,
+    "maxLinear28ApproxErrPct": 10.028
+  },
+  "runtimeCoreBytes": {
+    "raw": 2117,
+    "gzip": 1052
+  },
+  "browserPerf": {
+    "cpuThrottleRate": 4,
+    "idle1000": {
+      "prototype": {
+        "mountMs": 145.1,
+        "domNodes": 19320,
+        "htmlKB": 1331,
+        "cdpNodes": 21336,
+        "jsHeapMB": 0.78
+      },
+      "staticRest": {
+        "mountMs": 85.2,
+        "domNodes": 5180,
+        "htmlKB": 603.5,
+        "cdpNodes": 29517,
+        "jsHeapMB": 0.76
+      }
+    },
+    "animating5_45frames": {
+      "prototype": {
+        "meanJsMs": 0.656,
+        "p95JsMs": 1.2,
+        "frames": 45,
+        "scriptMs": 36.81,
+        "recalcStyleMs": 26.75,
+        "layoutMs": 213.73,
+        "taskMs": 993.13,
+        "nodes": 21336,
+        "jsHeapMB": 1.27,
+        "totalMainThreadPerFrameMs": 22.07
+      },
+      "waapi": {
+        "setupMs": 4.7,
+        "frames": 45,
+        "scriptMs": 4.48,
+        "recalcStyleMs": 41.65,
+        "layoutMs": 283.22,
+        "taskMs": 859.12,
+        "nodes": 5820,
+        "jsHeapMB": 0.73,
+        "totalMainThreadPerFrameMs": 19.092
+      }
+    },
+    "animating25_45frames": {
+      "prototype": {
+        "meanJsMs": 2.313,
+        "p95JsMs": 3.5,
+        "frames": 45,
+        "scriptMs": 109.68,
+        "recalcStyleMs": 45.73,
+        "layoutMs": 311.75,
+        "taskMs": 1405.2,
+        "nodes": 21336,
+        "jsHeapMB": 1.55,
+        "totalMainThreadPerFrameMs": 31.227
+      },
+      "waapi": {
+        "setupMs": 9.5,
+        "frames": 45,
+        "scriptMs": 8.39,
+        "recalcStyleMs": 57.25,
+        "layoutMs": 279.93,
+        "taskMs": 927.42,
+        "nodes": 6457,
+        "jsHeapMB": 1.05,
+        "totalMainThreadPerFrameMs": 20.609
+      }
+    }
+  }
+}

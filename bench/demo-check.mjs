@@ -1,0 +1,6 @@
+// Taps every icon in every mode; checks it ends on official art, survives interruption, and honours reduced motion.
+import { browser } from '../docs/research/astra/browser.mjs';
+await browser(async page => { const errs = []; page.on('pageerror', e => errs.push(e.message)); page.on('console', m => m.type() === 'error' && errs.push(m.text()));
+  const run = async () => { await page.goto(new URL('../prototype2/demo.html', import.meta.url).href); return page.evaluate(async () => { const w = ms => new Promise(r => setTimeout(r, ms)), norm = s => { const d = document.createElement('i'); d.innerHTML = s; return d.innerHTML; }, out = {};
+    const btn = [...document.querySelectorAll('.grid button')]; for (const m of [...document.querySelectorAll('#mode button')]) { m.click(); btn.forEach(b => b.click()); await w(60); const moving = all.filter(g => g.stage).length; await w(300); btn.slice(0, 8).forEach(b => b.click()); await w(1300); const ok = all.filter(g => !g.stage && g.host.innerHTML === norm(g.d.svg[g.fill ? 2 : 0]) && Math.abs(g.level - g.fill) < 1e-6).length; out[m.textContent] = { moving, restOfficial: ok + '/' + all.length }; } return out; }); };
+  console.log('normal ', JSON.stringify(await run())); await page.emulateMedia({ reducedMotion: 'reduce' }); console.log('reduced', JSON.stringify(await run())); console.log('errors', errs); });

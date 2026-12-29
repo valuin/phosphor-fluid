@@ -1,0 +1,9 @@
+arrows-clockwise: all turn 180 @128,128 0-88 ; all pop -9 0-62 ; pour sweep @128,128 on 1
+caret-right: all jab 24,0 0-75 ; all pop 12 @176,128 20-75 ; pour right through on 1
+caret-up: all jab 0,-24 0-75 ; all pop 12 @128,80 20-75 ; pour up through on 1
+eye-closed: all dip 28 @128,152 0-50 ; all slide 0,8 0-50 ; 4 swing 12 @55,127 46-90 ; 3 swing 10 @103,149 50-90 ; 2 swing -10 @153,149 50-90 ; 1 swing -12 @201,127 46-90 ; pour down on 1
+x: 0,1 pop -26 @128,128 0-56 ; 0,1 pop 30 @128,128 44-90 ; pour right 0-36
+speaker-low: 0,1 jab 6,0 0-45 ; 2 slide 10,0 14-82 ; 2 pop 18 14-82 ; pour right on 2
+stop: 0 slide 20,0 0-86 ; 0 tilt 10 @208,208 18-66 ; pour right on 2
+bell: all swing 16 @128,32 0-94 ; 0 shake 14,0 8-96 ; pour down on 1
+check: line 0 flow 1 0-60 ; fill 0 draw 0-70 ; 0 pop 12 @96,192 44-90 ; 0 tilt -7 @96,192 44-90 ; pour right 0-34

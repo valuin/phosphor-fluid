@@ -1,0 +1,8 @@
+import { browser, player } from '../../../../tools/browser.mjs'; import { compileAll } from '../../../../tools/compile.mjs'; import { load, split } from '../../../../tools/scores.mjs';
+const [file, name, at = '0.25', mode = 'outline'] = process.argv.slice(2);
+await browser(async page => { const { icons } = await compileAll(page, split(load([file]), new Set([name])), 'regular');
+  await page.setViewportSize({ width: 600, height: 600 }); await page.setContent('<style>body{margin:60px}div{display:flex;gap:7px;align-items:center;height:300px}span{width:256px;height:256px;outline:1px dotted red}</style><div><i>x</i><span id=h></span></div>'); await page.addScriptTag({ content: player() + ';window.Glyph=Glyph' });
+  const r = await page.evaluate(([D, at, mode]) => { const h = document.getElementById('h'), g = new Glyph(h, D, mode === 'filled' ? 'fill' : 'outline'); if (mode === 'select') g.look = 1; g.begin('play'); g.paint(at * g.c.ms); const out = []; const svg = h.firstElementChild; out.push('svg overflow=' + getComputedStyle(svg).overflow + ' host overflow=' + getComputedStyle(h).overflow + ' contain=' + getComputedStyle(h).contain);
+    for (const e of svg.querySelectorAll('[clip-path],[mask]')) out.push(e.tagName + ' ' + [...e.attributes].map(a => a.name + '=' + a.value.slice(0, 60)).join(' ') + ' display=' + e.style.display);
+    for (const p of svg.querySelectorAll('clipPath path')) out.push('clip d=' + (p.getAttribute('d') || '').slice(0, 120));
+    out.push(svg.innerHTML.replace(/<defs>.*<\/defs>/s, '').slice(0, 1500)); return out; }, [icons[name], +at, mode]); console.log(r.join('\n')); await page.screenshot({ path: new URL('./probe2.png', import.meta.url).pathname }); });

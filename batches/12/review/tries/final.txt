@@ -1,0 +1,28 @@
+toilet: 1 tilt 52 @96,64 0-46 ; 1 slide 0,7 0-46 ; all shake 7,0 30-95
+trademark: 1,2 slide 0,-18 0-55 ; 3 slide 0,-18 18-73 ; all jab 0,9 45-95
+trademark-registered: 1 draw 0-80 ; 2 draw 40-95
+train-regional: 3 pinch 70 0-54 ; all pop -36 @128,200 0-90
+train-simple: 4,5 pop 60 0-50 ; all swing 7 @128,240 5-100
+translate: 3/2/4/5 draw 0-62 ; 0/1 draw 36-98
+tray: 1 slide 0,18 0-70 ; all jab 0,10 30-95
+treasure-chest: 3 slide 0,-20 0-70 ; all jab 0,-12 22-93
+trend-up: all tilt 32 @24,184 0-72 ; all jab 9,-9 55-100
+trend-down: all tilt -32 @24,64 0-72 ; all jab 9,9 55-100
+trolley-suitcase: all slide -17,0 0-92 ; 4,5 jab 0,-18 8-74 ; 4,5 tilt 7 @152,152 14-82
+union: 0 draw 0-95
+unite: line 7,4/8,0,1,5/9,6 draw 0-98 ; fill all turn 180 @128,128 0-90
+unite-square: line 1/2/3 draw 0-92 ; fill all turn 180 @128,128 0-90
+upload: 3 pop 45 0-49 ; line 3 blink 95 18-77 ; line 1,2 jab 0,-27 8-95 ; fill 1,2 slide 0,-24 8-95
+users: line 2,3 slide 15,0 0-74 ; line 0,1 slide -9,0 14-92 ; line 0 tilt 10 @84,160 27-92 ; fill 0,1 slide -13,0 0-80
+vector-two: 2 pop 36 @64,40 0-60 ; 1 pop 36 @216,192 30-92
+wall: line 3 slide -31,0 0-62 ; line 1,2 slide 25,0 12-76 ; line 0 slide -31,0 27-92 ; fill all slide 0,-22 0-77 ; fill all shake 0,3 51-94
+wave-sawtooth: 0 draw 0-95
+wave-sine: 0 flow 1 0-98
+wave-square: 0 flow -1 0-98
+wave-triangle: 0 draw 0-95
+webhooks-logo: 1/2/0 pop 42 0-96
+wifi-low: line 0 pop 52 0-47 ; line 1 pop 24 @128,204 9-78 ; line 1 blink 85 20-82 ; fill 0/1 blink 95 0-92
+wifi-medium: line 0 pop 50 0-39 ; line 2/1 pop 16 @128,204 5-85 ; line 2/1 blink 87 14-95 ; fill 0/2/1 blink 95 0-95
+wifi-slash: 2,3/4,5/6/1 blink 94 0-92 ; line 0 pop 12 @128,128 18-76
+x-square: 1,2 pop -45 0-55 ; 1,2 pop 30 40-95
+yarn: line 1,2,3,4,5,6,7 turn 360 @128,128 0-98 ; 0 pinch 62 @128,224 0-84 ; fill 3/7 draw 0-94

@@ -1,0 +1,19 @@
+air-traffic-control  0[128,24,128,72] 1[104,24,152,24] 2[152,72,168,232] 3[88,72,104,232] 4[32,72,224,160]  | filled: solid 4; ink line 0,1; cut out, moves on its own 2,3
+airplane-landing  0[104,216,248,216] 1[32,40,232,184]  | filled: solid 1; ink line 0
+airplay  0[80,160,176,216] 1[32,48,224,192]  | filled: solid 0,1
+align-center-horizontal  0[128,32,128,56] 1[128,200,128,224] 2[128,112,128,144] 3[64,56,192,112] 4[40,144,216,200]  | filled: solid 3,4; ink line 0,1,2
+align-center-vertical-simple  0[88,40,168,216] 1[168,128,208,128] 2[48,128,88,128]  | filled: solid 0; ink line 1,2
+amazon-logo  0[208,168,240,200] 1[80,88,168,176] 2[32,168,240,224] 3[85,40,168,176]  | filled: cut out, moves on its own 0,1,2,3
+android-logo  0[152,136,176,160] 1[80,136,104,160] 2[24,56,232,192] 3[32,48,63,79] 4[193,48,224,79]  | filled: solid 2; ink line 3,4; cut out, moves on its own 0,1
+angular-logo  0[32,32,224,232] 1[88,88,168,160] 2[101,136,155,136]  | filled: solid 0; cut out, moves on its own 1,2
+aperture  0[32,32,224,224] 1[128,32,165,135] 2[45,80,152,100] 3[45,93,115,176] 4[91,121,128,224] 5[104,156,211,176] 6[141,80,211,163]  | filled: solid 0; ink line 1,2,3,4,5,6
+app-store-logo  0[147,104,208,208] 1[104,32,128,73] 2[48,192,57,208] 3[76,32,152,160] 4[180,160,232,160] 5[24,160,142,160]  | filled: cut out, moves on its own 0,1,2,3,4,5
+apple-logo  0[24,56,216,216] 1[136,8,168,32]  | filled: solid 0,1
+archive  0[24,56,232,96] 1[40,96,216,200] 2[104,136,152,136]  | filled: solid 1; ink line 0; cut out, moves on its own 2
+armchair  0[80,136,176,136] 1[48,40,208,96] 2[16,96,240,208]  | filled: solid 1; absent 0,2
+arrow-line-down  0[128,32,128,184] 1[56,112,200,184] 2[40,216,216,216]  | filled: solid 1; ink line 0,2
+arrow-line-up-right  0[40,216,216,216] 1[80,56,192,168] 2[96,56,192,152]  | filled: solid 2; ink line 0,1
+arrow-square-in  0[56,136,120,200] 1[40,136,120,216] 2[72,40,216,184]  | filled: solid 0; ink line 1,2
+arrow-square-down  0[40,40,216,216] 1[96,136,160,168] 2[128,88,128,168]  | filled: solid 0; cut out, moves on its own 1,2
+arrow-fat-lines-left  0[24,32,152,224] 1[216,80,216,176] 2[184,80,184,176]  | filled: solid 0; ink line 1,2
+arrow-down  0[128,40,128,216] 1[56,144,200,216]  | filled: solid 1; ink line 0

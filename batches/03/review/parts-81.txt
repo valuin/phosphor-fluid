@@ -1,0 +1,41 @@
+chart-polar  0[32,32,224,224] 1[72,72,184,184] 2[128,32,128,224] 3[32,128,224,128]  | filled: solid 0; cut out, moves on its own 2,3; absent 1
+chart-scatter  0[32,48,224,208] 1[120,136,144,160] 2[96,80,120,104] 3[64,152,88,176] 4[160,104,184,128] 5[184,64,208,88] 6[176,152,200,176]  | filled: solid 0,1,2,3,4,6; cut out, moves on its own 5
+chat  0[32,56,224,232]  | filled: solid 0
+chat-centered  0[32,48,224,224]  | filled: solid 0
+chat-centered-dots  0[116,108,140,132] 1[72,108,96,132] 2[160,108,184,132] 3[32,48,224,224]  | filled: solid 3; cut out, moves on its own 0,1,2
+chat-centered-slash  0[48,40,208,216] 1[32,48,186,224] 2[99,48,224,186]  | filled: solid 1,2; ink line 0
+chat-centered-text  0[96,104,160,104] 1[96,136,160,136] 2[32,48,224,224]  | filled: solid 2; cut out, moves on its own 0,1
+chat-circle  0[32,32,224,224]  | filled: solid 0
+chat-circle-dots  0[116,116,140,140] 1[72,116,96,140] 2[160,116,184,140] 3[32,32,224,224]  | filled: solid 3; cut out, moves on its own 0,1,2
+chat-circle-slash  0[48,40,208,216] 1[91,32,224,173] 2[32,57,193,224]  | filled: solid 1,2; ink line 0
+chat-circle-text  0[96,112,160,112] 1[96,144,160,144] 2[32,32,224,224]  | filled: solid 2; cut out, moves on its own 0,1
+chat-dots  0[116,116,140,140] 1[72,116,96,140] 2[160,116,184,140] 3[32,56,224,232]  | filled: solid 3; cut out, moves on its own 0,1,2
+chat-slash  0[48,40,208,216] 1[32,56,193,232] 2[106,56,224,186]  | filled: solid 1,2; ink line 0
+chat-teardrop-dots  0[40,32,224,216] 1[120,116,144,140] 2[76,116,100,140] 3[164,116,188,140]  | filled: solid 0; cut out, moves on its own 1,2,3
+chat-teardrop-slash  0[48,40,208,216] 1[40,60,190,216] 2[92,32,224,172]  | filled: solid 1,2; ink line 0
+chat-teardrop-text  0[96,112,164,112] 1[96,144,164,144] 2[40,32,224,216]  | filled: solid 2; cut out, moves on its own 0,1
+chat-text  0[32,56,224,232] 1[96,112,160,112] 2[96,144,160,144]  | filled: solid 0; cut out, moves on its own 1,2
+chats  0[32,40,176,176] 1[80,88,224,224]  | filled: solid 0; ink line 1
+chats-circle  0[24,32,168,176] 1[92,80,232,224]  | filled: solid 0; ink line 1
+chats-teardrop  0[24,32,168,176] 1[92,80,232,224]  | filled: solid 0; ink line 1
+check  0[40,72,224,200]  | filled: cut out, moves on its own 0
+check-circle  0[88,104,168,160] 1[32,32,224,224]  | filled: solid 1; cut out, moves on its own 0
+check-fat  0[24,48,240,216]  | filled: solid 0
+check-square  0[88,104,168,160] 1[40,40,216,216]  | filled: solid 1; cut out, moves on its own 0
+check-square-offset  0[40,40,216,216] 1[40,160,120,216]  | filled: cut out, moves on its own 0,1
+checkerboard  0[40,40,216,216] 1[128,40,128,216] 2[40,128,216,128] 3[40,152,104,216] 4[64,128,128,192] 5[128,64,192,128] 6[152,40,216,104]  | filled: solid 0; ink line 3,4,5,6; cut out, moves on its own 1,2
+checks  0[16,80,144,168] 1[126,80,240,168]  | filled: cut out, moves on its own 0,1
+cheers  0[128,48,200,176] 1[176,175,191,228] 2[168,222,216,235] 3[56,24,128,152] 4[65,151,80,204] 5[40,198,88,211] 6[128,85,180,98] 7[75,63,127,76] 8[192,32,208,40] 9[208,72,224,72] 10[40,24,56,32] 11[24,64,40,64]  | filled: solid 0,3; ink line 1,2,4,5,6,7,8,9,10,11
+cheese  0[24,88,232,192] 1[24,40,232,88] 2[80,152,144,192] 3[136,88,200,136]  | filled: solid 0,1; ink line 2,3
+chef-hat  0[88,128,96,160] 1[160,128,168,160] 2[128,128,128,160] 3[24,64,232,160] 4[80,32,176,80] 5[56,157,200,216]  | filled: solid 3,4; ink line 5; cut out, moves on its own 0,1,2
+cherries  0[24,96,152,224] 1[64,136,112,144] 2[152,120,200,128] 3[56,31,176,144] 4[124,80,240,208]  | filled: solid 0,3,4; cut out, moves on its own 1; absent 2
+church  0[72,72,184,216] 1[128,16,128,72] 2[104,40,152,40] 3[184,128,224,216] 4[32,128,72,216]  | filled: solid 0,3,4; ink line 1,2
+cigarette  0[24,136,232,184] 1[88,136,88,184] 2[200,24,216,104] 3[160,24,176,104]  | filled: solid 0,2,3; ink line 1
+circle  0[32,32,224,224]  | filled: solid 0
+circle-dashed  0[104,32,152,35] 1[35,61,59,102] 2[35,154,59,195] 3[104,221,152,224] 4[197,154,221,195] 5[197,61,221,102]  | filled: cut out, moves on its own 0,1,2,3,4,5
+circle-half  0[32,32,224,224] 1[128,32,128,224] 2[192,56,192,200] 3[160,37,160,219]  | filled: solid 0; ink line 1,2,3
+circle-half-tilt  0[32,32,224,224] 1[60,60,196,196] 2[128,128,128,224] 3[192,64,192,200] 4[160,96,160,219] 5[96,160,96,219]  | filled: solid 0; ink line 2,3,4,5; cut out, moves on its own 1
+circle-notch  0[32,40,224,224]  | filled: cut out, moves on its own 0
+circles-four  0[48,48,112,112] 1[144,48,208,112] 2[48,144,112,208] 3[144,144,208,208]  | filled: solid 0,1,2,3
+circles-three  0[92,40,164,112] 1[152,136,224,208] 2[32,136,104,208]  | filled: solid 0,1,2
+circles-three-plus  0[48,48,112,112] 1[144,48,208,112] 2[48,144,112,208] 3[176,144,176,208] 4[144,176,208,176]  | filled: solid 0,1,2; ink line 3,4

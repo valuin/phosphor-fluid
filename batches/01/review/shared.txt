@@ -1,0 +1,19 @@
+aperture: 1,2,3,4,5,6 tilt 36 @128,128 0-75 ; all pop 6 @128,128 45-90
+app-store-logo: 3,2 pop 10 @128,128 0-48 ; 1,0 pop 10 @128,128 18-66 ; 5,4 pop 10 @128,128 36-84 ; all pop 6 @128,128 55-95
+arrow-down: all jab 0,26 0-78 ; 1 pop 14 @128,216 28-85
+arrow-down-left: all jab -20,20 0-78 ; 1 pop 14 @64,192 28-85
+arrow-down-right: all jab 20,20 0-78 ; 1 pop 14 @192,192 28-85
+arrow-left: all jab -26,0 0-78 ; 1 pop 14 @40,128 28-85
+arrow-line-down: 0,1 jab 0,22 0-70 ; 2 slide 0,8 35-82 ; 2 pop 8 @128,216 35-82
+arrow-line-down-left: 1,2 jab -18,18 0-75 ; 0 slide 0,-6 10-65
+arrow-line-down-right: 1,2 jab 18,18 0-75 ; 0 slide 0,-6 10-65
+arrow-line-left: 0,1 jab -22,0 0-70 ; 2 slide -8,0 35-82 ; 2 pop 8 @40,128 35-82
+arrow-line-right: 0,1 jab 22,0 0-70 ; 2 slide 8,0 35-82 ; 2 pop 8 @216,128 35-82
+arrow-line-up: 0,1 jab 0,-22 0-70 ; 2 slide 0,-8 35-82 ; 2 pop 8 @128,40 35-82
+arrow-line-up-left: 1,2 jab -18,-18 0-75 ; 0 slide 0,6 10-65
+arrow-line-up-right: 1,2 jab 18,-18 0-75 ; 0 slide 0,6 10-65
+arrow-right: all jab 26,0 0-78 ; 1 pop 14 @216,128 28-85
+arrow-square-in: 0,1 jab 20,-20 0-72 ; 2 pop 8 @144,112 28-85
+arrow-up: all jab 0,-26 0-78 ; 1 pop 14 @128,40 28-85
+arrow-up-left: all jab -20,-20 0-78 ; 1 pop 14 @64,64 28-85
+arrow-up-right: all jab 20,-20 0-78 ; 1 pop 14 @192,64 28-85

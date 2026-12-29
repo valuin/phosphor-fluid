@@ -1,0 +1,10 @@
+currency-eur: 0,1 jab 18,0 0-72 ; 2 pop 12 @128,128 28-86 ; pour out @128,128 0-36
+currency-eur: line 0/1 jab 18,0 0-72 ; fill 0,1,2 jab 14,0 0-72 ; line 2 pop 12 @128,128 28-86 ; pour out @128,128 0-36
+currency-eur: 0,1,2 jab 16,0 0-72 ; 0,1,2 pop 10 @128,128 28-86 ; pour out @128,128 0-36
+currency-gbp: 0,1 jab 14,0 0-64 ; 0,1 tilt -10 @84,208 24-86 ; pour out @128,128 0-36
+currency-inr: 0,1,2 jab 16,0 0-72 ; 0,1,2 pop 12 @128,128 28-86 ; pour out @128,128 0-36
+currency-jpy: 0,1,2,3 dip 22 @128,216 0-60 ; 0,1,2,3 pop 12 @128,128 24-84 ; pour out @128,128 0-36
+currency-ngn: 0,1,2 pinch 26 @128,128 0-66 ; 0,1,2 pop 11 @128,128 26-84 ; pour out @128,128 0-36
+currency-dollar: 0,1 dip 26 @128,128 0-66 ; 0,1 pop 13 @128,128 26-84 ; pour out @128,128 0-36
+currency-krw: 0,1 dip 20 @128,200 0-62 ; 0,1 pop 9 @128,128 26-84 ; pour out @128,128 0-36
+currency-rub: 0,1 jab 14,0 0-64 ; 0,1 tilt 8 @88,216 24-86 ; pour out @128,128 0-36

@@ -1,0 +1,76 @@
+# games: Phosphor's own category. How to write a line: docs/writing-scores.md
+alien: all slide 0,-10 0-80 ; all tilt -8 @128,200 10-80 ; 1,2 dip 80 25-70 ; pour up on 1
+baseball: all jab 16,-10 0-80 ; all turn 180 @128,128 0-86 ; pour up-right through on 1
+baseball-helmet: all slide 0,-14 0-58 ; all tilt 9 @88,156 20-76 ; all shake 0,4 40-86
+basketball: all slide 0,8 0-52 ; all squash 5 @128,224 22-58 ; 1,2,3,4 turn 180 @128,128 0-88 ; pour down on 1
+beach-ball: all slide -6,-12 0-80 ; all swing 16 @128,128 6-94 ; pour up on 1
+bomb: 1 swing 14 @112,64 0-70 ; 1 blink 78 24-63 ; all shake 5,0 42-86 ; pour down-left on 3
+boules: all slide 12,0 0-80 ; 1,2,3 turn 180 @128,128 0-84 ; pour right through on 1
+bowling-ball: all jab 20,0 0-86 ; 1,2,3 turn 360 @128,128 0-90 ; pour right through on 1
+boxing-glove: all jab -12,-14 0-73 ; all strike -8 @137,190 0-73 ; 1,2 pinch 22 @136,176 37-80 ; pour up-left on 1
+castle-turret: 1 dip 60 @128,224 0-66 ; all jab 0,8 30-80 ; pour down on 1
+checkerboard: all jab 9,9 0-72 ; all pop 6 @128,128 24-80 ; pour down-right 0-40
+club: all swing 10 @128,224 0-92
+confetti: 0,5,6 jab -10,10 0-60 ; 1,2,3,4 pop 9 @140,116 8-80 ; 1/4/3 swing 20 20-92 ; pour up-right on 2
+court-basketball: 1 draw 0-60 ; line 3/2 pop 14 30-90 ; all pop 5 @128,128 36-86 ; pour down on 1
+cricket: 3 jab -20,-18 20-90 ; all strike -20 @100,172 0-76 ; 3 strike 20 @100,172 0-76 ; pour up-left on 2
+crown: all jab 0,12 0-66 ; 2/0/1 pop 25 30-90 ; pour down on 1
+crown-cross: all jab 0,12 0-66 ; all tilt -6 @128,216 34-90 ; pour down on 1
+crown-simple: all jab 0,12 0-66 ; all swing 6 @128,200 36-92 ; pour down on 1
+cube-focus: 0,1,2,3 pop -14 @128,128 0-80 ; 4,5,6 pop 9 @128,128 26-84 ; pour in @128,128 on 1
+diamond: all turn 90 @128,128 0-84 ; all pop -16 0-74 ; pour sweep @128,128 on 1
+dice-five: all slide 0,-10 0-60 ; all tilt 16 @128,128 0-66 ; 1/2/4/3/5 pop 30 40-92 ; pour up on 1
+dice-four: all slide 0,-10 0-60 ; all tilt 16 @128,128 0-66 ; 1/2/4/3 pop 32 40-92 ; pour up on 1
+dice-one: all slide 0,-10 0-60 ; all tilt 16 @128,128 0-66 ; 1 pop 56 44-90 ; pour up on 1
+dice-six: all slide 0,-10 0-60 ; all tilt 16 @128,128 0-66 ; 1,2/3,4/5,6 pop 26 40-92 ; pour up on 1
+dice-three: all slide 0,-10 0-60 ; all tilt 16 @128,128 0-66 ; 1/2/3 pop 40 40-92 ; pour up on 1
+dice-two: all slide 0,-10 0-60 ; all tilt 16 @128,128 0-66 ; 1/2 pop 46 40-92 ; pour up on 1
+disco-ball: line 2 pinch 70 @112,152 0-70 ; 0,1,2,3 swing 7 @112,16 0-90 ; 6,7/4,5 pop 34 10-90 ; pour out @112,152 on 3
+disco-ball@bold: 2 pinch 70 @112,152 0-70 ; 0,1,2,3 swing 7 @112,16 0-90 ; 6,7/4,5 pop 34 10-90
+drone: all slide 0,-14 14-84 ; all tilt -7 @128,128 22-80 ; 3/0/2/1 pop 30 0-70 ; pour up on 1
+finn-the-human: 2,3 dip 85 0-40 ; all slide 0,-10 20-74 ; all tilt -6 @128,216 22-78 ; pour up on 2
+flying-saucer: all slide 0,-14 0-74 ; 3,4 tilt -7 @128,112 0-66 ; 2/1/0 dip -60 @128,192 16-88 ; pour down on 3
+football: all jab 14,-14 0-78 ; all swing 8 @128,128 10-90 ; pour up-right through on 1
+football-helmet: all jab 14,0 0-75 ; all strike 10 @88,184 0-75 ; all shake -5,0 36-85
+game-controller: 1,2 swing 16 @88,104 0-60 ; 0 dip 80 24-60 ; all swing 7 @128,128 30-90
+ghost: all slide 0,-14 0-84 ; all lean -8 @128,112 0-88 ; 0,1 dip 85 20-58 ; pour up wet on 1
+golf: 0,1,2 jab 22,-14 0-80 ; 3,4 swing 14 @128,248 30-92 ; pour up-right through on 1
+google-cardboard-logo: 1/2 pop 30 0-80 ; all slide 0,-6 10-76
+heart: all pop 8 0-40 ; all pop 14 28-88 ; pour out @128,140 on 2
+heart-break: all pop 9 0-34 ; all shake 8,0 24-64 ; all slide 0,9 36-88 ; pour down on 3
+heart-half: all pop 8 0-40 ; all pop 14 28-88 ; line 1/2/3/4 pop 20 30-90 ; pour right on 2
+heart-straight: all pop 8 0-40 ; all pop 14 28-88 ; pour out @128,136 on 2
+heart-straight-break: all pop 9 0-34 ; all shake 8,0 24-64 ; all slide 0,9 36-88 ; pour down on 3
+hockey: 0,1 strike 14 @128,144 0-65 ; 2,3,4 strike -14 @128,144 0-65 ; all shake 6,0 42-78 ; pour down on 1
+horse: all tilt 14 @144,216 0-58 ; all slide 0,-6 10-55 ; 1 dip 90 55-90
+joystick: 1,2 swing 22 @128,152 0-88 ; 3 jab 0,12 18-70
+lego: all slide 0,-8 0-46 ; all jab 0,12 36-80 ; pour down on 2
+lego-smiley: all tilt -9 @128,216 0-72 ; 0 dip 85 20-62 ; 2 pinch -20 @128,156 22-78
+mask-happy: all slide 0,-10 0-78 ; 1,2 slide 0,-6 6-80 ; 3 dip -40 @128,168 10-84 ; pour up on 1
+mask-sad: all slide 0,10 0-78 ; 2,3 slide 0,6 6-80 ; 0 dip -40 @128,184 10-84 ; pour down on 1
+medal: all jab 0,10 0-60 ; 2 swing -12 @128,96 30-92 ; pour down on 1
+medal-military: 0 swing 16 @128,152 0-90 ; pour down 4-44
+parachute: all slide 0,12 0-84 ; all swing 10 @128,48 6-90 ; pour down wet on 1
+person-simple-ski: all jab 20,7 0-82 ; 0,1,2,3 dip 12 @128,180 0-65 ; 0,1,2,3 lean 8 @128,180 0-68 ; pour down-right through on 1
+person-simple-snowboard: all squash 7 @112,184 0-30 ; all slide 12,-14 18-70 ; all tilt -12 @112,184 20-74 ; pour up-right through on 2
+ping-pong: all strike -18 @200,200 0-76 ; pour up-left on 1
+pinwheel: 0,1,2,3 turn 360 @120,120 0-88 ; pour sweep @120,120 on 1
+poker-chip: all slide 0,-10 0-60 ; all turn 90 @128,128 0-76 ; pour up on 1
+puzzle-piece: 0 jab 12,10 22-80 ; 0 tilt -12 @128,128 0-50 ; pour down-right on 1
+racquet: all jab -8,8 0-70 ; all strike 10 @128,128 0-74 ; 3,4,5,6 shake 4,-4 40-86 ; pour up-right on 2
+ranking: 2/0/1,3 dip 30 @128,208 0-84 ; 3 pop 24 @126,116 50-90 ; pour up on 1
+scroll: all dip 24 @128,40 0-76 ; 1/2 draw 10-88 ; pour down 30-70
+skull: all tilt -13 @128,196 0-85 ; 0,1 pop 24 18-81 ; 2,3 dip 50 @bottom 35-81
+soccer-ball: all slide 0,-10 0-70 ; all turn 360 @128,128 0-90 ; pour up on 1
+spade: all jab 0,-16 0-74 ; all swing 6 @128,224 40-92 ; pour up on 1
+spiral: all tilt -60 @136,136 0-84 ; all pop -8 @136,136 0-74 ; pour out @136,136 on 1
+strategy: 6 draw -1 0-70 ; 5 pop 26 @164,60 46-88 ; 1,2/3,4 pop 20 10-80 ; pour up on 1
+sword: all strike 16 @62,194 0-76 ; all pop 6 @62,194 30-80 ; pour up-right on 1
+target: 0 jab -20,20 0-58 ; 2 pop 18 @128,128 30-76 ; 1 pop 8 @128,128 40-86 ; pour in @128,128 on 1
+tennis-ball: all slide 0,-14 0-60 ; 1,2 turn 180 @128,128 0-80 ; all squash 7 @128,224 54-90 ; pour up on 1
+treasure-chest: 3 slide 0,-14 0-64 ; all jab 0,-10 20-84 ; pour up on 2
+treasure-chest@bold: 2 slide 0,-14 0-64 ; all jab 0,-10 20-84
+tree-palm: all lean 8 @128,224 0-88 ; 0,1 swing 10 @128,104 8-90 ; 2,3 swing 13 @128,104 14-92 ; pour up 4-50
+trophy: all slide 0,-14 0-72 ; all swing 6 @128,224 14-90 ; pour up on 1
+virtual-reality: all tilt -7 @128,128 0-74 ; 0,2,3 slide 14,0 6-60 ; 0,2,3 slide -10,0 40-88 ; pour right 0-40
+volleyball: all slide 0,-12 0-70 ; all tilt 40 @128,128 0-76 ; pour up on 1

@@ -1,0 +1,17 @@
+barcode: line 4/7/6/5 dip 50 0-80 ; line 0,1,2,3 pop -8 @128,128 20-84 ; fill all pop -8 @128,128 20-84 ; pour right on 1
+barn: line 2,3,4 pinch 45 @72,160 0-88 ; fill 5 pop 40 0-60 ; all squash 6 @128,200 26-84 ; pour right on 1
+bathtub: 4 swing 12 @56,104 0-70 ; all squash 5 @128,216 24-86 ; pour up wet 16-62
+belt: 0 tilt 40 @184,128 0-56 ; 6 slide 24,0 12-86 ; 0 swing -12 @184,128 46-90 ; pour right on 2
+bridge: line 4/3 dip 50 @128,168 0-80 ; all jab 0,8 14-80 ; pour right 8-56
+carrot: all jab 12,-12 0-78 ; 0,2,3 swing 12 @184,72 10-88 ; pour up-right on 1
+cheers: line 3,4,5,7 tilt -8 @64,204 0-56 ; line 0,1,2,6 tilt 8 @192,228 0-56 ; fill 0,1,2,3,4,5,6,7 slide 0,-12 0-62 ; 8,9,10,11 pop 30 38-88 ; pour up wet 40-78
+cheese: all tilt -9 @24,192 0-58 ; all squash 6 @128,192 46-88
+chef-hat: 3,4,0,1,2 dip -18 @128,160 0-62 ; all tilt 10 @128,216 30-90
+cherries: all slide 0,6 0-50 ; all swing 12 @124,31 0-90 ; pour down on 1
+coffee: 0,1,2 slide 0,-14 0-80 ; 0/1/2 lean 20 @120,56 0-88 ; 3,4,5 slide 0,-8 14-70 ; pour up wet on 1
+currency-dollar: line 0 dip 36 @128,128 0-66 ; line 1 pop 13 @128,128 26-84 ; fill 0,1 dip 26 @128,128 0-66 ; fill 0,1 pop 13 @128,128 26-84 ; pour out @128,128 0-36
+currency-eur: line 0/1 jab 18,0 0-72 ; line 2 pop 12 @128,128 28-86 ; fill 0,1,2 jab 14,0 0-72 ; fill 0,1,2 pop 10 @128,128 28-86 ; pour out @128,128 0-36
+currency-gbp: line 0 jab 18,0 0-64 ; line 1 tilt -11 @84,208 24-86 ; fill 0,1 jab 14,0 0-64 ; fill 0,1 tilt -10 @84,208 24-86 ; pour out @128,128 0-36
+currency-inr: line 1/0 jab 22,0 0-72 ; line 2 pop 16 @128,128 28-86 ; fill 0,1,2 jab 16,0 0-72 ; fill 0,1,2 pop 12 @128,128 28-86 ; pour out @128,128 0-36
+currency-jpy: line 1/0 pinch 38 @128,152 0-66 ; line 3 dip -24 @128,136 20-84 ; fill 0,1,2,3 dip 22 @128,216 0-60 ; fill 0,1,2,3 pop 12 @128,128 24-84 ; pour out @128,128 0-36
+currency-ngn: line 0,1 pinch 32 @128,128 0-66 ; fill 0,1,2 pinch 26 @128,128 0-66 ; 0,1,2 pop 11 @128,128 26-84 ; pour out @128,128 0-36

@@ -1,0 +1,25 @@
+mailbox: 1 tilt 32 @160,144 0-74 ; all swing -5 @128,224 43-98
+map-pin-line: 1,2 slide 0,-24 0-58 ; 0 pinch 60 @128,232 0-60 ; 1 pop 23 39-95
+map-pin-simple-line: 0,1 slide 0,-26 0-55 ; 2 pinch 46 0-60 ; 0 pop 14 @128,128 40-95
+medal: all slide 0,-13 0-76 ; 2 swing -14 @128,96 12-94
+medal-military: 0 swing 24 @128,192 0-100
+microsoft-outlook-logo: 3 stretch 0,-14 @bottom 0-80
+microsoft-powerpoint-logo: 2 tilt -34 @152,128 0-87
+microsoft-teams-logo: 4,6 slide 12,0 0-80
+mosque: 0 draw 15-93 ; 1,2 dip 20 @128,208 0-60
+mouse-left-click: 3,4 blink 96 0-42 ; all tilt -8 @128,216 0-45 ; 3,4 blink 96 40-79 ; all tilt -6 @128,216 40-83
+mouse-right-click: 3,4 blink 96 0-65 ; all tilt 9 @128,216 0-66
+music-notes-minus: 2 pop 33 @80,196 0-54 ; 1,4 pop -44 @208,120 23-84 ; 0 pinch 66 @176,48 22-82
+network-slash: 3 draw 0-70 ; 4,6 blink 95 25-90
+not-equals: 2 draw 0-88
+not-member-of: 0 draw 0-88
+not-subset-of: 0 draw 0-88
+not-superset-of: 1 draw 0-88
+note-blank: 1 pop -60 @188,188 0-84
+numpad: 0/4/9/8 pop 51 0-98 ; 0/4/9/8 blink 81 0-98
+ny-times-logo: 4 draw 0-94
+office-chair: 2,3 pinch 88 @128,168 0-92
+option: 1 slide 0,52 0-80
+orange: all tilt -18 @128,152 0-75 ; all slide -21,0 0-75 ; 1,2 swing 20 @128,72 22-99
+package: 3 draw 0-90 ; all slide 0,-18 0-55
+oven: 1/2/3 blink 91 0-64 ; 4 dip 75 @128,184 17-95

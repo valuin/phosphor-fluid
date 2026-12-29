@@ -1,0 +1,9 @@
+# Drawings that Phosphor builds from different parts in another weight. Numbers follow that weight: node tools/sheet.mjs out.png --weight=bold <icon>
+buildings@bold: 0,2,3,4,5,6 dip 20 @136,216 0-50 ; 1 dip 26 @136,216 18-68 ; 5/4/3/2 blink 90 20-95 ; 5/4/3/2 pop 55 20-95
+moped@bold: all shake 0,4 0-28 ; 0,2,3,4 tilt -14 @56,168 18-80 ; all squash 6 @136,200 68-100
+stethoscope@bold: 0 pop 20 0-45 ; 0 pop 16 40-85 ; 2 pinch 10 @104,140 10-90
+thermometer@bold: 1 dip 85 @bottom 0-70 ; 3 pop 22 35-85 ; 0 pop 30 55-100
+thermometer-cold@bold: 2,3,4,5,6 turn 360 @212,80 0-85 ; 1 dip 65 @108,160 15-85 ; 0,1,7 shake 7,0 25-80
+vault@bold: 3,4 turn 360 @148,124 0-90 ; 2 pop 6 60-100
+folders@light: 1 tilt 9 @64,176 0-81 ; 0 tilt -8 @32,208 8-90
+folders@thin: 1 tilt 9 @64,176 0-81 ; 0 tilt -8 @32,208 8-90

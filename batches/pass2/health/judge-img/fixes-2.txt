@@ -1,0 +1,1 @@
+microscope: 2 jab 0,12 0-74 ; 1 slide -36,0 6-80 ; pour down on 1

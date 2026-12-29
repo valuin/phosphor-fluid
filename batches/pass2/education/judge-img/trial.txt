@@ -1,0 +1,1 @@
+chalkboard: 2 slide -48,0 0-80 ; pour left on 1

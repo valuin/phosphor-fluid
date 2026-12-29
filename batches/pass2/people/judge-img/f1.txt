@@ -1,0 +1,20 @@
+user: 0,1 lean 8 @128,208 0-79 ; 0,1 dip 9 @128,208 8-57
+user-check: 0,1 lean 7 @108,200 0-60 ; line 2 draw 10-78 ; 2 pop 16 @240,144 44-90 ; pour right on 2
+user-gear: 2,3,4,5,6,7,8 turn 180 @224,136 0-84 ; 0,1 lean 7 @108,200 8-80 ; pour sweep @224,136 on 1
+user-list: 1/2/3 pinch 70 @left 0-80 ; 0,4 lean 8 @80,192 30-86 ; pour right on 1
+user-sound: 0,1 lean 6 @108,208 0-60 ; 2/3 slide 6,0 10-84 ; 2/3 pop 14 10-84 ; pour right on 2
+user-plus: 0,1 pop 18 @236,136 0-70 ; 2,3 pop 10 @108,200 14-82 ; pour out @224,136 on 1
+user-rectangle: 0,2 lean 9 @128,208 0-76
+user-square: 0,2 lean -9 @128,216 0-76
+user-circle: 1 tilt -18 @128,160 0-76 ; 1 pop 12 @128,160 10-80 ; all pop 5 @128,128 24-86
+user-circle-check: line 3 draw 0-70 ; fill 3 pop 24 @208,56 0-70 ; 0 tilt -16 @128,160 10-80 ; 0,1,2 pop 5 @128,128 40-88 ; pour up-right on 1
+user-switch: all strike 18 @128,128 0-76 ; pour sweep @128,128 on 1
+users: 0,1 lean -8 @84,208 0-76 ; 2,3 lean 7 @200,208 10-84
+users-four: 1/4/2/0 dip 22 @bottom 0-86
+users-three: 1,5 slide -11,-9 0-68 ; 0,4 slide 11,-9 6-74 ; 2,3 pop 9 @128,216 8-78
+hands-clapping: 3,4,8 strike 4 @80,208 0-70 ; 5,6,7 strike -4 @148,184 0-70 ; 0,1,2 pop -26 @164,76 0-66 ; pour out @128,128 on 1
+gender-female: 0,1,2 jab 0,8 0-78 ; 1,2 pop 12 @128,168 30-86 ; pour down 0-40
+gender-intersex: 0,1,2,3,4 pop 8 @120,112 0-70 ; 3,4 pop 12 @163,77 10-80 ; 1,2 pop 12 @120,168 20-90 ; pour out @120,112 0-40
+smiley-blank: 1,2 slide -22,0 0-70 ; all slide -8,0 10-76 ; 1,2 dip 68 50-86
+smiley-sticker: all slide 6,-11 0-87 ; all tilt -14 @188,188 0-87 ; 2,3 slide 9,8 12-78 ; pour down-right on 2
+person-simple-run: all jab 22,0 0-80 ; all slide 0,-12 20-70 ; all lean 8 @128,232 0-70 ; pour right through on 1

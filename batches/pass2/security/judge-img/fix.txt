@@ -1,0 +1,6 @@
+exclamation-mark: all jab 0,18 0-62 ; 1 dip -16 @128,48 0-62 ; 0 pop 46 22-80 ; pour right 0-36
+lock: 2 tilt -26 @88,88 0-60 ; all squash 6 @128,216 46-92 ; pour down 26-60
+lock-key: 0,1 tilt 30 @128,140 0-60 ; 3 tilt -26 @88,88 0-60 ; all squash 6 @128,216 46-92 ; pour down 26-60
+lock-laminated: 4 tilt -26 @88,88 0-60 ; 0/1/2 slide 0,6 30-88 ; all squash 6 @128,216 46-92 ; pour down 26-60
+lock-laminated@bold: 3 tilt -26 @88,88 0-60 ; 0/1 slide 0,6 30-88 ; all squash 6 @128,216 46-92
+lock-simple: 1 tilt -26 @88,88 0-60 ; all squash 6 @128,216 46-92 ; pour down 26-60

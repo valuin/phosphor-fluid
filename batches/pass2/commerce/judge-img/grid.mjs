@@ -1,0 +1,10 @@
+// node grid.mjs <outprefix> <scores.txt> <namesfile> <per> <modes,comma> <weights,comma> [size]: strips as two columns, larger frames
+import fs from 'fs'; import { browser, player } from '../../../../tools/browser.mjs'; import { compileAll } from '../../../../tools/compile.mjs'; import { load, split } from '../../../../tools/scores.mjs';
+const [out, file, names, per, modes, weights, size = 62, cols = 2, frames = 10, from = 0, to = .95] = process.argv.slice(2);
+const want = fs.readFileSync(names, 'utf8').trim().split(/\s+/), scores = load([file]);
+await browser(async page => { for (const w of weights.split(',')) { const { icons, errors, loose } = await compileAll(page, split(scores, new Set(want)), w); if (errors.length || loose.length) console.log(w, errors, loose);
+ for (const mode of modes.split(',')) for (let k = 0; k * per < want.length; k++) { const D = Object.fromEntries(want.slice(k * per, (k + 1) * per).filter(n => icons[n]).map(n => [n, icons[n]]));
+  await page.setViewportSize({ width: 12 + cols * (64 + frames * (+size + 3)) + 20, height: 10 });
+  await page.setContent(`<style>body{margin:6px;columns:${cols};column-gap:14px;font:10px system-ui}div{display:flex;gap:3px;align-items:center;height:${+size + 5}px;break-inside:avoid}i{width:58px;overflow-wrap:anywhere}span{width:${size}px;height:${size}px;outline:1px solid #eee}</style>`); await page.addScriptTag({ content: '{' + player() + ';window.Glyph=Glyph}' });
+  await page.evaluate(([D, mode, frames, from, to]) => { for (const n in D) { const r = document.createElement('div'); r.innerHTML = `<i>${n}</i>`; document.body.append(r); for (let i = 0; i < frames; i++) { const h = document.createElement('span'); r.append(h); const g = new Glyph(h, D[n], mode === 'filled' || mode === 'unselect' ? 'fill' : 'outline'); if (mode === 'select') g.look = 1; if (mode === 'unselect') g.look = 0; g.begin('play'); g.paint((from + (i / (frames - 1)) * (to - from)) * g.c.ms); } } }, [D, mode, +frames, +from, +to]);
+  await page.screenshot({ path: `${out}-${mode}-${w}-${k + 1}.png`, fullPage: true }); } } });

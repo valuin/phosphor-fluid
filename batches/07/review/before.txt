@@ -1,0 +1,130 @@
+hands-clapping: 3,4,8 tilt 9 @80,208 0-48 ; 5,6,7 tilt -9 @148,184 0-48 ; 3,4,8 tilt 7 @80,208 46-92 ; 5,6,7 tilt -7 @148,184 46-92 ; 0,1,2 slide 10,-10 18-75 ; 0,1,2 pop 28 @180,56 18-75 ; 0,1,2 blink 75 0-28
+hands-clapping@bold: 0,1,5 tilt 9 @80,200 0-48 ; 2,3,4 tilt -9 @148,176 0-48 ; 0,1,5 tilt 7 @80,200 46-92 ; 2,3,4 tilt -7 @148,176 46-92
+hands-praying: 2,3 slide -6,0 0-42 ; 0,1 slide 6,0 0-42 ; all slide 0,14 38-95
+handshake: all slide 0,-14 0-46 ; all slide 0,14 42-92 ; all pinch 5 @128,136 15-68
+hard-drive: all shake 0,6 0-72 ; 1 blink 95 0-30 ; 1 pop 45 0-30 ; 1 blink 95 36-66 ; 1 pop 40 36-66 ; 1 blink 80 70-100
+hard-drives: 1,2 shake 0,5 0-48 ; 2 blink 95 0-44 ; 2 pop 42 0-44 ; 0,3 shake 0,5 44-92 ; 3 blink 95 44-88 ; 3 pop 42 44-88
+hard-drives@bold: all shake 0,5 0-80 ; 2 blink 95 0-44 ; 2 pop 42 0-44 ; 3 blink 95 44-88 ; 3 pop 42 44-88
+hard-hat: all slide 0,-16 0-46 ; all jab 0,10 38-76 ; all swing 6 @128,192 50-100
+hash: line 2/1 draw 0-56 ; line 0/3 draw 34-94 ; fill 0,1,2,3 pop 16 @128,128 0-65 ; fill all tilt -8 @128,128 15-85
+hash-straight: line 3/2 draw 0-56 ; line 0/1 draw 34-94 ; fill all squash 7 @128,216 0-42 ; fill 0,1,2,3 pop 22 @128,128 15-72 ; fill all pop 8 @128,128 32-88
+head-circuit: line 3 draw 0-42 ; line 0 pop 34 20-65 ; line 4 draw 25-68 ; line 1 pop 34 48-92 ; fill 0,3 pop 24 @128,56 0-55 ; fill 0,3 blink 70 0-45 ; fill 1,4 pop 24 @168,120 35-90 ; fill 1,4 blink 70 35-80 ; 2 pop 4 @128,128 48-95
+head-circuit@bold: line 4 draw 0-42 ; line 0 pop 34 20-65 ; line 3 draw 25-68 ; line 1 pop 34 48-92 ; fill 0,4 pop 24 @124,64 0-55 ; fill 0,4 blink 70 0-45 ; fill 1,3 pop 24 @168,120 35-90 ; fill 1,3 blink 70 35-80 ; 2 pop 4 @128,128 48-95
+headlights: 0,1,2,3 blink 85 0-28 ; 0,1,2,3 stretch 10,0 @left 15-65 ; 0,1,2,3 blink 75 55-82 ; 0,1,2,3 stretch 8,0 @left 65-100 ; 4 pop 5 @136,128 15-60
+headlights@bold: 0,1,2 blink 85 0-28 ; 0,1,2 stretch 10,0 @left 15-65 ; 0,1,2 blink 75 55-82 ; 0,1,2 stretch 8,0 @left 65-100 ; 3 pop 5 @136,128 15-60
+headphones: 0 pinch -10 @128,48 0-42 ; 0 pop 7 @128,128 0-42 ; 0 pinch -8 @128,48 45-85 ; 0 pop 6 @128,128 45-85 ; 0 swing 7 @128,48 15-100
+headset: 0 tilt 22 @224,200 0-58 ; all swing 7 @128,48 25-100
+heart-break: 0 pop 11 @128,128 0-30 ; 0 shake 9,0 26-66 ; 0 tilt -10 @128,200 32-90 ; 0 slide 0,8 38-92
+heart-half: 0 pop 13 @128,128 0-45 ; 0 pop 9 @128,128 40-85 ; line 1/2/3/4 blink 80 10-90 ; line 1/2/3/4 pop 12 @128,128 15-95 ; fill 1,2,3,4 blink 65 15-85
+heart-straight: 0 pop 14 @128,128 0-46 ; 0 pop 10 @128,128 38-88 ; 0 slide 0,-6 0-42
+heart-straight-break: 0 pop 10 @128,128 0-30 ; 0 shake 10,0 26-66 ; 0 tilt 9 @128,216 32-90 ; 0 slide 0,8 40-92
+hexagon: 0 turn 180 @128,128 0-80 ; 0 pop 8 @128,128 62-100
+high-definition: line 3 slide 0,-14 0-55 ; line 4 slide 0,14 0-55 ; line 1,2,5 pop 18 @84,128 18-68 ; line 0 pop 18 @188,128 34-84 ; fill all pinch -10 @128,128 0-55 ; fill all pop 9 @128,128 22-82
+high-heel: all tilt 16 @212,196 0-55 ; all slide 8,0 10-65 ; all jab 0,7 50-85
+highlighter: all jab 0,8 0-28 ; all slide -22,0 16-84 ; all tilt 6 @48,200 16-78
+highlighter-circle: all tilt -8 @128,224 0-65 ; 1,2 dip -12 @128,215 10-72 ; 0 pop 5 @128,128 30-85
+hockey: 0,1 strike 18 @128,144 0-65 ; 2,3,4 strike -18 @128,144 0-65 ; all shake 6,0 42-78
+hoodie: 3 stretch 0,18 @top 0-55 ; 3 swing 14 @112,79 20-100 ; 2 stretch 0,18 @top 10-65 ; 2 swing -14 @144,79 25-100 ; 0,1 pinch 7 @128,80 15-75
+horse: all tilt 16 @144,216 0-58 ; all slide 0,-8 10-55 ; 1 dip 90 55-92
+hospital: 3,4 pop 34 @104,96 0-42 ; 3,4 pop 24 @104,96 38-82
+hourglass: all turn 180 @128,128 0-82 ; all slide 0,-12 0-58
+hourglass-high: all tilt -10 @128,128 0-46 ; line 2 slide 0,18 15-85 ; line 2 pinch 22 @128,64 15-85 ; fill all swing 7 @128,128 40-100
+hourglass-low: line 2 slide 0,-12 0-70 ; line 2 pinch 12 @128,184 0-70 ; all shake 5,0 15-48 ; all swing 10 @128,224 42-100
+hourglass-medium: line 2 flow 1 0-100 ; line 3 slide 0,14 10-85 ; line 3 pinch 32 @128,88 10-85 ; fill all tilt -8 @128,128 0-48 ; fill all tilt 8 @128,128 44-94 ; fill all shake 0,4 20-80
+hourglass-simple: all turn 180 @128,128 0-78 ; all slide 0,-10 0-52
+hourglass-simple-high: all tilt -10 @128,128 0-46 ; line 2 slide 0,18 15-85 ; line 2 pinch 30 @128,72 15-85 ; fill all swing 7 @128,128 40-100
+hourglass-simple-low: line 2 slide 0,-12 0-70 ; line 2 pinch 18 @128,176 0-70 ; all shake 5,0 15-48 ; all swing 10 @128,216 42-100
+hourglass-simple-medium: line 2 flow 1 0-100 ; line 3 slide 0,14 10-85 ; line 3 pinch 36 @128,80 10-85 ; fill all tilt -8 @128,128 0-48 ; fill all tilt 8 @128,128 44-94 ; fill all shake 0,4 20-80
+house: 0 slide 0,-18 0-54 ; 0 pop 7 @128,128 0-50 ; 0 squash 6 @128,216 44-94
+house-line: 1,2,3,4 slide 0,-10 0-42 ; 1 pinch 62 @104,184 26-92
+hurricane: all turn -360 @128,128 0-100 ; 0 pop 14 @128,128 20-75
+ice-cream: all swing 12 @128,236 0-100 ; 0 squash 8 @128,136 0-45 ; 0 tilt 7 @128,136 12-75
+identification-badge: all swing 14 @128,64 0-100 ; 0,1 pop 10 @128,150 25-75
+identification-card: all tilt -7 @48,192 0-72 ; 3,4 pop 12 @96,136 15-65 ; line 0/1 draw 22-88 ; fill 0/1 blink 70 22-88
+image: line 3 draw 0-68 ; line 2 draw 22-82 ; 1 slide 0,-18 10-85 ; 1 pop 38 15-80 ; fill all tilt -5 @128,128 0-68 ; fill all pop 6 @128,128 0-50
+image-broken: 1 slide 10,12 0-72 ; 1 tilt 9 @184,168 0-72 ; 0,2 tilt -5 @96,112 0-68 ; all shake 5,0 40-78
+image-square: line 2 draw 0-70 ; 1 slide 0,-16 10-82 ; 1 pop 30 15-80 ; fill all tilt 5 @128,128 0-68 ; fill all pop 5 @128,128 0-48
+images: 0,1,2 slide 8,-10 0-72 ; 0,1,2 tilt 6 @144,112 0-72 ; 3 slide -8,10 0-72 ; 3 tilt -6 @112,144 0-72 ; 1 pop 30 20-75
+images@bold: 0,1,3 slide 8,-10 0-72 ; 0,1,3 tilt 6 @144,112 0-72 ; 2 slide -8,10 0-72 ; 2 tilt -6 @112,144 0-72 ; 0 pop 30 20-75
+images-square: 0,1,3 slide 8,-10 0-70 ; 0,1,3 tilt 5 @144,112 0-70 ; 2 slide -8,10 0-70 ; 2 tilt -5 @112,144 0-70 ; 1 pop 28 20-75
+infinity: line 0 flow 1 0-100 ; line 0 pop 6 @128,128 15-85 ; fill all tilt -6 @128,128 0-48 ; fill all tilt 6 @128,128 45-95 ; fill 0 pop 14 @128,128 15-80
+info: 2 slide 0,-12 0-52 ; 2 pop 26 0-52 ; 1 dip -12 @128,176 15-68 ; 0 pop 5 @128,128 25-80
+instagram-logo: 2 pop 48 0-38 ; 2 blink 95 0-34 ; 0 pop -18 @128,128 18-62 ; 0 pop 10 @128,128 52-90 ; 1 pop 4 @128,128 25-70
+intersect: line 0 slide 8,8 0-62 ; line 1 slide -8,-8 0-62 ; line 2,3 pop 20 @128,128 20-78 ; fill all turn 180 @128,128 0-82 ; fill all pop 6 @128,128 15-70
+intersect@bold: line 0 slide 8,8 0-62 ; line 1 slide -8,-8 0-62 ; line 2 pop 20 @128,128 20-78 ; fill all turn 180 @128,128 0-82 ; fill all pop 6 @128,128 15-70
+intersect-square: line 0 slide 8,8 0-62 ; line 1 slide -8,-8 0-62 ; line 2 pop 20 @128,128 20-78 ; fill all turn 180 @128,128 0-82 ; fill all pop 6 @128,128 15-70
+intersect-three: 0 slide 0,12 0-65 ; 1 slide -10,-8 0-65 ; 2 slide 10,-8 0-65 ; all pop 6 @128,136 45-95
+intersection: line 0 draw 0-72 ; line 0 slide 0,8 55-95 ; fill 0 pop 16 @128,128 0-60 ; fill all slide 0,8 20-78
+invoice: line 4 draw 0-42 ; line 5 draw 18-60 ; line 6 draw 32-72 ; fill 3,4,5,6 slide 0,10 0-55 ; 0,1,2 pop 26 @48,88 38-90 ; 0,1,2 slide 0,-8 38-85
+island: 1,2,3,4,5,6 lean 10 @128,192 0-95 ; 2,3,4,5,6 swing 12 @176,72 15-100 ; 7 slide 0,-14 0-80 ; 7 pop 18 10-80
+jar: 1,2,3 slide 0,-16 0-68 ; 1,2,3 tilt -10 @128,40 12-65 ; all swing 5 @128,232 58-100
+jar@bold: 1,2 slide 0,-16 0-68 ; 1,2 tilt -10 @128,40 12-65 ; all swing 5 @128,232 58-100
+jar-label: 1,2,3 slide 0,-14 0-62 ; 1,2,3 tilt 9 @128,40 10-60 ; line 4/5 draw 20-88 ; all swing 6 @128,232 52-100
+jar-label@bold: 3,4 slide 0,-14 0-62 ; 3,4 tilt 9 @128,40 10-60 ; line 0/1 draw 20-88 ; all swing 6 @128,232 52-100
+jeep: all slide 0,-12 0-42 ; 2,3,4,5,6,7 tilt -6 @128,168 18-68 ; 2,3,4,5,6,7 slide 0,6 38-82 ; 6,7 pop 34 30-75 ; 6,7 blink 85 20-65
+jeep@bold: all slide 0,-12 0-42 ; 2,3,4,5,6 tilt -6 @128,168 18-68 ; 2,3,4,5,6 slide 0,6 38-82 ; 3,4,5 blink 70 25-70
+joystick: 1,2 tilt -26 @128,152 0-48 ; 1,2 tilt 26 @128,152 44-94 ; 3 slide 0,14 25-52 ; 3 slide 0,14 60-88
+kanban: 1 slide 0,14 0-58 ; 3 slide 0,-14 25-85 ; all pop 5 @128,128 55-95
+key: all jab -12,12 0-38 ; all tilt 18 @128,128 28-85
+key-return: all slide 0,10 0-40 ; all squash 5 @128,208 0-40 ; 0,1 jab -16,0 24-88
+keyboard: 2/1/3/5 slide 0,7 0-68 ; 2/1/3/5 blink 65 0-68 ; 4 slide 0,10 52-95 ; 4 pop 14 52-95 ; all squash 4 @128,200 58-95
+keyhole: 2 tilt 28 @128,128 0-64 ; 2 pop 8 @128,128 50-85 ; 0,1 pop 4 @128,128 54-88
+knife: all strike -18 @184,76 0-68 ; all jab -8,10 25-78
+ladder: all lean 5 @128,216 0-88 ; 5/3/4/0 dip 30 18-92 ; 5/3/4/0 pop 12 18-92
+ladder-simple: all slide 0,-8 0-38 ; 4/3/2 slide 0,8 12-90 ; 4/3/2 pop 8 12-90
+lamp: 3 stretch 0,24 @top 0-42 ; 3 swing 16 @200,152 36-100 ; 0 blink 75 26-62 ; 0 pop 8 @128,152 34-85
+lamp-pendant: all swing 14 @128,16 0-100 ; 1 blink 85 10-48 ; 1 pop 18 @128,176 25-80
+laptop: 0,2 dip 55 @128,176 0-62 ; 1 squash 5 @128,208 42-82 ; 2 blink 85 48-92 ; 2 pop 28 48-92
+lasso: line 0 flow 1 0-92 ; line 0 pinch 18 @80,156 15-75 ; line 0 tilt -10 @80,156 0-80 ; fill all swing 11 @128,128 0-92 ; fill 1 pop 16 @128,128 15-75
+lastfm-logo: line 0 flow 1 0-95 ; line 0 pop 5 @128,128 15-75 ; fill all tilt -6 @128,128 0-48 ; fill all tilt 6 @128,128 45-92 ; fill 0 pop 14 @128,128 15-75
+layout: line 0 slide 26,0 0-52 ; line 1 slide 0,16 48-98 ; line 0 dip 15 @104,208 48-98 ; fill all pinch 8 @128,128 0-48 ; fill all dip 8 @128,128 45-92 ; fill all pop 6 @128,128 60-100
+leaf: all lean 12 @40,216 0-75 ; all swing -8 @40,216 35-100 ; all slide 6,-6 10-70
+lectern: 0,1 tilt -7 @128,136 0-52 ; 0,1 tilt 5 @128,136 48-92 ; line 1 draw 25-85 ; fill 1 pop 14 25-85
+lego: all slide 0,-24 0-48 ; all jab 0,8 42-74 ; all tilt 4 @128,216 50-85
+lego-smiley: all tilt -10 @128,216 0-72 ; 0 dip 90 20-65 ; 2 pinch -18 @128,156 22-78 ; 2 slide 0,-4 22-78
+less-than: line 0 jab -16,0 0-65 ; line 0 dip 16 @48,128 0-58 ; fill 0 jab -14,0 0-68 ; fill 0 dip 14 @48,128 0-62 ; fill all slide -6,0 15-72
+less-than-or-equal: 0 jab -14,0 0-62 ; 0 dip 14 @48,104 0-56 ; line 1 draw 28-90 ; fill 1 slide 0,-6 32-82 ; fill 1 pop 10 32-82
+letter-circle-h: line 1/2/3 draw 0-78 ; line 0 pop 6 @128,128 48-95 ; fill 1,2,3 pop 22 @128,128 0-62 ; fill 1,2,3 slide 0,-10 0-55 ; fill 0 pop 6 @128,128 35-88
+letter-circle-p: line 1 draw 0-78 ; line 1 pop 14 @128,128 45-90 ; line 0 pop 6 @128,128 48-95 ; fill 1 pop 22 @128,128 0-62 ; fill 1 tilt 12 @104,168 0-58 ; fill 0 pop 6 @128,128 35-88
+letter-circle-v: line 1 draw 0-78 ; line 1 slide 0,6 45-90 ; line 0 pop 6 @128,128 48-95 ; fill 1 pop 22 @128,128 0-62 ; fill 1 slide 0,12 0-55 ; fill 0 pop 6 @128,128 35-88
+lifebuoy: all turn 180 @128,128 0-62 ; all slide 0,-12 0-48 ; all slide 0,8 44-90 ; all swing 9 @128,128 45-100
+lightbulb: 1,2 pop 10 @128,200 18-75 ; 1,2 slide 0,-6 18-72 ; 2 blink 95 0-28 ; 2 pop 36 @156,76 20-80
+lightbulb-filament: line 1 draw 0-38 ; line 2 draw 22-62 ; line 2 pop 26 @128,144 25-82 ; fill 1,2 blink 90 0-28 ; fill 1,2 pop 22 @128,160 22-82 ; 3 pop 8 @128,200 28-80
+lighthouse: 2 slide -26,0 0-48 ; 2 slide 26,0 44-94 ; 2 pop 35 15-80 ; 2 blink 85 0-28 ; 2 blink 85 52-82 ; 3 pop 5 @128,100 18-75
+lightning-a: 0 blink 85 0-22 ; 0 blink 75 22-48 ; 0 jab 6,16 0-68 ; 1,2 pop 20 @196,184 36-85
+lightning-slash: 1,2 blink 75 0-28 ; 1,2 jab 4,10 0-32 ; line 0 draw 20-72 ; fill 0 pop 10 @128,128 22-65 ; all shake 8,0 42-82
+line-segment: 1 pop 32 0-42 ; 2 draw 15-75 ; 0 pop 32 55-98
+line-segments: 0 pop 28 0-30 ; line 4 draw 10-42 ; 1 pop 28 28-58 ; 5 draw 35-68 ; 2 pop 28 52-82 ; line 6 draw 60-92 ; 3 pop 32 72-100 ; fill 4 blink 65 10-42 ; fill 6 blink 65 60-92
+line-vertical: line 0 draw 0-76 ; line 0 dip -8 @128,128 55-95 ; fill all slide 0,-12 0-48 ; fill all slide 0,12 45-92 ; fill all pop 6 @128,128 20-75
+link: 0 slide 10,-10 0-52 ; 1 slide -10,10 0-52 ; all pop 6 @128,128 45-88
+link-break: line 0 slide 14,-14 0-65 ; line 1 slide -14,14 0-65 ; line 2,3,4,5 pop 38 18-75 ; line 2,3,4,5 blink 85 0-24 ; fill 0 slide 7,-7 0-65 ; fill 1 slide -7,7 0-65 ; fill 2,3,4,5 pop 24 18-75 ; fill 2,3,4,5 blink 85 0-24 ; all shake 5,0 30-72
+link-simple: 1 slide 10,-10 0-55 ; 2 slide -10,10 0-55 ; 0 pop 16 @128,128 20-75
+link-simple-break: 0 slide 14,-14 0-68 ; 0 tilt 10 @168,88 0-68 ; 1 slide -14,14 0-68 ; 1 tilt -10 @88,168 0-68 ; all shake 5,0 32-72
+link-simple-horizontal: 1 slide -10,0 0-55 ; 2 slide 10,0 0-55 ; 0 pop 16 @128,128 20-75
+link-simple-horizontal-break: 0 slide -10,0 0-68 ; 0 tilt -10 @60,128 0-68 ; 1 slide 10,0 0-68 ; 1 tilt 10 @196,128 0-68 ; all shake 5,0 32-72
+linkedin-logo: 4 pop 42 0-48 ; 4 slide 0,-10 0-48 ; 2 pop 18 @88,144 18-62 ; 1,3 pop 16 @148,144 30-76 ; 0 pop 5 @128,128 40-88
+linktree-logo: 1,2,3,4 pop 16 @128,104 0-68 ; 1,2,3,4 tilt 12 @128,104 0-68 ; 0 pop 6 @128,232 25-78
+linux-logo: all swing 10 @128,208 0-95 ; 1,2 dip 90 15-52 ; 3 pop 14 25-72
+list: 1/0/2 slide 14,0 0-82 ; 1/0/2 blink 60 0-72
+list-bullets: 3/4/5 pop 40 0-78 ; 0/1/2 slide 12,0 12-90
+list-checks: line 3/4/5 draw 0-78 ; line 1/0/2 slide 10,0 16-92 ; fill all slide 0,-10 0-45 ; fill all pop 8 @128,128 18-75 ; fill all squash 5 @128,216 44-90
+list-dashes: 3/4/5 jab 10,0 0-76 ; 0/1/2 slide 10,0 14-92
+list-heart: 0/1/2 slide 10,0 0-65 ; 3 pop 22 @192,160 28-66 ; 3 pop 16 @192,160 58-96
+list-magnifying-glass: 3,4 slide -16,-14 0-68 ; 3,4 tilt -10 @184,144 0-68 ; 0/1/2 blink 55 15-80
+list-numbers: 3 pop 28 @48,72 0-48 ; 1 slide 12,0 8-52 ; 4 pop 28 @56,176 34-82 ; 0/2 slide 12,0 42-92
+list-plus: line 3,4 turn 90 @208,192 0-58 ; line 3,4 pop 24 @208,192 0-58 ; fill 3,4 turn 90 @208,192 0-58 ; fill 3,4 pop 12 @208,192 0-58 ; 2 slide 12,0 32-85 ; 0,1 slide 0,-5 32-80
+list-star: 0/1/2 slide 10,0 0-62 ; line 3 pop 26 @184,148 25-82 ; fill 3 pop 18 @184,148 25-82 ; 3 tilt 18 @184,148 25-82
+lock-key: 0,1 tilt 26 @128,144 0-54 ; 3 dip -14 @128,88 26-70 ; 0,1,2 squash 5 @128,216 54-92 ; all shake 5,0 56-88
+lock-key-open: 2,3 tilt -26 @128,144 0-48 ; 1 tilt -22 @88,88 24-86 ; 0,2,3 squash 4 @128,216 55-95
+lock-laminated: 4 dip -14 @128,88 0-48 ; 0/1/2 slide 0,4 36-86 ; 0,1,2,3 squash 5 @128,216 42-86 ; all shake 5,0 52-86
+lock-laminated@bold: 3 dip -14 @128,88 0-48 ; 0/1 slide 0,4 36-86 ; 0,1,2 squash 5 @128,216 42-86 ; all shake 5,0 52-86
+lock-laminated-open: 4 tilt -22 @88,88 0-66 ; 2/1/0 slide 0,-4 25-78 ; 0,1,2,3 squash 4 @128,216 52-92
+lock-laminated-open@bold: 3 tilt -22 @88,88 0-66 ; 1/0 slide 0,-4 25-78 ; 0,1,2 squash 4 @128,216 52-92
+lock-open: 2 tilt -22 @88,88 0-66 ; 1 pop 34 25-74 ; 0,1 squash 5 @128,216 48-92
+lock-simple: 1 dip -14 @128,88 0-48 ; 0 squash 5 @128,216 40-82 ; all shake 6,0 50-86
+lock-simple-open: 1 tilt -22 @88,88 0-66 ; 0 squash 5 @128,216 48-92
+lockers: 3,4 slide -8,0 0-42 ; 3,4 blink 60 0-38 ; 1,2 shake 6,0 32-72 ; 1,2 blink 60 36-74 ; all shake 7,0 26-72 ; all tilt 4 @128,224 26-72
+log: all slide -8,0 0-48 ; all tilt -6 @128,200 0-48 ; all slide 8,0 44-94 ; all tilt 6 @128,200 44-94
+magic-wand: 6,7 strike -16 @60,196 0-62 ; 2,3 pop 42 @80,64 20-72 ; 2,3 blink 85 0-28 ; 2,3 tilt 45 @80,64 20-78 ; 0,1 pop 42 @216,152 32-84 ; 0,1 blink 85 10-38 ; 0,1 tilt -45 @216,152 32-90 ; 4,5 pop 45 @168,200 44-96 ; 4,5 blink 85 20-48 ; 4,5 tilt 45 @168,200 44-100
+magnet: all jab -16,16 0-62 ; all shake 5,5 25-75 ; all tilt -6 @160,96 15-68
+magnet-straight: all jab 0,-18 0-65 ; all shake 5,0 28-76 ; all pop 6 @128,128 20-70

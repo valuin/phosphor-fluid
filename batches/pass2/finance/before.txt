@@ -1,0 +1,85 @@
+# finance: Phosphor's own category. How to write a line: docs/writing-scores.md
+approximate-equals: 1 slide 14,-4 0-68 ; 0 slide -14,4 0-68 ; 1,0 swing 6 @128,128 20-95
+bank: 0 slide 0,-16 0-65 ; 1/2/3/4 dip 30 @bottom 0-75 ; 0,5 squash 6 @128,176 55-100
+calculator: 2/6/4/7 pop -55 0-72 ; 2/6/4/7 blink 75 0-72 ; line 0 pop 18 @128,88 55-95 ; line 0 blink 80 55-95 ; fill 0,1 blink 85 55-95
+calculator@bold: line 2/4/3/5 pop -55 0-72 ; line 2/4/3/5 blink 75 0-72 ; line 1 pop 18 @128,76 55-95 ; line 1 blink 80 55-95 ; fill 0,2,3 blink 85 0-48 ; fill 0,2,3 blink 90 45-92
+chart-bar: all dip 54 @128,208 0-86
+chart-bar-horizontal: all pinch 54 @48,128 0-88 ; all dip 9 @48,128 0-88
+chart-donut: all turn 360 @128,128 0-88 ; all pop 9 @128,128 15-75
+chart-line: 1 draw 0-82 ; 0 squash 4 @128,208 50-95
+chart-line-down: line 0,1 dip 48 @32,64 0-85 ; fill 0,1,2 dip 30 @32,48 0-85
+chart-line-up: line 1 draw 0-80 ; line 2 jab 14,-14 45-100 ; fill 1,2 jab -12,12 0-50 ; fill 1,2 jab 14,-14 38-98
+chart-pie: line 1,2 turn 360 @128,128 0-88 ; line 0 pop 6 @128,128 15-70 ; fill all turn 360 @128,128 0-88 ; fill all pop 6 @128,128 15-70
+chart-pie-slice: 0 slide -18,-14 5-82 ; 0 pop 10 @64,92 10-75 ; 1 slide 6,5 5-82
+chart-polar: line 2,3 turn 90 @128,128 0-82 ; line 1 pop 24 @128,128 10-75 ; line 0 pop 6 @128,128 25-85 ; fill all turn 90 @128,128 0-82
+chart-scatter: line 3/1/2/4/6/5 pop 60 0-92 ; line 3/1/2/4/6/5 slide 0,-12 0-92 ; fill all jab 10,-14 0-51 ; fill all jab 12,9 42-92
+divide: 1 slide 0,24 0-80 ; 2 slide 0,-24 0-80 ; 0 pinch 45 10-89
+empty: 1 tilt 42 @128,128 0-78
+equals: 1 jab 0,14 0-62 ; 0 jab 0,-14 0-62 ; all pop 7 @128,128 42-92
+function: 1 draw 0-82 ; 0 draw 35-95
+graph: 0 pop 31 0-47 ; 1 pop 44 @106,78 15-67 ; 2 pop 44 @177,112 24-76 ; 3 pop 44 @181,169 33-85 ; 4 pop 44 @74,176 42-94
+greater-than: 0 jab 24,0 0-83
+greater-than-or-equal: 0 slide 16,-8 0-70 ; 1 pinch 72 @56,200 9-86
+infinity: 0 flow 1 0-100 ; line 0 pop 6 @128,128 15-85
+intersection: 0 draw 0-72 ; line 0 slide 0,8 55-95
+less-than: 0 jab -16,0 0-65 ; 0 dip 16 @48,128 0-58
+less-than-or-equal: 0 jab -14,0 0-62 ; 0 dip 14 @48,104 0-56 ; 1 draw 28-90
+math-operations: 0 pinch 60 0-38 ; 5,6 turn 90 @184,72 10-64 ; 1,2 turn 90 @72,184 26-80 ; 3,4 dip 67 @184,184 48-99
+member-of: 1 pinch 70 @48,128 0-84
+minus: 0 pinch 74 @40,128 0-86
+minus-circle: 0 pinch 74 @128,128 0-77 ; 0 slide -24,0 8-77
+minus-square: 1 pinch 70 @88,128 0-79 ; 1 jab -18,0 5-77
+not-equals: line 0 slide -22,0 0-64 ; line 1 slide 22,0 0-64 ; line 2 draw 0-88 ; fill 0,1,2 shake 22,0 0-90
+not-member-of: line 2 pinch 64 @48,128 0-60 ; line 0 draw 10-95 ; fill 0,1,2 strike 20 @128,128 0-90
+not-subset-of: line 1 slide -14,0 0-65 ; line 0 draw 10-95 ; fill 0,1 slide -22,0 0-80
+not-superset-of: line 0,2 slide 14,0 0-65 ; line 1 draw 10-95 ; fill 0,1,2 slide 22,0 0-80
+number-circle-eight: 1,2 tilt 90 @128,124 0-96
+number-circle-five: 1 draw 0-91 ; 1 tilt 10 @128,128 0-69
+number-circle-four: 1 lean -17 @128,176 0-92
+number-circle-nine: 1,2 swing 34 @128,108 0-98
+number-circle-one: 1 dip 20 @132,176 0-36 ; 1 slide 0,-17 20-90
+number-circle-seven: 1 slide 14,0 0-88 ; 1 tilt -26 @152,88 0-88
+number-circle-six: 1,2 slide 15,0 0-83 ; 1,2 tilt -40 @128,148 0-83
+number-circle-three: 1 slide 0,-16 0-35 ; 1 slide 0,-13 29-66 ; 1 slide 0,-10 60-97
+number-circle-two: 1 jab 0,-18 0-46 ; 1 jab 0,-13 40-88
+number-circle-zero: 1 turn 180 @128,128 0-92 ; 1 pinch 46 0-83
+number-eight: 0,1 tilt -90 @128,120 0-91
+number-five: 0 draw 0-95
+number-four: 0 lean -13 @144,208 0-89 ; 0 jab 0,15 18-84
+number-nine: 0,1 swing 31 @128,96 0-98
+number-one: 0 dip 20 @136,208 0-36 ; 0 slide 0,-26 20-92
+number-seven: 0 tilt -24 @168,48 0-85 ; 0 slide 6,0 0-85
+number-six: 0,1 tilt -44 @128,160 0-89 ; 0,1 slide 25,0 0-89
+number-square-eight: all squash 6 @128,216 0-35 ; 1,2 turn 360 @128,128 12-90 ; 0 pop 6 @128,128 70-100
+number-square-five: 1 draw 0-94 ; 1 slide 0,12 40-95
+number-square-four: 1 lean -16 @144,176 0-94 ; 1 jab 0,12 23-87
+number-square-nine: 1,2 tilt 36 @128,108 0-66 ; 1,2 swing -17 @128,108 38-100
+number-square-one: 1 dip 20 @132,176 0-36 ; 1 slide 0,-17 20-94
+number-square-seven: 1 tilt -27 @152,88 0-89 ; 1 slide 14,0 0-89
+number-square-six: 1,2 slide 12,0 0-75 ; 1,2 tilt -42 @128,148 0-75 ; 1,2 swing 16 @128,148 42-100
+number-square-three: 1 jab 0,-14 0-34 ; 1 jab 0,-14 28-64 ; 1 jab 0,-14 57-94
+number-square-two: 1 slide 0,-16 0-54 ; 1 slide 0,-16 42-96
+number-square-zero: 0 pinch 61 @128,128 0-65 ; 0 pinch 37 45-96
+number-three: 0 slide 0,-24 0-39 ; 0 slide 0,-19 30-70 ; 0 slide 0,-15 60-99
+number-two: 0 draw 0-94 ; 0 slide 20,0 42-93
+number-zero: 0 turn 180 @128,128 0-95 ; 0 pop -20 @128,128 0-87
+percent: 0 draw 0-58 ; 1 pop 26 @76,76 12-62 ; 2 pop 26 @180,180 32-82
+pi: 0 draw 0-45 ; 1 draw 25-68 ; 2 draw 48-92
+plus: 0,1 turn 90 @128,128 0-72 ; 0,1 pop 16 @128,128 0-65
+plus-circle: 0 pop -7 @128,128 0-42 ; 1,2 turn 90 @128,128 10-80 ; 1,2 pop 22 @128,128 10-72 ; 0 pop 7 @128,128 45-92
+plus-minus: 1,2 turn 90 @72,72 0-58 ; 1,2 pop 20 @72,72 0-55 ; 3 slide 0,8 40-90 ; 3 pop 18 @184,184 40-90 ; 0 draw 10-78
+plus-square: 0 pop -6 @128,128 0-40 ; 1,2 turn 90 @128,128 8-78 ; 1,2 pop 24 @128,128 8-72 ; 0 turn 90 @128,128 20-88
+radical: 0 draw 0-80 ; 0 pop 8 @128,144 60-95
+sigma: 0 draw 0-89 ; 0 pop 12 @128,128 57-97
+subset-of: 1 jab -16,0 0-70 ; 0 draw 20-85 ; 0 pop 10 @128,208 25-80
+subset-proper-of: 0 jab -18,0 0-75 ; 0 pop 10 @128,128 20-75
+superset-of: 1 jab 16,0 0-70 ; 0 draw 20-85 ; 0 pop 10 @128,200 25-80
+superset-proper-of: 0 jab 18,0 0-75 ; 0 pop 10 @128,128 20-75
+table: line 1/2/3 draw 0-85 ; line 0 pop 7 @128,128 0-50 ; fill 3 slide 60,0 0-85
+tilde: 0 tilt -14 @128,128 0-48 ; 0 tilt 14 @128,128 42-95 ; 0 pop 8 @128,128 20-70
+trend-down: all tilt -32 @24,64 0-72 ; all jab 9,9 55-100
+trend-up: all tilt 32 @24,184 0-72 ; all jab 9,-9 55-100
+union: 0 draw 0-74 ; 0 slide 0,14 60-98
+x: line 0/1 draw 0-92 ; fill 0,1 turn 90 @128,128 0-85
+x-circle: 0,1 turn -90 @128,128 0-79 ; 0,1 pop 26 20-76
+x-square: 1,2 pop -45 0-55 ; 1,2 pop 30 40-95

@@ -1,0 +1,16 @@
+yarn: line 0 pinch 62 @128,224 0-84 ; fill 0 pinch 62 @128,224 0-84 ; fill 7 draw 0-90
+yarn: line 0 pinch 62 @128,224 0-84 ; fill 3 draw 0-90
+yarn: line 0 pinch 62 @128,224 0-84 ; fill 0 pinch 62 @128,224 0-84
+yarn: line 0 pinch 62 @128,224 0-84 ; fill all turn 360 @128,128 0-98
+yarn: line 0 pinch 62 @128,224 0-84 ; fill 3 swing 14 @128,128
+wifi-medium: line 0 pop 5 ; fill 1 blink 95 0-90
+wifi-medium: line 0 pop 5 ; fill 0/2 blink 95 0-90
+wifi-medium: line 0 pop 5 ; fill 0/2,1 blink 95 0-90
+wifi-medium: line 0 pop 5 ; fill 0/1,2 blink 95 0-90
+translate: 0/1 draw 36-98
+translate: 2,3,4,5 slide 0,-9 0-60
+translate: 2,3,4,5 slide 0,-9 0-60 ; 0,1 slide 0,9 0-60
+translate: 3/2/4/5 draw 0-62 ; 0,1 draw 36-98
+translate: line 2,3,4,5 draw ; fill 2,3,4,5 draw 0-62 ; fill 0,1 draw 36-98
+webhooks-logo: 1/2/0 pop 42 0-96
+webhooks-logo: line 1/2/0 pop 42 0-96 ; fill 4/3/5 pop 10

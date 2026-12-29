@@ -1,0 +1,2 @@
+exclamation-mark: all jab 0,18 0-62 ; 1 dip -16 @128,48 0-62 ; 0 pop 46 22-80 ; pour out @128,200 0-36
+lock: 2 tilt -26 @96,88 0-60 ; 2 slide 0,-14 0-60 ; all squash 6 @128,216 46-92 ; pour down 26-60

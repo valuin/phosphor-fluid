@@ -1,0 +1,1 @@
+hands-clapping: 0,1,2,3,4,8 strike 5 @80,208 0-70 ; line 5,6,7 strike -5 @148,184 0-70 ; fill 5,6,7 strike 5 @80,208 0-70 ; 0,1,2 pop -26 @164,76 0-66 ; pour out @128,128 on 1

@@ -1,0 +1,75 @@
+paint-brush: all swing 16 @196,56 0-90 ; 0 tilt -10 @132,124 15-80 ; pour down-left wet 8-48
+paint-brush-broad: all slide 18,0 0-70 ; all lean -11 @128,224 0-76 ; pour right on 1
+paint-brush-household: all jab -16,16 0-58 ; all swing -14 @200,56 12-90 ; pour down-left on 1
+paint-bucket: 0,1,2 tilt 16 @124,116 0-72 ; 3 slide 0,20 25-90 ; pour up wet 8-54
+paint-roller: all slide 0,-26 0-58 ; all slide 0,16 46-90 ; pour up on 1
+palette: all tilt -12 @168,176 0-82 ; 3/2/1/4 pop 48 10-90 ; pour right 4-42
+parallelogram: 0 lean -18 @128,208 0-76 ; pour right 24-62
+pen: all jab -6,8 0-30 ; all slide 16,-4 15-80 ; all swing 14 @40,216 15-90 ; pour down-left 10-50
+pen-nib: all jab -8,8 0-32 ; all swing 14 @40,216 15-90 ; line 1 flow -1 14-84 ; pour down-left wet 10-50
+pen-nib-straight: all jab 0,10 0-35 ; all swing 12 @128,240 15-90 ; line 1 flow 1 14-84 ; pour down wet 10-50
+pencil: all jab -8,8 0-30 ; all shake 10,-4 20-82 ; all tilt 12 @40,216 15-85 ; pour down-left 10-50
+pencil-circle: all tilt -22 @128,128 0-54 ; all tilt 18 @128,128 36-90 ; pour up on 2
+pencil-line: all slide 20,0 0-88 ; all shake 9,-8 4-80 ; pour right on 1
+pencil-line@bold: 4 draw 0-78 ; 0,1,2,3 slide 22,0 10-76 ; 0,1,2,3 tilt -10 @68,216 10-78
+pencil-ruler: 4,5,6,7 slide 0,-20 0-76 ; 0,1,2,3 slide 0,10 6-80 ; 1/2/3 draw 12-88 ; pour up on 1
+pencil-ruler@bold: 4,5,6 slide 0,-20 0-76 ; 0,1,2,3 slide 0,10 6-80 ; 1/2/3 draw 12-88
+pencil-simple: all jab -6,6 0-28 ; all swing 16 @40,216 12-90 ; all slide 14,-10 25-80 ; pour down-left 10-50
+pencil-simple-line: 1 draw -1 0-78 ; 0,2 slide 22,0 6-76 ; 0,2 tilt -10 @68,216 6-78 ; pour right on 2
+pencil-simple-slash: 1 draw 4-60 ; all shake 8,-8 40-90 ; pour down-left 6-50
+pencil-slash: 2 draw 4-60 ; all shake 8,-8 40-90 ; pour down-left 6-50
+pentagon: 0 tilt 18 @184,216 0-70 ; 0 squash 6 @128,216 56-90 ; pour down 24-62
+pentagram: line 0 flow 1 0-86 ; all pop 12 @128,128 22-86 ; pour out @128,128 on 2
+perspective: 0 pop -30 @16,128 0-80 ; pour right 28-66
+placeholder: 1 draw 4-82 ; pour down-right 0-36
+polygon: 0/3/2/1 pop 34 0-90 ; pour sweep @128,128 6-76
+rectangle: all pinch 26 @32,208 0-66 ; all dip 26 @32,208 18-90 ; pour up-right 32-70
+rectangle-dashed: 7/6/5/4/3/2/1/0 pop 46 0-90 ; pour sweep 0-40
+resize: 0 pop 29 @48,208 0-84 ; 3 jab 13,-13 22-88 ; pour up-right on 1
+rows: 1 dip -38 @top 0-79 ; 0 dip 37 @bottom 0-79 ; pour down on 1
+rows-plus-bottom: 2,3 pop 32 @128,216 0-66 ; 0 slide 0,-12 6-78 ; 1 slide 0,-16 14-86 ; pour up on 2
+rows-plus-top: 2,3 pop 32 @128,40 0-66 ; 1 slide 0,12 6-78 ; 0 slide 0,16 14-86 ; pour down on 2
+ruler: all slide 15,-15 0-80 ; line 3/2/1 draw 8-88 ; pour up-right on 1
+scissors: line 0,4 tilt -14 @136,128 0-46 ; line 1,2,3 tilt 14 @136,128 0-46 ; line 0,4 tilt -24 @136,128 38-90 ; line 1,2,3 tilt 24 @136,128 38-90 ; fill all dip 16 @136,128 0-46 ; fill all dip 28 @136,128 38-90 ; pour right on 3
+scribble: line 0 flow 1 0-86 ; fill 0 draw 4-86 ; pour right 0-36
+scribble-loop: line 0 flow 1 0-86 ; fill 0 draw 4-86 ; pour right 0-36
+selection: all pop -24 @40,40 0-88 ; line 0 slide 18,0 0-88 ; line 3 slide 0,18 0-88 ; line 1 slide -18,0 0-88 ; line 5 slide 0,-18 0-88 ; pour down-right 32-70
+selection-all: 0,1,2,3,4,5,6,7 pop -15 @128,128 0-72 ; 8 pop -25 9-61 ; 8 pop 16 40-90 ; pour out @128,128 on 3
+selection-background: line 1,2,3,4,5 slide 14,-14 0-80 ; line 0 slide -7,7 8-86 ; fill 1,2,3,4,5 slide 5,-5 0-80 ; fill 0 slide -12,12 0-80 ; pour up-right 0-36
+selection-foreground: line 0,1,2,3,4,5,6,7 slide -14,14 0-80 ; line 8 slide 7,-7 8-86 ; fill all slide -8,8 0-80 ; pour down-left 0-36
+selection-inverse: 3,4 slide 12,-12 0-78 ; 0,1,2 slide -12,12 0-78 ; pour up-right on 1
+selection-plus: line 7,8 pop 34 @216,216 0-68 ; line 0 slide 18,0 10-88 ; line 3 slide 0,18 10-88 ; line 1 slide -18,0 10-88 ; line 4 slide 0,-18 10-88 ; fill all pop 8 @200,200 0-68 ; pour out @208,208 0-38
+selection-slash: line 6 draw 4-60 ; all pop -10 @128,128 36-90 ; pour down-right 4-42
+shapes: 0 tilt -12 @64,184 0-65 ; 1 slide 0,-20 10-76 ; 2 pinch 26 @224,180 22-88 ; pour right 6-48
+shapes@bold: 0 tilt -12 @60,184 0-65 ; 1 slide 0,-20 10-76 ; 2 pinch 26 @224,182 22-88
+sidebar: line 0 slide -46,0 0-86 ; line 2/3/4 pinch 60 @24,128 0-86 ; fill 2/3/4 draw 0-86 ; fill all slide 10,0 0-80 ; pour right 34-70
+sidebar@bold: 0 slide -40,0 0-86 ; 2,3 pinch 77 @32,128 0-86
+sidebar-simple: line 0 slide -46,0 0-86 ; fill all slide 10,0 0-80 ; pour right 34-70
+sphere: line 1 pinch 50 @128,128 0-84 ; all tilt -18 @128,128 0-88 ; pour right on 2
+split-horizontal: 0,3,5 jab -16,0 0-80 ; 1,2,4 jab 16,0 0-80 ; pour out @128,128 through on 1
+split-vertical: 1,2,4 jab 0,-16 0-80 ; 0,3,5 jab 0,16 0-80 ; pour out @128,128 through on 1
+spray-bottle: 0 tilt -7 @116,72 0-40 ; all jab 6,0 6-42 ; 0 tilt -9 @116,72 40-82 ; all jab 10,0 44-88 ; pour up wet on 4
+square: 0 turn 90 @128,128 0-80 ; pour sweep @128,128 on 1
+square-half: line 1 slide -40,0 0-82 ; line 2,3,4,5 pinch -50 @214,128 0-82 ; fill 1 stretch -40,0 0-82 ; pour right on 1
+square-half@bold: 1 slide -40,0 0-82 ; 2,3,4 pinch -50 @214,128 0-82
+square-half-bottom: line 1 slide 0,-40 0-82 ; line 2,3,4,5 dip -50 @128,214 0-82 ; fill 1 stretch 0,-40 0-82 ; pour down on 1
+square-half-bottom@bold: 1 slide 0,-40 0-82 ; 2,3,4 dip -50 @128,214 0-82
+square-split-horizontal: 1 draw 4-82 ; pour down 0-36
+square-split-vertical: 1 draw 4-82 ; pour right 0-36
+squares-four: 0 slide -12,-12 0-70 ; 1 slide 12,-12 5-74 ; 3 slide 12,12 10-78 ; 2 slide -12,12 15-82 ; pour out @128,128 on 4
+stack: 2 slide 0,-18 0-68 ; 1 slide 0,-8 10-74 ; 0 slide 0,8 15-78 ; pour down 24-62
+stack-minus: 2 pinch 38 @208,200 0-62 ; 1 slide 0,14 10-78 ; 0 slide 0,6 18-86 ; pour down on 2
+stack-plus: 2,3 pop 32 @208,200 0-62 ; 1 slide 0,-14 10-78 ; 0 slide 0,-6 18-86 ; pour up on 2
+stack-simple: 0 slide 0,-18 0-70 ; 1 slide 0,10 10-78 ; pour down 24-62
+stamp: 1,2 tilt -8 @128,192 0-28 ; 1,2 jab 0,20 0-68 ; 0 draw 36-90 ; pour down on 2
+subtract: 0 slide -14,-14 0-80 ; pour down-right on 1
+subtract@bold: 0 slide -14,-14 0-80
+subtract-square: 0 slide -14,-14 0-80 ; pour down-right on 1
+swatches: 3 tilt -20 @76,180 0-76 ; 2 tilt -34 @76,180 0-80 ; 1 tilt -8 @76,180 14-78
+text-a-underline: 0,1 pop 22 @128,120 0-55 ; 2 draw 15-88 ; pour right 0-40
+triangle: 0 tilt 14 @232,216 0-70 ; 0 squash 6 @128,216 56-90 ; pour down 24-62
+triangle-dashed: line 4/3/1/0/2/5 pop 40 0-90 ; fill all pop 10 @128,152 0-70 ; pour sweep 0-40
+unite: 2,7,8,9 slide 10,10 0-80 ; 3,4,5,6 slide -10,-10 0-80 ; pour in @128,128 on 1
+unite@bold: 1,4,6 slide 10,10 0-80 ; 2,3,5 slide -10,-10 0-80
+unite-square: all pop -10 @128,128 0-80 ; pour in @128,128 on 1
+vignette: 1 pop -40 @128,128 0-84 ; pour in @128,128 on 1

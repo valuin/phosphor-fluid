@@ -1,0 +1,84 @@
+# brand: Phosphor's own category. How to write a line: docs/writing-scores.md
+amazon-logo: line 2 flow -1 0-80 ; line 0 jab 9,-4 45-98 ; fill 2 flow -1 0-88
+android-logo: 3 swing -14 @63,79 0-80 ; 4 swing 14 @193,79 8-88 ; 0,1 dip 80 25-65
+angular-logo: 1,2 slide 0,-14 0-72 ; 1,2 pop 9 @128,128 20-80
+app-store-logo: 3,2/1,0/5,4 blink 74 0-96
+apple-logo: 1 swing 26 @136,40 0-100
+apple-logo@bold: line 1 tilt 27 @138,24 0-78 ; line 1 slide -12,6 0-78 ; fill all slide -16,0 0-78 ; fill 0 slide 16,0 0-78 ; 0 pop 6 @128,136 15-75
+apple-podcasts-logo: 0 pop 14 @128,120 0-45 ; 2/3 pop 10 @128,120 12-95 ; 2/3 blink 65 12-90
+apple-podcasts-logo@bold: 1 pop 14 @128,108 0-45 ; 2 pop 10 @128,108 18-92 ; 2 blink 65 18-88
+behance-logo: 0,2 slide 0,-12 0-81
+coda-logo: all tilt -9 @204,128 0-92
+codepen-logo: all tilt 10 @128,128 0-90
+codesandbox-logo: all slide 0,-17 0-92
+dev-to-logo: 4/1,2/3 slide 0,-10 0-95
+discord-logo: 0,1 dip 93 8-54 ; 0,1 slide 10,0 28-88
+discord-logo@bold: 0,1 dip 93 8-54 ; 0,1 slide 10,0 28-88
+dribbble-logo: all jab 0,20 0-75 ; all tilt 20 @128,128 0-85
+dropbox-logo: 0 slide -6,-5 0-72 ; 1 slide 6,-5 0-72 ; 2 slide -6,5 12-80 ; 3 slide 6,5 12-80 ; line 4 slide 0,8 0-76
+facebook-logo: 1,2 tilt 12 @128,224 0-76
+fediverse-logo: 0/1/2/3/4 pop 28 0-92 ; 6/5/12/14/7 blink 75 5-95
+figma-logo: 2/1/3/0/4 blink 58 0-90 ; all slide 0,-10 10-76
+framer-logo: all tilt -11 @128,184 0-88
+github-logo: 2 swing 21 @104,208 0-94
+gitlab-logo: all tilt 10 @128,192 0-88
+gitlab-logo-simple: 0 tilt -12 @128,200 0-85 ; 0 slide 0,-6 10-75
+goodreads-logo: line all tilt -10 @128,160 0-86 ; fill 0,1 tilt -10 @128,160 0-86
+google-chrome-logo: all turn 360 @128,128 0-88 ; 1 pop 14 @128,128 58-100
+google-drive-logo: all slide 0,-18 0-84
+google-logo: line all tilt -21 @128,128 0-84 ; fill 0 tilt -21 @128,128 0-84
+google-photos-logo: all turn 180 @128,128 0-92
+google-play-logo: all jab 16,0 0-87
+google-podcasts-logo: 6/4,7/0,3,2/1,5/8 slide 0,-10 0-97 ; 6/4,7/0,3,2/1,5/8 blink 46 0-97
+instagram-logo: 2 pop 48 0-38 ; 2 blink 95 0-34 ; 0 pop -18 @128,128 18-62 ; 0 pop 10 @128,128 52-90 ; 1 pop 4 @128,128 25-70
+lastfm-logo: 0 flow 1 0-95 ; line 0 pop 5 @128,128 15-75
+linkedin-logo: 4 pop 42 0-48 ; 4 slide 0,-10 0-48 ; 2 pop 18 @88,144 18-62 ; 1,3 pop 16 @148,144 30-76 ; 0 pop 5 @128,128 40-88
+linktree-logo: 1,2,3,4 pop 16 @128,104 0-68 ; 1,2,3,4 tilt 12 @128,104 0-68 ; 0 pop 6 @128,232 25-78
+linux-logo: all swing 10 @128,208 0-95 ; 1,2 dip 90 15-52 ; 3 pop 14 25-72
+mastodon-logo: 1,2 slide 0,-15 0-83
+medium-logo: 0/1/2 slide 0,-17 0-95
+messenger-logo: 0 jab 13,-8 0-83 ; 0 pop 14 10-90
+meta-logo: 0 flow 1
+microsoft-excel-logo: 6,7 turn 180 @92,128 0-90
+microsoft-outlook-logo: line 5/4 draw 0-95 ; fill 1 jab 18,0 0-83
+microsoft-powerpoint-logo: line 2 tilt -34 @152,128 0-87 ; fill 4 jab 0,-16 0-80
+microsoft-teams-logo: 2,3 slide -12,0 0-54 ; 2,3 slide 12,0 34-92
+microsoft-word-logo: 3 draw 0-96
+notion-logo: all tilt -10 @128,208 0-79 ; all slide 0,-9 0-79
+ny-times-logo: line 4 draw 0-94 ; fill 0 jab 0,-28 0-80 ; fill 0 pop 45 10-90
+open-ai-logo: all turn 360 @128,128 0-92 ; all pop -10 @128,128 0-66
+patreon-logo: 0 tilt 8 @96,200 0-80 ; 0 slide 0,-8 10-75
+paypal-logo: 0 slide -8,-6 0-75 ; 1 slide 8,6 8-85
+phosphor-logo: 2 draw 0-52 ; 3 draw 18-72 ; 1 draw 38-92
+pinterest-logo: all jab 0,12 0-62 ; all tilt -6 @104,224 10-80
+read-cv-logo: all tilt -10 @128,128 0-95 ; 1/2/3 draw 0-95
+read-cv-logo@bold: all tilt -10 @128,128 0-95 ; 1/2/3 draw 0-95
+reddit-logo: 0,1 swing 18 @128,72 0-95
+replit-logo: all slide 18,0 0-68 ; all slide 0,11 22-92
+sketch-logo: all tilt 11 @128,160 0-86
+skype-logo: 0 draw 0-96
+slack-logo: all turn 180 @128,128 0-100
+snapchat-logo: all slide 0,-18 0-90 ; all tilt -6 7-97
+soundcloud-logo: 0/1/2/3 dip 46 0-95
+soundcloud-logo@bold: 0/1/2 dip 46 0-95
+spotify-logo: 1/3/2 pop 16 0-90 ; 1/3/2 blink 55 10-95 ; 0 pop 5 @128,128 10-70
+spotify-logo@bold: 2/1 pop 16 0-90 ; 2/1 blink 55 10-95 ; 0 pop 5 @128,128 10-70
+square-logo: 1 turn 90 @128,128 0-80 ; 1 pop 14 @128,128 20-75 ; 0 pop 5 @128,128 40-90
+stack-overflow-logo: 1/2/3/4 slide 0,-12 0-80 ; 4 tilt 14 @148,88 18-85 ; 3 tilt 10 @115,114 14-80 ; 2 tilt 6 @95,144 10-75
+stack-overflow-logo@bold: 1/2/3 slide 0,-12 0-80 ; 3 tilt 14 @136,92 18-85 ; 2 tilt 9 @100,130 14-80
+steam-logo: line 1,2,3,4,5 tilt -12 @36,125 0-80 ; line 0 pop 5 @128,128 15-70 ; fill all tilt -24 @128,128 0-80
+steam-logo@bold: 1,2,3 tilt -12 @40,115 0-80 ; 0 pop 5 @128,128 15-70
+stripe-logo: 0 pop 16 @128,128 0-65 ; 1 tilt -6 @128,128 10-75 ; 0 pop 8 @128,128 50-92
+telegram-logo: all jab 20,-14 0-80 ; all tilt -8 @128,128 0-75
+threads-logo: 0 flow 1 0-100 ; 0 pop 7 @128,128 10-70
+tidal-logo: 0/1/2/3 pop 14 0-90 ; 0/1/2/3 slide 0,-10 0-90
+tiktok-logo: 0 swing 12 @96,176 0-85 ; 0 pop 10 @128,128 0-42 ; 0 pop 8 @128,128 42-84
+tumblr-logo: all slide 0,-16 0-77
+twitch-logo: 2,1 dip 86 @112,112 10-68
+twitter-logo: all tilt -12 @96,152 0-86 ; all slide 9,-18 8-93
+wechat-logo: 0/1 dip 90 0-75
+wechat-logo@bold: line 0/1 dip 90 0-75
+whatsapp-logo: 0 swing 16 @128,128 0-92
+windows-logo: 3/2/1/0 pop 11 0-90 ; 3/2/1/0 blink 45 0-85
+x-logo: all tilt -9 @128,128 0-81
+youtube-logo: 0 jab 18,0 0-85

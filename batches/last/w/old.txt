@@ -1,0 +1,64 @@
+battery-high: line 3/2/1 dip 87 0-88 ; fill 4 slide -12,0 0-72 ; fill 4 dip -34 0-72 ; fill 4 blink 82 15-70
+battery-high@bold: line 3/2/1 dip 87 0-88 ; fill all jab 0,-13 0-75 ; fill all blink 45 17-51
+battery-full: line 4/3/2/1 dip 90 0-93 ; 5 slide -13,0 0-80 ; fill 5 dip -55 10-88 ; fill 5 blink 65 40-79
+battery-full@bold: line 4/3/2/1 dip 90 0-93 ; line 5 slide -10,0 54-96 ; fill all jab 0,-17 0-85 ; fill all tilt -5 @128,128 0-85
+battery-vertical-high: line 4/3/2 pinch 82 0-88 ; fill 0 slide 0,12 0-72 ; fill 0 pinch -34 0-72 ; fill 0 blink 82 15-70
+battery-vertical-high@bold: line 4/3/2 pinch 82 0-88 ; fill all jab 0,-9 0-75 ; fill all blink 45 17-51
+battery-vertical-full: line 5/4/3/2 pinch 85 0-93 ; 0 slide 0,13 0-80 ; fill 0 pinch -55 10-88 ; fill 0 blink 65 40-79
+battery-vertical-full@bold: line 5/4/3/2 pinch 85 0-93 ; line 0 slide 0,10 54-96 ; fill all jab 0,-10 0-81 ; fill all tilt -6 @128,128 10-91
+cloud-arrow-up: line 1,2 jab 0,-36 0-85 ; fill all jab 0,-27 0-85 ; line 0,3 slide 0,-10 38-98
+cloud-arrow-up@bold: 1,2 jab 0,-36 0-85 ; 0,3 slide 0,-10 38-98
+cloud-arrow-down: line 2,3 jab 0,30 0-90 ; fill 2,3 jab 0,17 0-90 ; line 0,1 slide 0,-7 26-86
+code-block: line 0 slide -10,0 0-64 ; line 1 slide 10,0 0-64 ; line 2 draw 6-98 ; fill 2 flow 1 0-98
+line-vertical: line 0 draw 0-76 ; line 0 dip -8 @128,128 55-95 ; fill all slide 0,-12 0-48 ; fill all slide 0,12 45-92 ; fill all pop 6 @128,128 20-75
+barcode: line 4/7/6/5 dip 64 0-84 ; line 3,1 slide 9,0 0-50 ; line 0,2 slide -9,0 43-93 ; fill all slide 19,0 0-85 ; fill all blink 67 23-55
+barcode@bold: line 4/6/5 dip 64 0-84 ; fill 4,5,6 dip 74 0-83 ; line 3,1 slide 9,0 0-50 ; line 0,2 slide -9,0 43-93
+book-bookmark: line 0 dip -28 @144,32 0-72 ; all tilt -10 @48,216 12-81 ; fill all slide 0,-9 5-72
+chalkboard: line 2 slide -48,0 0-78 ; fill all swing 12 @128,48 0-96
+chart-scatter: line 3/2/1/4/6/5 pop 55 0-92 ; line 3/2/1/4/6/5 blink 85 0-92 ; fill all jab 10,-14 0-51 ; fill all jab 12,9 42-92
+cards: line 1 slide 16,-14 5-82 ; line 1 tilt 8 @144,112 5-82 ; line 0 slide -10,8 5-82 ; line 0 tilt -6 @112,144 5-82 ; fill all jab -21,12 0-87 ; fill all strike -9 @112,208 0-87
+cardholder: line 2 slide 0,-18 10-78 ; line 1 slide 0,6 0-50 ; fill all slide 0,-18 10-78 ; all tilt -6 @128,200 10-80
+cardholder@bold: line 1 slide 0,-12 10-78 ; fill all slide 0,-18 10-78 ; all tilt -6 @128,200 10-80
+dresser: 1/2/0 pop 52 0-90 ; 1/2/0 slide 0,6 0-90 ; line 4/5 slide 0,9 0-72 ; fill all slide 0,10 18-88
+dresser@bold: 1/0 pop 55 0-85 ; 1/0 slide 0,10 0-85 ; 3 slide 0,14 0-64
+faders-horizontal: line 4 slide -32,0 0-78 ; line 1 pinch 29 @40,80 0-78 ; line 0 pinch -100 @216,80 0-78 ; line 5 slide 32,0 18-96 ; line 3 pinch -67 @40,176 18-96 ; line 2 pinch 33 @216,176 18-96 ; fill all lean -12 @128,128 0-90 ; fill 0 pinch -56 @216,80 0-75 ; fill 2 pinch 25 @216,176 16-92
+file-archive: line 5/3/4 slide 0,-12 0-78 ; line 5/3/4 pop 38 0-78 ; fill all jab 0,-22 0-68 ; fill all pinch 10 @104,168 22-84
+file-archive@bold: 3/4 slide 0,-12 0-78 ; 3/4 pop 38 0-78
+film-strip: line 1,4,5,6,7 slide -20,0 10-82 ; line all jab -10,0 0-62 ; fill all jab -23,0 0-46 ; fill all jab -23,0 48-94
+dots-three: 2/0/1 slide 0,-22 0-95 ; 2/0/1 pop 38 0-95
+dots-three@bold: 1/0/2 slide 0,-22 0-95 ; 1/0/2 pop 38 0-95
+door-open: line 2,3 slide -38,0 0-94 ; fill all pinch 32 @56,224 0-94
+door-open@bold: 2,3 slide -26,0 0-94
+currency-inr: line 2 draw 0-90 ; line 1/0 slide 12,0 45-100 ; fill 0,1,2 slide 0,-17 0-79
+currency-jpy: line 0 slide 0,21 0-84 ; line 1 pinch 46 12-78 ; line 0 pinch 46 23-89 ; fill 0,1,2,3 jab 0,18 0-84
+currency-krw: line 1 pinch 19 0-87 ; line 0 dip 21 @bottom 18-74 ; fill 0,1 tilt 14 @128,136 0-85
+currency-ngn: line 1 slide 0,-25 0-86 ; line 0 slide 0,25 0-86 ; fill 0,1,2 slide -17,0 0-88
+currency-ngn@bold: 0 slide 0,-26 0-75 ; 0 slide 0,18 42-97
+currency-rub: line 0 slide 0,17 0-81 ; line 0 pinch -46 @left 8-85 ; fill 0,1 tilt 16 @96,128 0-86
+currency-gbp: line 0 slide 22,0 0-72 ; line 0 pinch -36 @right 0-72 ; line 1 tilt -8 @84,208 28-94 ; fill 0,1 tilt -12 @84,208 0-95
+selection: all pop -28 @40,40 0-90 ; 4 pop 22 @216,216 55-100
+selection-plus: line 7,8 turn 90 @216,216 0-70 ; line 7,8 pop 25 @216,216 0-66 ; line 0,1,2,3,4,5,6 pop -11 @128,128 19-89 ; fill all pop -18 @200,200 0-62 ; fill all pop 7 @200,200 31-89
+selection-foreground: line 0,1,2,3,4,5,6,7 slide -15,15 0-88 ; line 7/1/6/3/5/2/0/4 blink 72 0-96 ; fill all pop -18 @40,216 0-89
+sidebar-simple: line 0 slide 47,0 0-93 ; fill all slide -24,0 0-93
+solar-roof: line 5/1/2 draw 0-84 ; line 3 flow 1 40-100 ; fill 4 blink 68 10-87
+shipping-container: line 2 tilt 83 @72,128 0-68 ; all slide 0,-24 27-94 ; all tilt -4 @128,48 28-95
+ruler: line all slide 13,-13 0-85 ; line 3/2/1 draw 5-100 ; fill all slide 14,-14 0-95 ; fill all slide 13,-13 32-90
+record: line 1 pop -31 0-54 ; line 0 pop 11 17-73 ; line 1 blink 78 43-91 ; fill all pop -14 0-46 ; fill 0 blink 90 30-96
+paperclip-horizontal: line 0 jab -18,0 0-70 ; line 0 swing 8 @128,128 20-100 ; fill all jab -14,0 0-70 ; fill all swing 14 @128,128 20-100
+peace: line 1 tilt -22 @128,128 0-78 ; line 2 tilt 22 @128,128 0-78 ; line all swing 8 @128,32 20-100 ; fill all swing 16 @128,32 0-100 ; fill 0 pop 9 @128,128 0-55
+path: 1 draw 0-78 ; 0 pop 24 @200,200 58-100
+projector-screen: line 0,1 dip -8 @128,72 0-22 ; line 3,4,5 slide 0,9 0-22 ; line 0,1 dip 58 @128,72 20-85 ; line 3,4,5 slide 0,-65 20-85 ; fill all slide 0,14 0-38 ; fill 3,4 swing 26 @128,184 18-100
+pencil-line: line 0 draw 0-78 ; all shake 10,-5 5-75 ; all slide 14,0 0-90
+pencil-line@bold: 4 draw 0-78 ; 0,1,2,3 slide 22,0 10-72 ; 0,1,2,3 tilt -10 @68,216 10-75
+air-traffic-control: 1 pinch 85 @128,24 0-45 ; 1 pinch -60 @128,24 22-67 ; 1 pinch 85 @128,24 48-96 ; 1 blink 60 8-42 ; 1 blink 60 55-92
+amazon-logo: line 0,2 tilt -10 @128,184 0-75 ; line 0,2 slide 0,9 0-75 ; fill 2 flow -1 0-88
+apple-logo: 1 tilt 27 @136,32 0-78 ; 1 slide -14,2 0-78 ; 0 pop 6 @128,136 15-75
+apple-logo@bold: line 1 tilt 27 @138,24 0-78 ; line 1 slide -12,6 0-78 ; fill all slide -16,0 0-78 ; fill 0 slide 16,0 0-78 ; 0 pop 6 @128,136 15-75
+address-book-tabs: all tilt 6 @40,128 0-65 ; 1/0 blink 65 5-65 ; 3,4 slide 0,-8 18-82 ; 3,4 pop 14 @112,144 18-82
+bandaids: line 0,2,3 tilt -36 @128,128 0-78 ; fill all tilt -26 @128,128 0-73 ; fill all pop -14 31-80
+bandaids@bold: line 0 tilt -36 @128,128 0-78 ; fill all tilt -26 @128,128 0-73 ; fill all pop -14 31-80
+at: line 1 draw 0-90 ; line 0 pop 16 47-95 ; fill all tilt -32 @128,128 0-90
+browser: line 1 slide 0,61 0-84 ; fill all pinch 41 @32,48 0-80 ; fill all dip 31 @32,48 6-82
+barn: line 2,3,4 dip 58 @128,120 0-92 ; fill 3,4 blink 100 0-90 ; fill 5 pinch -40 0-88
+barn@bold: line 3,4 dip 58 @128,124 0-92 ; fill 0 pinch -72 @128,88 0-88 ; fill 0 dip -90 @128,88 0-88
+arrows-split: all jab 0,19 0-85 ; all pinch -24 @128,72 19-91 ; 0 pop 12 @64,216 30-80 ; 1 pop 12 @192,216 30-80

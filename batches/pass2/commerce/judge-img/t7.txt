@@ -1,0 +1,10 @@
+bridge: line 5 flow 1 0-84 ; line 4/3 dip 40 @bottom 10-84 ; all jab 0,8 24-84 ; pour right 8-56
+bridge: line 2 flow 1 0-80 ; line 4/3 dip 50 @128,168 10-84 ; all jab 0,8 24-84 ; pour right 8-56
+buildings: 1 dip -16 @176,216 14-74 ; 0,3,4,5,6 dip -9 @88,216 0-60 ; 5/6/4/3 blink 90 0-88 
+city: 1,4,5,6 dip -9 @64,216 0-58 ; 2,8,9 dip -14 @192,216 14-74 ; 6,8/5,7/4,9 blink 96 0-90
+belt: 0 tilt 40 @184,128 0-56 ; 6 slide 24,0 12-86 ; 0 swing -12 @184,128 46-90 ; pour right on 2
+factory: 0/1 blink 80 10-86 ; 4 pop 8 @bottom 0-70 ; all squash 6 @128,216 0-44
+seatbelt: line 1 draw 0-70 ; all jab -5,8 34-86 ; pour down on 2
+coffee: 0,1,2 slide 0,-14 0-80 ; 0/1/2 lean 20 @120,56 0-88 ; 4,5 slide 0,-8 14-70 ; pour up wet on 1
+jar: line 1,2,3 slide 0,-14 0-62 ; all slide 0,-6 0-60 ; all tilt -8 @128,232 6-66 ; pour up on 1
+credit-card: all tilt -9 @232,200 0-80 ; 2/1 draw 10-90 ; pour right 6-50

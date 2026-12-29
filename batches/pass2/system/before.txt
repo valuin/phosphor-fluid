@@ -1,0 +1,185 @@
+# system: Phosphor's own category. How to write a line: docs/writing-scores.md
+app-window: all pop 10 @128,128 0-55 ; all slide 0,-8 0-55 ; 1/2 pop 45 25-95 ; 1/2 blink 70 25-90
+app-window@bold: line all pop 10 @128,128 0-55 ; line all slide 0,-8 0-55 ; line 1/2 pop 45 25-95 ; line 1/2 blink 70 25-90 ; fill all pop -32 @128,208 0-72 ; fill all slide 0,-14 28-92
+backspace: 1,2 pop -55 0-57 ; all jab -14,0 0-73 ; 1,2 blink 90 0-50
+battery-charging: 2 jab -8,15 0-65 ; 2 blink 86 0-28 ; 2 pop 24 37-85 ; line 1 slide -12,0 27-79
+battery-charging-vertical: 0 jab -6,18 0-65 ; 0 blink 86 0-28 ; 0 pop 22 37-85 ; line 1 slide 0,12 27-79
+battery-empty: 1 jab -14,0 0-58 ; 0 shake 0,7 21-70 ; 1 blink 92 37-85
+battery-full: line 4/3/2/1 dip 90 0-93 ; fill 1,2,3,4 pinch 86 @56,128 0-93 ; 5 slide -13,0 40-96
+battery-full@bold: line 4/3/2/1 dip 90 0-93 ; line 5 slide -10,0 54-96 ; fill all jab 0,-17 0-85 ; fill all tilt -5 @128,128 0-85
+battery-high: line 3/2/1 dip 87 0-88 ; fill 1,2,3 pinch 78 @56,128 0-90 ; fill 4 slide -12,0 40-92
+battery-high@bold: line 3/2/1 dip 87 0-88 ; fill all jab 0,-13 0-75 ; fill all blink 45 17-51
+battery-low: line 1 blink 92 0-38 ; line 1 blink 84 39-83 ; line 1 dip 55 6-78 ; fill 1 blink 72 0-46 ; fill 1 blink 72 46-92
+battery-low@bold: line 1 blink 92 0-38 ; line 1 blink 84 39-83 ; line 1 dip 55 6-78 ; fill all shake 0,7 0-70 ; fill all blink 68 16-68
+battery-medium: line 2/1 dip 82 0-84 ; fill 2/1 blink 72 0-90
+battery-medium@bold: line 2/1 dip 82 0-84 ; fill all slide 0,-9 0-42 ; fill all slide 0,-9 40-88
+battery-plus: 0,1 turn 90 @116,128 0-71 ; 0,1 pop 34 @116,128 18-82 ; line 3 jab -12,0 21-78
+battery-plus-vertical: 2,3 turn 90 @128,140 0-71 ; 2,3 pop 34 @128,140 18-82 ; line 0 jab 0,12 21-78
+battery-vertical-empty: 0 jab 0,14 0-58 ; 1 shake 7,0 21-70 ; 0 blink 92 37-85
+battery-vertical-full: line 5/4/3/2 pinch 85 0-93 ; fill 2,3,4,5 dip 86 @128,208 0-93 ; 0 slide 0,13 40-96
+battery-vertical-full@bold: line 5/4/3/2 pinch 85 0-93 ; line 0 slide 0,10 54-96 ; fill all jab 0,-10 0-81 ; fill all tilt -6 @128,128 10-91
+battery-vertical-high: line 4/3/2 pinch 82 0-88 ; fill 2,3,4 dip 78 @128,208 0-90 ; fill 0 slide 0,12 40-92
+battery-vertical-high@bold: line 4/3/2 pinch 82 0-88 ; fill all jab 0,-9 0-75 ; fill all blink 45 17-51
+battery-vertical-low: line 2 blink 92 0-38 ; line 2 blink 84 39-83 ; line 2 pinch 55 6-78 ; fill 2 blink 72 0-46 ; fill 2 blink 72 46-92
+battery-vertical-low@bold: line 2 blink 92 0-38 ; line 2 blink 84 39-83 ; line 2 pinch 55 6-78 ; fill all shake 7,0 0-70 ; fill all blink 68 16-68
+battery-vertical-medium: line 3/2 pinch 82 0-84 ; fill 3/2 blink 72 0-90
+battery-vertical-medium@bold: line 3/2 pinch 82 0-84 ; fill all slide 0,-8 0-42 ; fill all slide 0,-8 40-88
+battery-warning: 2,3 jab 0,10 0-65 ; 2,3 pop 21 @116,128 26-69 ; 2,3 shake 6,0 31-75
+battery-warning-vertical: 0,1 jab 0,11 0-65 ; 0,1 pop 18 @128,140 26-69 ; 0,1 shake 6,0 31-75
+bell: all swing 16 @128,32 ; 0 shake 15,0 8-100
+bell-ringing: 0,3 swing 15 @128,40 0-91 ; 1 slide 10,-8 8-68 ; 2 slide -10,-8 24-83 ; 1/2 blink 78 12-94
+bell-simple: 1 swing 16 @128,32 0-89 ; 0 shake 17,0 8-92
+bell-simple-ringing: 3 swing 14 @128,40 0-89 ; 0 shake 18,0 6-93 ; 1 slide 13,-7 9-63 ; 2 slide -13,-7 22-77 ; 1/2 blink 82 12-93
+bell-simple-slash: 1 shake 14,0 0-37 ; 0 pop 12 @128,128 16-65 ; all tilt -6 @128,40 0-39
+bell-simple-z: 1 slide 6,-14 0-94 ; 1 pop 17 15-80 ; 0 slide 0,-10 21-85
+bell-slash: all swing 9 @128,40 0-51 ; 0 pop 13 @128,128 16-69
+bell-z: 0 slide 7,-13 0-93 ; 0 pop 19 14-78 ; all tilt -8 @128,40 8-90
+bluetooth: 2,3 pinch 50 @128,128 0-50 ; 2,3 pinch 50 @128,128 45-95
+bluetooth-connected: 4 pop 54 0-55 ; 4 slide 18,0 0-55 ; 5 pop 54 36-93 ; 5 slide -18,0 36-93
+bluetooth-slash: 1 pop 14 @136,128 10-74 ; 0,2,3 blink 74 17-81
+bluetooth-x: 3,4 pop 29 @208,80 0-46 ; 3,4 shake 9,0 14-79 ; 0,1,2,5 blink 62 27-75
+browser: line 1 draw 0-90 ; fill all pop -45 @128,208 0-88
+browsers: line 1 slide -32,32 0-76 ; fill 1 slide -24,24 0-76 ; all slide 11,-10 17-83
+cell-signal-full: line 4 dip -70 @bottom 0-46 ; line 3/2/0/1 dip 63 @bottom 10-88 ; fill all dip 66 @32,208 0-92
+cell-signal-high: line 3 dip -70 @bottom 0-46 ; line 2/1/0 dip 63 @bottom 10-88 ; fill all dip 51 @32,208 0-85
+cell-signal-low: line 1 dip -70 @bottom 0-46 ; line 0 dip 48 @bottom 10-65 ; line 0 blink 85 20-58 ; line 0 blink 85 58-95 ; fill all dip 24 @32,208 0-65 ; fill all blink 70 20-58 ; fill all blink 70 58-95
+cell-signal-medium: line 2 dip -70 @bottom 0-46 ; line 1/0 dip 63 @bottom 10-88 ; line 0 blink 75 40-95 ; fill all dip 38 @32,208 0-78 ; fill all blink 50 42-88
+cell-signal-none: line 0 jab 0,-38 0-60 ; line 0 shake 18,0 45-95 ; line 0 pop 60 10-68 ; fill all blink 85 0-46 ; fill all blink 85 46-95 ; fill all shake 12,0 15-88
+cell-signal-slash: line 1/0/6/3 blink 90 0-70 ; line 4,5 blink 90 35-85 ; all jab 14,15 0-70 ; all shake 8,0 38-90
+cell-signal-x: line 6/5/4/2/3 dip 50 @bottom 0-65 ; 0,1 pop 30 @184,176 25-85 ; all shake 9,0 35-95
+check: 0 draw 0-78 ; 0 pop 12 @96,192 50-95
+check-circle: 0 draw 0-75 ; 1 pop 9 @128,128 45-95 ; 0 pop 12 @116,156 50-95
+check-fat: 0 squash 9 @104,216 0-35 ; 0 pop 16 @104,216 18-75 ; 0 tilt -8 @104,216 20-80
+check-square: 0 draw 0-75 ; 1 pop 6 @128,128 48-95 ; 0 pop 14 @116,156 48-95
+check-square-offset: 1 draw 0-75 ; 1 pop 22 @72,208 40-92 ; 0 pop 7 @128,128 35-85
+checks: 0 draw 0-62 ; 1 draw 26-88 ; 0 pop 14 @72,168 35-78 ; 1 pop 14 @168,168 58-98
+circuitry: line 2 flow -1 0-92 ; line 5 flow 1 0-48 ; line 3 flow -1 26-72 ; line 0/1 pop 42 22-95 ; fill 0,1 blink 100 0-52 ; fill 0,1 blink 100 45-98
+circuitry@bold: 2 flow -1 0-92 ; 5 flow 1 0-48 ; 3 flow -1 26-72 ; 0/1 pop 32 22-95
+cloud-arrow-down: line 2,3 jab 0,30 0-90 ; line 0,1 slide 0,-7 26-86 ; fill 2,3 jab 0,22 0-90 ; fill all slide 0,8 36-96
+cloud-arrow-up: line 1,2 jab 0,-36 0-85 ; line 0,3 slide 0,-10 38-98 ; fill 1,2 jab 0,-24 0-88 ; fill all slide 0,-10 38-98
+cloud-arrow-up@bold: 1,2 jab 0,-36 0-85 ; 0,3 slide 0,-10 38-98
+cloud-check: 1 draw 0-85 ; 1 pop 18 @152,140 57-100
+cloud-slash: line 0 draw 0-84 ; line 1,2,3 shake 8,0 58-100 ; fill 0 jab 22,24 0-90
+cloud-warning: 1 jab 0,8 0-56 ; 2 pop 36 24-70 ; 1,2 blink 70 52-87
+cloud-x: 1,2 turn 90 0-70 ; 1,2 shake 9,0 32-96
+cloud-x@bold: 1,2 turn 90 0-70 ; 1,2 shake 9,0 32-96
+command: line all turn 90 @128,128 0-88 ; fill 0,1,2,3,4 turn 90 @128,128 0-88
+computer-tower: 3 pop -55 0-38 ; 3 blink 90 0-37 ; 1/0 draw 16-92 ; 3 pop 30 62-100
+computer-tower@bold: 3 pop -55 0-38 ; 3 blink 90 0-37 ; 1/0 draw 16-92 ; 3 pop 38 62-100
+control: all jab 0,-29 0-70 ; all jab 0,-16 48-100
+cursor: all slide 29,24 0-62 ; all jab -18,-18 40-98
+cursor-click: 4 jab -17,-17 0-65 ; 0,2 slide 0,-12 24-85 ; 1,3 slide -12,0 24-85 ; 0,1,2,3 blink 100 33-93
+desktop: line 2 slide 0,-60 0-92 ; line 0 blink 68 8-53 ; fill 0,2 tilt 9 @128,200 0-90 ; fill 0,2 swing 4 @128,200 60-100
+desktop-tower: 6 pop 32 @192,180 0-40 ; 6 blink 75 5-45 ; 2 slide 12,0 20-65 ; 3 slide 12,0 32-78 ; 0 blink 65 45-95 ; 0,1,5 pop 6 @144,184 45-95
+device-mobile: all shake 8,0 0-49 ; all shake 8,0 44-95 ; all swing 5 @128,206 0-98
+device-mobile-camera: 1 pop 56 0-55 ; 1 dip 89 17-57 ; 0 blink 75 27-56
+device-mobile-slash: 0 pop 14 0-63 ; all shake 9,0 22-79
+device-mobile-speaker: 1 pinch 64 0-46 ; 1 pinch 48 38-84 ; all shake 0,6 5-88
+device-rotate: all turn -180 @128,128 0-94
+device-tablet: all tilt 90 @128,128 0-95
+device-tablet-camera: 1 dip 92 0-43 ; 1 pop 52 25-85 ; 0 blink 70 32-68
+device-tablet-speaker: 1 pinch -44 0-52 ; 1 pinch -33 42-91 ; all shake 0,5 10-97
+device-tablet-speaker@bold: 1 pinch -44 0-52 ; 1 pinch -33 42-91 ; all shake 0,9 0-51 ; all shake 0,6 42-97
+devices: 0,3 pop 16 @160,80 0-50 ; 0,3 blink 65 0-45 ; 2 pop 12 @160,80 38-92 ; 2 blink 60 38-82 ; 1 pop 18 @108,208 42-90
+dot: 0 jab 0,-39 0-83 ; line 0 squash 33 @128,140 60-100 ; fill 0 squash 12 @128,140 60-100
+dot-outline: 0 pop 58 0-68 ; 0 pop 34 42-98
+dots-nine: 4 pop 50 0-55 ; 1,3,5,7 pop 42 18-75 ; 0,2,6,8 pop 42 36-95
+dots-six: all slide 16,0 12-82 ; 0,3 pop 34 0-52 ; 1,4 pop 34 16-68 ; 2,5 pop 34 32-84
+dots-six-vertical: all slide 0,-18 12-82 ; 0,1 pop 34 0-52 ; 2,3 pop 34 16-68 ; 4,5 pop 34 32-84
+dots-three: 2/0/1 slide 0,-22 0-95 ; 2/0/1 pop 38 0-95
+dots-three@bold: 1/0/2 slide 0,-22 0-95 ; 1/0/2 pop 38 0-95
+dots-three-circle: 3/1/2 slide 0,-18 0-90 ; 3/1/2 pop 32 0-90 ; 0 pop 6 @128,128 20-80
+dots-three-circle@bold: 1/2 slide 0,-18 0-90 ; 1/2 pop 32 0-90 ; 0 pop 7 @128,128 20-80
+dots-three-circle-vertical: 2/1/3 slide 0,14 0-90 ; 2/1/3 pop 34 0-90 ; 0 pop 6 @128,128 20-80
+dots-three-circle-vertical@bold: 1/2 slide 0,14 0-90 ; 1/2 pop 34 0-90 ; 0 pop 7 @128,128 20-80
+dots-three-outline: 1/0/2 slide 0,-22 0-92 ; 1/0/2 pop 24 0-92
+dots-three-outline-vertical: 1/0/2 slide 14,0 0-92 ; 1/0/2 pop 26 0-92
+dots-three-vertical: 1/0/2 slide 16,0 0-95 ; 1/0/2 pop 36 0-95
+dots-three-vertical@bold: 0/1/2 slide 16,0 0-95 ; 0/1/2 pop 36 0-95
+download: 1,2 jab 0,25 0-68 ; fill 0,3 jab 0,17 0-68 ; line 0,3 slide 0,10 32-85 ; 3 pop 45 42-95 ; 3 blink 80 42-95
+download-simple: 0,2 jab 0,30 0-70 ; 1 slide 0,10 35-92
+flashlight: 1 slide 0,-22 0-68 ; 2 blink 88 12-44 ; all tilt 17 @128,175 18-94
+gauge: 2 tilt -54 @104,184 0-66 ; 2 swing 13 @104,184 39-100
+gear: all turn 90 @128,128 0-89
+gear-six: all turn -180 @128,128 0-95
+hand-swipe-left: all jab -32,0 0-78 ; all strike -8 @128,175 0-78 ; 1,2 jab -15,0 9-87
+hand-swipe-right: all jab 26,0 0-82 ; all strike 6 @128,174 0-82 ; 1,2 jab -10,0 0-82
+hand-tap: all jab 0,-15 0-63 ; 0 jab 0,15 0-63 ; 0 pop 42 @116,76 22-80 ; 0 blink 92 29-90
+hard-drive: all shake 0,6 0-72 ; 1 blink 95 0-30 ; 1 pop 45 0-30 ; 1 blink 95 36-66 ; 1 pop 40 36-66 ; 1 blink 80 70-100
+hard-drives: 1,2 shake 0,5 0-48 ; 2 blink 95 0-44 ; 2 pop 42 0-44 ; 0,3 shake 0,5 44-92 ; 3 blink 95 44-88 ; 3 pop 42 44-88
+hard-drives@bold: all shake 0,5 0-80 ; 2 blink 95 0-44 ; 2 pop 42 0-44 ; 3 blink 95 44-88 ; 3 pop 42 44-88
+key-return: all slide 0,10 0-40 ; all squash 5 @128,208 0-40 ; 0,1 jab -16,0 24-88
+keyboard: 2/1/3/5 slide 0,7 0-68 ; 2/1/3/5 blink 65 0-68 ; 4 slide 0,10 52-95 ; 4 pop 14 52-95 ; all squash 4 @128,200 58-95
+laptop: 0,2 dip 55 @128,176 0-62 ; 1 squash 5 @128,208 42-82 ; 2 blink 85 48-92 ; 2 pop 28 48-92
+lightbulb: 1,2 pop 10 @128,200 18-75 ; 1,2 slide 0,-6 18-72 ; 2 blink 95 0-28 ; 2 pop 36 @156,76 20-80
+lightbulb-filament: 1 draw 0-38 ; 2 draw 22-62 ; 2 pop 26 @128,144 25-82 ; 3 pop 8 @128,200 28-80
+lightning: all blink 85 0-22 ; all blink 70 20-48 ; all jab 8,18 0-70
+lightning-a: 0 blink 85 0-22 ; 0 blink 75 22-48 ; 0 jab 6,16 0-68 ; 1,2 pop 20 @196,184 36-85
+lightning-slash: 1,2 blink 75 0-28 ; 1,2 jab 4,10 0-32 ; 0 draw 20-72 ; all shake 8,0 42-82
+link: 0 slide 10,-10 0-52 ; 1 slide -10,10 0-52 ; all pop 6 @128,128 45-88
+link-break: line 0 slide 14,-14 0-65 ; line 1 slide -14,14 0-65 ; line 2,3,4,5 pop 38 18-75 ; line 2,3,4,5 blink 85 0-24 ; fill 0 slide 7,-7 0-65 ; fill 1 slide -7,7 0-65 ; fill 2,3,4,5 pop 24 18-75 ; fill 2,3,4,5 blink 85 0-24 ; all shake 5,0 30-72
+link-simple: 1 slide 10,-10 0-55 ; 2 slide -10,10 0-55 ; 0 pop 16 @128,128 20-75
+link-simple-break: line 0 slide 14,-14 0-68 ; line 1 slide -14,14 0-68 ; fill 0 slide 9,-9 0-68 ; fill 1 slide -9,9 0-68 ; 0 tilt 10 @168,88 0-68 ; 1 tilt -10 @88,168 0-68 ; all shake 5,0 32-72
+link-simple-horizontal: 1 slide -10,0 0-55 ; 2 slide 10,0 0-55 ; 0 pop 16 @128,128 20-75
+link-simple-horizontal-break: 0 slide -10,0 0-68 ; 0 tilt -10 @60,128 0-68 ; 1 slide 10,0 0-68 ; 1 tilt 10 @196,128 0-68 ; all shake 5,0 32-72
+list-heart: 0/1/2 slide 10,0 0-65 ; 3 pop 22 @192,160 28-66 ; 3 pop 16 @192,160 58-96
+list-magnifying-glass: 3,4 slide -16,-14 0-68 ; 3,4 tilt -10 @184,144 0-68 ; 0/1/2 blink 55 15-80
+list-star: 0/1/2 slide 10,0 0-62 ; line 3 pop 26 @184,148 25-82 ; fill 3 pop 18 @184,148 25-82 ; 3 tilt 18 @184,148 25-82
+magnifying-glass: all tilt -12 @224,224 0-53 ; all tilt 11 @224,224 33-87 ; all pop 8 @112,112 52-100
+magnifying-glass-minus: 0 pinch 48 0-53 ; all pop -25 @224,224 14-95
+magnifying-glass-plus: 0,3 pop 38 @112,112 0-55 ; all pop 18 @128,128 12-94
+memory: all slide 0,-20 0-51 ; 1/2/3/4/5/6/7/8 blink 90 24-80 ; 9/10 blink 90 38-100
+memory@bold: all slide 0,-20 0-51 ; 1/2/3/4/5/6 blink 90 24-80 ; 7/8 blink 90 38-100
+monitor: 0 pinch 58 @128,120 0-60 ; 0 pinch 34 @128,120 48-98
+monitor-arrow-up: 2,3 jab 0,-22 0-75 ; 2 pop 16 @128,88 20-65 ; 0 slide 0,-6 25-80
+monitor-play: 2 pop 26 @128,120 0-50 ; 2 jab 14,0 20-80 ; 0 blink 45 25-70 ; 0 pop 5 @128,120 20-75
+mouse: all slide -25,17 0-54 ; all slide 29,-14 29-92 ; all tilt 8 @128,216 31-93
+mouse-left-click: line 3,4 blink 96 0-42 ; all tilt -8 @128,216 0-45 ; all dip 8 @128,216 0-45 ; line 3,4 blink 96 40-79 ; all tilt -6 @128,216 40-83 ; all dip 7 @128,216 40-83
+mouse-left-click@bold: line 3 blink 96 0-42 ; all tilt -8 @128,216 0-45 ; all dip 8 @128,216 0-45 ; line 3 blink 96 40-79 ; all tilt -6 @128,216 40-83 ; all dip 7 @128,216 40-83
+mouse-middle-click: line 0 dip 44 @128,80 0-51 ; all jab 0,11 0-53 ; line 0 dip 33 @128,80 42-88 ; fill 0 pop 24 @128,112 0-51 ; fill 0 pop 18 @128,112 42-90
+mouse-right-click: line 3,4 blink 96 0-65 ; all tilt 9 @128,216 0-66 ; all dip 9 @128,216 0-66
+mouse-right-click@bold: line 3 blink 96 0-65 ; all tilt 9 @128,216 0-66 ; all dip 9 @128,216 0-66
+mouse-scroll: 1,2,3 slide 0,-16 0-51 ; 1,2,3 slide 0,17 32-90
+mouse-simple: 1 slide 0,33 0-52 ; 1 slide 0,23 39-94
+network: 0 pop 34 @128,80 0-50 ; 3 blink 80 9-49 ; 5/4 blink 80 21-75 ; 1 pop 32 @64,168 22-72 ; 2 pop 32 @192,168 43-95
+network-slash: 3 draw 0-75 ; 4,6 slide 12,8 30-98
+network-x: 0 pop 30 @128,80 0-49 ; 6,7 turn 90 @192,192 14-80 ; 6,7 pop 35 @192,192 32-87 ; 6,7 shake 8,0 42-95
+notification: 1 pop 47 0-56 ; 1 pop 27 40-89 ; all swing 6 @124,132 8-88
+nut: all tilt -21 @128,128 0-54 ; all turn 180 @128,128 13-98
+option: 1 slide 0,52 0-88
+plug: all jab 18,-18 0-75 ; all shake 4,4 38-68
+plug-charging: all jab 0,-14 0-52 ; 5 pop 32 @128,128 32-85 ; 5 blink 85 32-58 ; 5 blink 75 60-88
+plugs: 0,1,2,3,4,5,6 jab 14,-14 0-78 ; 7,8,9 jab -14,14 0-78 ; all pop 6 @128,128 36-70
+plugs-connected: 0,1,2,3 pop 8 @128,128 0-50 ; 4,5 slide -7,-7 12-80 ; 6,7 slide 7,7 12-80 ; 4,5,6,7 pop 22 12-78 ; 4,5,6,7 blink 85 20-88
+power: 0 slide 0,14 0-45 ; 0 blink 70 10-55 ; 1 pop 14 @128,136 25-85 ; 1 blink 60 25-70
+qr-code: 0/2/1 pop 18 0-68 ; 3/4/5/6 blink 85 32-92 ; 3/4/5/6 pop 22 32-92
+qr-code@bold: 0/2/1 pop 18 0-68 ; 3/4/5 blink 85 32-92 ; 3/4/5 pop 22 32-92
+radio-button: 1 pop -55 0-65 ; 1 pop 19 30-82 ; 0 pop 8 38-95
+scan: 4 slide 0,-24 0-43 ; 4 slide 0,24 23-66 ; 4 dip 82 0-98 ; 0,1,2,3 pop -9 @128,128 67-100
+scan-smiley: 0,1,2,3 pop -15 @128,128 0-85 ; 5,6 dip 92 18-57 ; 7 pinch -28 33-94
+scan-smiley@bold: 0,1,2,3 pop -15 @128,128 0-85 ; 5,6 dip 92 18-57
+sign-in: 0,1 slide 38,0 0-84 ; 2 jab 10,0 8-74
+sign-out: 1,2 jab 27,0 0-89 ; 0 slide -10,0 18-83
+sim-card: all slide 0,21 0-76 ; line 2/3 draw 18-92 ; fill 1 blink 67 27-81
+sim-card@bold: all slide 0,21 0-76 ; line 2 draw 18-92
+speedometer: line 0 tilt -62 @120,160 0-50 ; line 0 pop -32 @120,160 0-66 ; line 0 tilt 14 @120,160 52-94 ; line all shake 3,0 60-90 ; fill 1 draw 0-75 ; fill all shake 5,0 45-92
+spinner: all turn 90 @128,128 0-100 ; 0/1/2/3/4/5/6/7 blink 75 0-100
+spinner-ball: all turn 360 @128,128 0-100 ; all pop 8 @128,128 15-65
+spinner-gap: all turn 360 @128,128 0-100 ; 0/1/2/3/4/5/6 blink 65 0-95
+swap: all turn 180 @128,128 0-85 ; 1,3 pop 16 20-75
+tabs: line 0/1/2 dip -24 @bottom 0-90 ; fill 0 dip -28 @bottom 0-75
+tabs@bold: 0/1/2 dip -24 @bottom 0-90
+toggle-left: 1 slide 96,0 0-96 ; 1 pinch 19 0-36 ; 1 pop 12 32-64
+toggle-right: 1 slide -96,0 0-96 ; 1 pinch 19 0-36 ; 1 pop 12 32-64
+tree-view: 0 pop 24 @80,72 0-42 ; 1 pop 28 @168,120 24-73 ; 2 pop 28 @168,208 45-98
+upload: line 3 pop 45 0-49 ; line 3 blink 95 18-77 ; 1,2 jab 0,-27 8-95
+upload-simple: 0,2 slide 0,24 0-44 ; 0,2 jab 0,-28 18-94 ; 1 slide 0,7 32-78
+usb: 0 pop 28 @112,64 0-48 ; 3 pop 25 @112,192 13-62 ; 2 pop 23 @200,128 30-83 ; all jab 8,0 32-99
+vibrate: 0 shake 10,0 0-55 ; 1,3 dip -36 4-57 ; 2,4 dip -48 12-69 ; 0 shake 7,0 48-97 ; 2,4 blink 90 42-96
+vibrate@bold: 0 shake 11,0 0-55 ; 1,2 dip -42 4-57 ; 0 shake 8,0 48-97 ; 1,2 blink 90 42-96
+wifi-high: line 0 pop 50 0-45 ; line 3/2/1 blink 85 5-90 ; line 3/2/1 pop 8 @128,204 5-90 ; fill 0/3 blink 95 0-92
+wifi-low: line 0 pop 52 0-47 ; line 1 pop 24 @128,204 9-78 ; line 1 blink 85 20-82 ; fill 0/1 blink 95 0-92
+wifi-medium: line 0 pop 50 0-39 ; line 2/1 pop 16 @128,204 5-85 ; line 2/1 blink 87 14-95 ; fill 0/2 blink 95 0-92
+wifi-none: line 0 pop 60 0-44 ; line 0 blink 95 20-87 ; fill all pop -32 @128,216 0-85 ; fill all blink 65 18-83
+wifi-slash: 2,3/4,5/6/1 blink 94 0-92 ; line 0 pop 12 @128,128 18-76
+wifi-x: 0,1 turn 90 @200,80 0-68 ; 0,1 pop 26 14-77 ; line 4/5/3 blink 90 11-87

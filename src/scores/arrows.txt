@@ -1,0 +1,122 @@
+# arrows: Phosphor's own category. How to write a line: docs/writing-scores.md
+arrow-arc-left: all strike -18 @128,184 0-78 ; all pop 8 @24,152 28-85 ; pour down-left through on 1
+arrow-arc-right: all strike 18 @128,184 0-78 ; all pop 8 @232,152 28-85 ; pour down-right through on 1
+arrow-bend-double-up-left: all jab -18,0 0-72 ; all tilt -8 @224,200 0-65 ; 0 jab -12,0 22-86 ; pour left through on 3
+arrow-bend-double-up-right: all jab 18,0 0-72 ; all tilt 8 @32,200 0-65 ; 0 jab 12,0 22-86 ; pour right through on 3
+arrow-bend-down-left: all jab -20,0 0-78 ; all tilt 9 @224,56 0-68 ; all pop 8 @32,152 30-85 ; pour left through on 1
+arrow-bend-down-right: all jab 20,0 0-78 ; all tilt -9 @32,56 0-68 ; all pop 8 @224,152 30-85 ; pour right through on 1
+arrow-bend-left-down: all jab 0,20 0-78 ; all tilt -9 @200,32 0-68 ; all pop 8 @104,224 30-85 ; pour down through on 1
+arrow-bend-left-up: all jab 0,-20 0-78 ; all tilt 9 @200,224 0-68 ; all pop 8 @104,32 30-85 ; pour up through on 1
+arrow-bend-right-down: all jab 0,20 0-78 ; all tilt 9 @56,32 0-68 ; all pop 8 @152,224 30-85 ; pour down through on 1
+arrow-bend-right-up: all jab 0,-20 0-78 ; all tilt -9 @56,224 0-68 ; all pop 8 @152,32 30-85 ; pour up through on 1
+arrow-bend-up-left: all jab -20,0 0-78 ; all tilt -9 @224,200 0-68 ; all pop 8 @32,104 30-85 ; pour left through on 1
+arrow-bend-up-right: all jab 20,0 0-78 ; all tilt 9 @32,200 0-68 ; all pop 8 @224,104 30-85 ; pour right through on 1
+arrow-circle-down: 1,2 jab 0,18 0-72 ; 0 slide 0,7 22-82 ; 0 pop 5 @128,128 22-82 ; pour down through on 1
+arrow-circle-down-left: 1,2 jab -14,14 0-72 ; 0 slide -5,5 22-82 ; 0 pop 5 @128,128 22-82 ; pour down-left through on 1
+arrow-circle-down-right: 1,2 jab 14,14 0-72 ; 0 slide 5,5 22-82 ; 0 pop 5 @128,128 22-82 ; pour down-right through on 1
+arrow-circle-left: 1,2 jab -18,0 0-72 ; 0 slide -7,0 22-82 ; 0 pop 5 @128,128 22-82 ; pour left through on 1
+arrow-circle-right: 1,2 jab 18,0 0-72 ; 0 slide 7,0 22-82 ; 0 pop 5 @128,128 22-82 ; pour right through on 1
+arrow-circle-up: 1,2 jab 0,-18 0-72 ; 0 slide 0,-7 22-82 ; 0 pop 5 @128,128 22-82 ; pour up through on 1
+arrow-circle-up-left: 1,2 jab -14,-14 0-72 ; 0 slide -5,-5 22-82 ; 0 pop 5 @128,128 22-82 ; pour up-left through on 1
+arrow-circle-up-right: 1,2 jab 14,-14 0-72 ; 0 slide 5,-5 22-82 ; 0 pop 5 @128,128 22-82 ; pour up-right through on 1
+arrow-clockwise: all turn 360 @128,128 0-88 ; all pop 7 @128,128 58-90 ; pour sweep @128,128 34-98
+arrow-counter-clockwise: all turn -360 @128,128 0-88 ; all pop 7 @128,128 58-90 ; pour unsweep @128,128 34-98
+arrow-down: all jab 0,26 0-78 ; all pop 8 @128,216 28-85 ; pour down through on 1
+arrow-down-left: all jab -20,20 0-78 ; all pop 8 @64,192 28-85 ; pour down-left through on 1
+arrow-down-right: all jab 20,20 0-78 ; all pop 8 @192,192 28-85 ; pour down-right through on 1
+arrow-elbow-down-left: all slide 0,10 0-70 ; all jab -22,0 14-84 ; all pop 8 @48,176 40-88 ; pour left through on 2
+arrow-elbow-down-right: all slide 0,10 0-70 ; all jab 22,0 14-84 ; all pop 8 @216,176 40-88 ; pour right through on 2
+arrow-elbow-left: all slide -8,8 0-70 ; all jab -16,-16 14-84 ; all pop 8 @24,80 40-88 ; pour up-left through on 2
+arrow-elbow-left-down: all slide -10,0 0-70 ; all jab 0,22 14-84 ; all pop 8 @88,216 40-88 ; pour down through on 2
+arrow-elbow-left-up: all slide -10,0 0-70 ; all jab 0,-22 14-84 ; all pop 8 @88,48 40-88 ; pour up through on 2
+arrow-elbow-right: all slide 8,8 0-70 ; all jab 16,-16 14-84 ; all pop 8 @232,80 40-88 ; pour up-right through on 2
+arrow-elbow-right-down: all slide 10,0 0-70 ; all jab 0,22 14-84 ; all pop 8 @176,208 40-88 ; pour down through on 2
+arrow-elbow-right-up: all slide 10,0 0-70 ; all jab 0,-22 14-84 ; all pop 8 @168,48 40-88 ; pour up through on 2
+arrow-elbow-up-left: all slide 0,-10 0-70 ; all jab -22,0 14-84 ; all pop 8 @48,80 40-88 ; pour left through on 2
+arrow-elbow-up-right: all slide 0,-10 0-70 ; all jab 22,0 14-84 ; all pop 8 @216,80 40-88 ; pour right through on 2
+arrow-fat-down: 0 dip 8 @128,40 0-35 ; 0 jab 0,26 12-82 ; 0 pop 10 @128,232 35-85 ; pour down through on 2
+arrow-fat-left: 0 pinch 8 @216,128 0-35 ; 0 jab -26,0 12-82 ; 0 pop 10 @24,128 35-85 ; pour left through on 2
+arrow-fat-line-down: 0 jab 0,22 0-76 ; 1 jab 0,10 0-80 ; pour down through on 1
+arrow-fat-line-left: 0 jab -22,0 0-76 ; 1 jab -10,0 0-80 ; pour left through on 1
+arrow-fat-line-right: 0 jab 22,0 0-76 ; 1 jab 10,0 0-80 ; pour right through on 1
+arrow-fat-line-up: 0 jab 0,-22 0-76 ; 1 jab 0,-10 0-80 ; pour up through on 1
+arrow-fat-lines-down: 0 jab 0,24 0-76 ; 2 jab 0,14 0-78 ; 1 jab 0,7 0-82 ; pour down through on 1
+arrow-fat-lines-left: 0 jab -24,0 0-76 ; 2 jab -14,0 0-78 ; 1 jab -7,0 0-82 ; pour left through on 1
+arrow-fat-lines-right: 0 jab 24,0 0-76 ; 2 jab 14,0 0-78 ; 1 jab 7,0 0-82 ; pour right through on 1
+arrow-fat-lines-up: 0 jab 0,-24 0-76 ; 2 jab 0,-14 0-78 ; 1 jab 0,-7 0-82 ; pour up through on 1
+arrow-fat-right: 0 pinch 8 @40,128 0-35 ; 0 jab 26,0 12-82 ; 0 pop 10 @232,128 35-85 ; pour right through on 2
+arrow-fat-up: 0 dip 8 @128,216 0-35 ; 0 jab 0,-26 12-82 ; 0 pop 10 @128,24 35-85 ; pour up through on 2
+arrow-left: all jab -26,0 0-78 ; all pop 8 @40,128 28-85 ; pour left through on 1
+arrow-line-down: 0,1 jab 0,22 0-70 ; 2 slide 0,8 35-82 ; 2 pop 8 @128,216 35-82 ; pour down through on 1
+arrow-line-down-left: 1,2 jab -18,18 0-75 ; 0 slide 0,-6 10-65 ; pour down-left through on 1
+arrow-line-down-right: 1,2 jab 18,18 0-75 ; 0 slide 0,-6 10-65 ; pour down-right through on 1
+arrow-line-left: 0,1 jab -22,0 0-70 ; 2 slide -8,0 35-82 ; 2 pop 8 @40,128 35-82 ; pour left through on 1
+arrow-line-right: 0,1 jab 22,0 0-70 ; 2 slide 8,0 35-82 ; 2 pop 8 @216,128 35-82 ; pour right through on 1
+arrow-line-up: 0,1 jab 0,-22 0-70 ; 2 slide 0,-8 35-82 ; 2 pop 8 @128,40 35-82 ; pour up through on 1
+arrow-line-up-left: 1,2 jab -18,-18 0-75 ; 0 slide 0,6 10-65 ; pour up-left through on 1
+arrow-line-up-right: 1,2 jab 18,-18 0-75 ; 0 slide 0,6 10-65 ; pour up-right through on 1
+arrow-right: all jab 26,0 0-78 ; all pop 8 @216,128 28-85 ; pour right through on 1
+arrow-square-down: 1,2 jab 0,22 0-72 ; 0 slide 0,8 28-86 ; pour down through on 1
+arrow-square-down-left: 1,2 jab -15,15 0-72 ; 0 slide -6,6 28-86 ; pour down-left through on 1
+arrow-square-down-right: 1,2 jab 15,15 0-72 ; 0 slide 6,6 28-86 ; pour down-right through on 1
+arrow-square-in: 0,1 jab 15,-15 0-72 ; 2 slide 6,-6 26-85 ; pour up-right through on 1
+arrow-square-left: 1,2 jab -22,0 0-72 ; 0 slide -8,0 28-86 ; pour left through on 1
+arrow-square-out: 0,1 jab 20,-20 0-72 ; 2 slide -5,5 20-75 ; pour up-right through on 1
+arrow-square-right: 1,2 jab 22,0 0-72 ; 0 slide 8,0 28-86 ; pour right through on 1
+arrow-square-up: 1,2 jab 0,-22 0-72 ; 0 slide 0,-8 28-86 ; pour up through on 1
+arrow-square-up-left: 1,2 jab -15,-15 0-72 ; 0 slide -6,-6 28-86 ; pour up-left through on 1
+arrow-square-up-right: 1,2 jab 15,-15 0-72 ; 0 slide 6,-6 28-86 ; pour up-right through on 1
+arrow-u-down-left: all tilt 9 @224,112 0-58 ; all jab -22,0 10-82 ; all pop 8 @32,168 35-85 ; pour left through on 2
+arrow-u-down-right: all tilt -9 @32,112 0-58 ; all jab 22,0 10-82 ; all pop 8 @224,168 35-85 ; pour right through on 2
+arrow-u-left-down: all tilt -9 @144,32 0-58 ; all jab 0,22 10-82 ; all pop 8 @88,224 35-85 ; pour down through on 2
+arrow-u-left-up: all tilt 9 @144,224 0-58 ; all jab 0,-22 10-82 ; all pop 8 @88,32 35-85 ; pour up through on 2
+arrow-u-right-down: all tilt 9 @112,32 0-58 ; all jab 0,22 10-82 ; all pop 8 @168,224 35-85 ; pour down through on 2
+arrow-u-right-up: all tilt -9 @112,224 0-58 ; all jab 0,-22 10-82 ; all pop 8 @168,32 35-85 ; pour up through on 2
+arrow-u-up-left: all tilt -9 @224,144 0-58 ; all jab -22,0 10-82 ; all pop 8 @32,88 35-85 ; pour left through on 2
+arrow-u-up-right: all tilt 9 @32,144 0-58 ; all jab 22,0 10-82 ; all pop 8 @224,88 35-85 ; pour right through on 2
+arrow-up: all jab 0,-26 0-78 ; all pop 8 @128,40 28-85 ; pour up through on 1
+arrow-up-left: all jab -20,-20 0-78 ; all pop 8 @64,64 28-85 ; pour up-left through on 1
+arrow-up-right: all jab 20,-20 0-78 ; all pop 8 @192,64 28-85 ; pour up-right through on 1
+arrows-clockwise: all turn 180 @128,128 0-88 ; all pop -9 0-62 ; pour sweep @128,128 on 1
+arrows-counter-clockwise: all turn -180 @128,128 0-88 ; all pop -9 0-62 ; pour unsweep @128,128 on 1
+arrows-down-up: 0,1 jab 0,26 0-74 ; 2,3 jab 0,-26 14-88 ; pour out through on 2
+arrows-horizontal: all pinch 6 @128,128 0-34 ; all pinch -14 @128,128 18-84 ; pour out through on 2
+arrows-in: 0,1 jab -7,7 0-80 ; 2,3 jab 7,-7 0-80 ; 4,5 jab -7,-7 0-80 ; 6,7 jab 7,7 0-80 ; pour in through on 1
+arrows-in-cardinal: 0,1 jab 0,8 0-74 ; 2,3 jab 0,-8 0-74 ; 4,5 jab -8,0 14-88 ; 6,7 jab 8,0 14-88 ; pour in through on 3
+arrows-in-line-horizontal: 1,2 jab 11,0 0-78 ; 3,4 jab -11,0 0-78 ; 0 dip -10 28-84 ; pour in through on 1
+arrows-in-line-vertical: 1,2 jab 0,11 0-78 ; 3,4 jab 0,-11 0-78 ; 0 pinch -10 28-84 ; pour in through on 1
+arrows-in-simple: 0,1 jab -7,7 0-80 ; 2,3 jab 7,-7 0-80 ; pour in through on 1
+arrows-left-right: 2,3 jab -26,0 0-74 ; 0,1 jab 26,0 14-88 ; pour out through on 2
+arrows-merge: all pinch 16 @128,160 0-60 ; all jab 0,14 28-88 ; pour down through on 2
+arrows-out: 0,1 jab 18,-18 0-80 ; 2,3 jab -18,18 0-80 ; 4,5 jab 18,18 0-80 ; 6,7 jab -18,-18 0-80 ; pour out through on 1
+arrows-out-cardinal: 1,2 jab 0,-14 0-74 ; 0,3 jab 0,14 0-74 ; 4,7 jab -14,0 14-88 ; 5,6 jab 14,0 14-88 ; pour out through on 3
+arrows-out-line-horizontal: 1,2 jab -11,0 0-78 ; 3,4 jab 11,0 0-78 ; 0 dip 10 28-84 ; pour out through on 1
+arrows-out-line-vertical: 1,2 jab 0,-11 0-78 ; 3,4 jab 0,11 0-78 ; 0 pinch 10 28-84 ; pour out through on 1
+arrows-out-simple: 0,1 jab 20,-20 0-80 ; 2,3 jab -20,20 0-80 ; pour out through on 1
+arrows-split: all jab 0,14 0-70 ; all pinch -16 @128,72 25-85 ; pour down through on 2
+arrows-vertical: all dip 6 @128,128 0-34 ; all dip -14 @128,128 18-84 ; pour out through on 2
+caret-circle-double-down: 1 jab 0,7 0-64 ; 2 jab 0,19 6-80 ; 0 slide 0,6 22-82 ; pour down through on 2
+caret-circle-double-left: 1 jab -7,0 0-64 ; 2 jab -19,0 6-80 ; 0 slide -6,0 22-82 ; pour left through on 2
+caret-circle-double-right: 1 jab 7,0 0-64 ; 2 jab 19,0 6-80 ; 0 slide 6,0 22-82 ; pour right through on 2
+caret-circle-double-up: 1 jab 0,-7 0-64 ; 2 jab 0,-19 6-80 ; 0 slide 0,-6 22-82 ; pour up through on 2
+caret-circle-down: 1 jab 0,20 0-72 ; 1 pop 14 15-65 ; 0 slide 0,8 12-78 ; pour down through on 1
+caret-circle-left: 1 jab -20,0 0-72 ; 1 pop 14 15-65 ; 0 slide -8,0 12-78 ; pour left through on 1
+caret-circle-right: 1 jab 20,0 0-72 ; 1 pop 14 15-65 ; 0 slide 8,0 12-78 ; pour right through on 1
+caret-circle-up: 1 jab 0,-20 0-72 ; 1 pop 14 15-65 ; 0 slide 0,-8 12-78 ; pour up through on 1
+caret-circle-up-down: 1 jab 0,-14 0-75 ; 2 jab 0,14 0-75 ; 0 pop 6 10-75 ; pour out through on 1
+caret-double-down: all jab 0,10 0-50 ; all jab 0,18 30-88 ; pour down through on 2
+caret-double-left: all jab -10,0 0-50 ; all jab -18,0 30-88 ; pour left through on 2
+caret-double-right: all jab 10,0 0-50 ; all jab 18,0 30-88 ; pour right through on 2
+caret-double-up: all jab 0,-10 0-50 ; all jab 0,-18 30-88 ; pour up through on 2
+caret-down: all jab 0,24 0-75 ; all pop 12 @128,176 20-75 ; pour down through on 1
+caret-left: all jab -24,0 0-75 ; all pop 12 @80,128 20-75 ; pour left through on 1
+caret-line-down: all jab 0,26 0-72 ; 1 jab 0,-26 0-72 ; 1 slide 0,8 28-76 ; pour down through on 1
+caret-line-left: all jab -26,0 0-72 ; 1 jab 26,0 0-72 ; 1 slide -8,0 28-76 ; pour left through on 1
+caret-line-right: all jab 26,0 0-72 ; 1 jab -26,0 0-72 ; 1 slide 8,0 28-76 ; pour right through on 1
+caret-line-up: all jab 0,-26 0-72 ; 1 jab 0,26 0-72 ; 1 slide 0,-8 28-76 ; pour up through on 1
+caret-right: all jab 24,0 0-75 ; all pop 12 @176,128 20-75 ; pour right through on 1
+caret-up: all jab 0,-24 0-75 ; all pop 12 @128,80 20-75 ; pour up through on 1
+caret-up-down: 1 jab 0,-18 0-72 ; 0 jab 0,18 10-82 ; pour out through on 2
+recycle: all turn 360 @128,136 0-85 ; pour sweep @128,136 on 1
+vector-three: all dip -12 @120,136 0-70 ; all pinch -12 @120,136 16-88 ; pour out @120,136 through on 2
+vector-two: all dip -14 @80,192 0-70 ; all pinch -14 @80,192 16-88 ; pour out @80,192 through on 2

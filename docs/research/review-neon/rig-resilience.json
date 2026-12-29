@@ -1,0 +1,307 @@
+{
+  "elapsedSec": 1.9,
+  "corpusCensus": {
+    "total": 1512,
+    "singleElementIcons": 117,
+    "wholeBodyTransform": 832,
+    "splitTotal": 680,
+    "splitBreakdown": {
+      "mechanicalJoints": 31,
+      "carrierBadgeRule": 126,
+      "genericStagger": 523
+    },
+    "mechVerbCounts": {
+      "ring": {
+        "total": 4,
+        "split": 4
+      },
+      "lid": {
+        "total": 2,
+        "split": 2
+      },
+      "emit": {
+        "total": 4,
+        "split": 4
+      },
+      "tick": {
+        "total": 1,
+        "split": 1
+      },
+      "unlock": {
+        "total": 9,
+        "split": 8
+      },
+      "sweep": {
+        "total": 10,
+        "split": 10
+      },
+      "turn": {
+        "total": 46,
+        "split": 2
+      }
+    }
+  },
+  "svgoConvertShapeToPath": {
+    "throws": 15,
+    "throwSamples": [
+      {
+        "name": "clock",
+        "verb": "sweep",
+        "err": "failed selector clock"
+      },
+      {
+        "name": "clock-afternoon",
+        "verb": "sweep",
+        "err": "failed selector clock-afternoon"
+      },
+      {
+        "name": "clock-clockwise",
+        "verb": "sweep",
+        "err": "failed selector clock-clockwise"
+      },
+      {
+        "name": "clock-countdown",
+        "verb": "sweep",
+        "err": "failed selector clock-countdown"
+      },
+      {
+        "name": "clock-counter-clockwise",
+        "verb": "sweep",
+        "err": "failed selector clock-counter-clockwise"
+      },
+      {
+        "name": "clock-user",
+        "verb": "sweep",
+        "err": "failed selector clock-user"
+      },
+      {
+        "name": "gauge",
+        "verb": "sweep",
+        "err": "failed selector gauge"
+      },
+      {
+        "name": "metronome",
+        "verb": "tick",
+        "err": "failed selector metronome"
+      },
+      {
+        "name": "speedometer",
+        "verb": "sweep",
+        "err": "failed selector speedometer"
+      },
+      {
+        "name": "timer",
+        "verb": "sweep",
+        "err": "failed selector timer"
+      },
+      {
+        "name": "watch",
+        "verb": "sweep",
+        "err": "failed selector watch"
+      },
+      {
+        "name": "wifi-high",
+        "verb": "emit",
+        "err": "failed selector wifi-high"
+      }
+    ],
+    "degradedToWholeBody": 0,
+    "degradedSamples": [],
+    "trackCountChanged": 0,
+    "pivotShiftGt8px": 19,
+    "rawIndexChanged": 69
+  },
+  "nudge2px": {
+    "throws": 9,
+    "throwSamples": [
+      {
+        "name": "clock",
+        "verb": "sweep",
+        "err": "failed selector clock"
+      },
+      {
+        "name": "clock-afternoon",
+        "verb": "sweep",
+        "err": "failed selector clock-afternoon"
+      },
+      {
+        "name": "clock-clockwise",
+        "verb": "sweep",
+        "err": "failed selector clock-clockwise"
+      },
+      {
+        "name": "clock-counter-clockwise",
+        "verb": "sweep",
+        "err": "failed selector clock-counter-clockwise"
+      },
+      {
+        "name": "clock-user",
+        "verb": "sweep",
+        "err": "failed selector clock-user"
+      },
+      {
+        "name": "metronome",
+        "verb": "tick",
+        "err": "failed selector metronome"
+      },
+      {
+        "name": "trash",
+        "verb": "lid",
+        "err": "failed selector trash"
+      },
+      {
+        "name": "trash-simple",
+        "verb": "lid",
+        "err": "failed selector trash-simple"
+      },
+      {
+        "name": "watch",
+        "verb": "sweep",
+        "err": "failed selector watch"
+      }
+    ],
+    "degradedToWholeBody": 1,
+    "degradedSamples": [
+      {
+        "name": "windmill",
+        "verb": "turn",
+        "from": 2,
+        "to": 1
+      }
+    ],
+    "trackCountChanged": 3,
+    "pivotShiftGt8px": 86,
+    "rawIndexChanged": 197
+  },
+  "nudge4px": {
+    "throws": 10,
+    "throwSamples": [
+      {
+        "name": "bell-ringing",
+        "verb": "ring",
+        "err": "failed selector bell-ringing"
+      },
+      {
+        "name": "clock",
+        "verb": "sweep",
+        "err": "failed selector clock"
+      },
+      {
+        "name": "clock-afternoon",
+        "verb": "sweep",
+        "err": "failed selector clock-afternoon"
+      },
+      {
+        "name": "clock-clockwise",
+        "verb": "sweep",
+        "err": "failed selector clock-clockwise"
+      },
+      {
+        "name": "clock-counter-clockwise",
+        "verb": "sweep",
+        "err": "failed selector clock-counter-clockwise"
+      },
+      {
+        "name": "clock-user",
+        "verb": "sweep",
+        "err": "failed selector clock-user"
+      },
+      {
+        "name": "metronome",
+        "verb": "tick",
+        "err": "failed selector metronome"
+      },
+      {
+        "name": "trash",
+        "verb": "lid",
+        "err": "failed selector trash"
+      },
+      {
+        "name": "trash-simple",
+        "verb": "lid",
+        "err": "failed selector trash-simple"
+      },
+      {
+        "name": "watch",
+        "verb": "sweep",
+        "err": "failed selector watch"
+      }
+    ],
+    "degradedToWholeBody": 4,
+    "degradedSamples": [
+      {
+        "name": "lock-key",
+        "verb": "unlock",
+        "from": 1,
+        "to": 1
+      },
+      {
+        "name": "lock-key-open",
+        "verb": "unlock",
+        "from": 1,
+        "to": 1
+      },
+      {
+        "name": "lock-simple-open",
+        "verb": "unlock",
+        "from": 1,
+        "to": 1
+      },
+      {
+        "name": "windmill",
+        "verb": "turn",
+        "from": 2,
+        "to": 1
+      }
+    ],
+    "trackCountChanged": 4,
+    "pivotShiftGt8px": 94,
+    "rawIndexChanged": 205
+  },
+  "domReorder": {
+    "throws": 0,
+    "throwSamples": [],
+    "degradedToWholeBody": 0,
+    "degradedSamples": [],
+    "trackCountChanged": 0,
+    "pivotShiftGt8px": 0,
+    "rawIndexChanged": 629
+  },
+  "officialWeights": {
+    "thin": {
+      "throws": 0,
+      "throwSamples": [],
+      "degraded": 0,
+      "trackCountChanged": 0,
+      "pivotShiftGt8px": 1,
+      "indexChanged": 44
+    },
+    "light": {
+      "throws": 0,
+      "throwSamples": [],
+      "degraded": 0,
+      "trackCountChanged": 0,
+      "pivotShiftGt8px": 1,
+      "indexChanged": 44
+    },
+    "bold": {
+      "throws": 2,
+      "throwSamples": [
+        {
+          "name": "bell",
+          "verb": "ring",
+          "err": "failed selector bell"
+        },
+        {
+          "name": "bell-ringing",
+          "verb": "ring",
+          "err": "failed selector bell-ringing"
+        }
+      ],
+      "degraded": 1,
+      "trackCountChanged": 44,
+      "pivotShiftGt8px": 57,
+      "indexChanged": 111
+    }
+  }
+}

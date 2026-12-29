@@ -1,0 +1,10 @@
+// node zoom.mjs out.png modes(o|f|of) weight variants.txt : large frames; one row per line of the file, so an icon may appear several times.
+import { browser, player } from '../../../tools/browser.mjs'; import { compileAll } from '../../../tools/compile.mjs'; import { load } from '../../../tools/scores.mjs'; import { readFileSync, writeFileSync, unlinkSync } from 'node:fs';
+const [out, modes, weight, file] = process.argv.slice(2), lines = readFileSync(file, 'utf8').split('\n').filter(l => l.trim());
+await browser(async page => { const rows = [];
+  // batches of lines without duplicate names
+  const groups = []; for (const l of lines) { const n = l.split(':')[0].split('@')[0]; (groups.find(g => !g.has(n)) || groups[groups.push(new Map()) - 1]).set(n, l); }
+  for (const g of groups) { const t = out + '.txt'; writeFileSync(t, [...g.values()].join('\n')); const { icons, errors, loose } = await compileAll(page, load([t]), weight); unlinkSync(t); if (errors.length || loose.length) console.log(errors, loose); for (const [n, l] of g) if (icons[n]) rows.push([lines.indexOf(l), n, icons[n]]); }
+  rows.sort((a, b) => a[0] - b[0]);
+  await page.setViewportSize({ width: modes === 'of' ? 1300 : 1200, height: 10 }); await page.setContent('<style>body{margin:4px;font:11px system-ui}div{display:flex;gap:9px;align-items:center;height:106px}i{width:70px;overflow-wrap:anywhere}span{width:96px;height:96px}</style>'); await page.addScriptTag({ content: player() + ';window.Glyph=Glyph' });
+  await page.evaluate(([R, modes]) => { for (const [k, n, d] of R) { const r = document.createElement('div'); r.innerHTML = `<i>${k + 1} ${n}</i>`; document.body.append(r); for (const m of modes) for (const p of (modes === 'of' ? [.08, .2, .32, .46, .6, .78] : [.05, .12, .2, .28, .36, .45, .54, .64, .74, .86])) { const h = document.createElement('span'); r.append(h); const g = new Glyph(h, d, m === 'f' ? 'fill' : 'outline'); g.begin('play'); g.paint(p * g.c.ms); } } }, [rows, modes]); await page.screenshot({ path: out, fullPage: true }); });

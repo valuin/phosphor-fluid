@@ -1,0 +1,30 @@
+# health: Phosphor's own category. How to write a line: docs/writing-scores.md
+ambulance: all jab 22,0 0-80 ; all tilt -4 @192,216 10-60 ; 4,5 blink 70 0-40 ; 4,5 blink 70 45-85
+asclepius: line 1/2 pinch 45 @128,128 0-85 ; line 3 slide -18,-6 38-95 ; fill 3 slide -20,-8 0-60 ; fill 3 slide -8,0 50-98
+bandaids: line 0,2,3 tilt -36 @128,128 0-78 ; fill all tilt -26 @128,128 0-73 ; fill all pop -14 31-80
+bandaids@bold: line 0 tilt -36 @128,128 0-78 ; fill all tilt -26 @128,128 0-73 ; fill all pop -14 31-80
+barbell: all slide 0,-34 0-80 ; 0,3,6 tilt -7 @96,128 8-88 ; 1,2,5 tilt 7 @160,128 8-88 ; 3 shake -7,0 60-100 ; 2 shake 7,0 60-100
+bed: line 0,3 dip 38 @128,168 0-64 ; line 0,3 dip 13 @128,168 48-95 ; fill 0,3 dip 21 @128,168 0-74
+brain: 5/4 draw 0-74 ; line 0/1 flow 1 18-94 ; fill all pop 8 20-81
+dna: line 0/3/4/2 draw 0-98 ; fill all pinch 82 0-96
+face-mask: all pop 8 @128,128 0-80 ; 1 slide 0,-8 12-78 ; 2 slide 0,8 12-78
+fire-truck: all jab 10,0 0-68 ; all shake 0,4 0-58 ; 6,7,8,9,10 tilt 20 @152,104 22-95
+first-aid: all turn 90 ; all pop 12 0-70
+first-aid-kit: all slide 0,-14 0-55 ; 2,3 pop 35 @128,136 18-78
+flask: all tilt -14 @128,170 0-80 ; line 2 swing 16 @128,164 8-100
+hand-heart: 2 pop 12 @148,137 0-53 ; 2 pop 9 @148,137 37-94 ; all slide 0,-10 10-82
+hand-soap: 2 slide 0,21 0-72 ; 3 dip 53 @128,64 0-72
+heartbeat: 0 draw 0-75 ; 1 pop 9 5-45 ; 1 pop 7 40-85
+lifebuoy: all turn 180 @128,128 0-62 ; all slide 0,-12 0-48 ; all slide 0,8 44-90 ; all swing 9 @128,128 45-100
+microscope: 2 slide 0,13 0-72 ; 1 slide -21,0 18-88 ; 2 slide 0,9 55-95
+pill: all swing 28 ; 2 slide -30,30 10-80
+prescription: 0 draw 0-58 ; line 1 draw 35-72 ; line 2 draw 55-88 ; fill 1,2 pop 14 @156,172 52-95
+pulse: 0 draw 0-78 ; 0 pop 10 @128,128 30-75
+stethoscope: 0,1 pop 20 0-45 ; 0,1 pop 16 40-85 ; 3 pinch 10 @104,140 10-90
+stethoscope@bold: 0 pop 20 0-45 ; 0 pop 16 40-85 ; 2 pinch 10 @104,140 10-90
+syringe: 0,5 slide -24,24 0-80 ; 4/3 blink 90 15-75 ; 6 slide -10,10 25-80
+test-tube: all swing 18 @128,128 0-95 ; all slide 0,-12 0-50 ; line 1 dip 35 @120,136 15-80
+toilet: 1 tilt 52 @96,64 0-46 ; 1 slide 0,7 0-46 ; all shake 7,0 30-95
+toilet-paper: 3,4,5 slide 0,58 0-93 ; 3/4/5 blink 80 30-82
+tooth: 0,1 pop 30 0-42 ; all swing 7 @128,204 4-70 ; all jab 0,-16 25-95
+virus: all turn 360 @128,128 0-98 ; 1/2/3 pop 29 10-84

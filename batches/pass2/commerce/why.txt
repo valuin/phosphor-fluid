@@ -1,0 +1,37 @@
+barcode | corner brackets went four ways in filled (7 clauses); the filled bars are one fused cut-out, so filled presses in whole
+barn | filled X door is four fused triangles and tore when squeezed; door blinked. Filled pops the loft window and settles
+bridge | cable was drawn away (only towers left); filled moved 5 px. A gap runs along the cable and the deck dips under the load
+cheers | 8 clauses, sparks blinked. Glasses part, clink on the way back, sparks pop on the clink
+cardholder | card slides out and the holder tips; filled moves whole (the card line left hairlines)
+jar, jar-label | lid lift left three white teeth in the filled neck; lid is outline only, the filled jar tips
+currency-circle-dollar | whole icon spun 360 in both drawings; the sign rocks and pops on its coin
+currency-krw | filled collapsed (86); bar pinched alone left hairlines in the W, so W and bar crouch together
+currency-ngn | filled jabbed and shook as a whole; bars pull in, sign pops
+garage | filled door cannot move (fused, see tool faults); divider shortens and the building settles, fill follows the door back down
+warehouse | door blinked, filled stretched 92; door rolls up in both
+invoice | table lines drawn in filled tore the table; lines are drawn in outline only, the sum pops in both
+storefront | awning scallops left notches in filled; whole shop hops, scallops flap in outline only
+yarn | ball spun 360; rolls a short way right, thread shortens. Filled rolls whole (the thread tore off)
+building, building-apartment, building-office, buildings, city | windows alone were 5 to 14 px at 24 px; the building also rises 7% while they light
+factory | 7 px at 24 px; pumps twice while the windows light
+desk, dresser | 6 to 8 px at 24 px; drawers and body answer the handles
+pix-logo | whole-icon 180 turn; rocks and pops
+office-chair | collapsed to a strip (64 twice); one swivel of 46
+stairs | steps were drawn in outline while filled hopped; two climbing hops in both, fill climbs with them
+solar-roof | outline drew, filled shook; panel lines are drawn in outline and the roof settles in both
+shower | drops blinked; they fall together and shrink in turn
+ladder-simple | rungs press in turn, ladder answers (was 16 px)
+trademark | letters hop in turn, coin answers (was 10 px)
+backpack | zip slid 39 in outline while filled hopped; one hop and swing in both
+currency-btc, currency-dollar, currency-dollar-simple, currency-eur, currency-gbp, currency-inr, currency-jpy, currency-rub | collapsed or spun (dips of 84 to 91, pinches of 60 to 86), line and fill differed; the sign makes one move on its coin, the coin pours out first
+currency-cny | same idea, smaller (the top bar fell 25), ends by 76%
+coffee, bowl-steam | steam blinked and ran to 100%; wisps rise together and lean in turn (coffee: the cup lifts for a sip)
+cigarette | 7 clauses, smoke blinked; wisps rise together and lean in turn
+cake | four clauses on the flame alone; flame leans and stretches once, cake settles
+car-battery | 7 clauses with three blinks; signs pop minus then plus, case jolts
+hoodie | 5 clauses on the strings; swings from the hanger like the other clothes, strings follow
+pipe | whole pipe shook; a swell runs from inlet to outlet, filled swells whole on the middle beat (the elbow is fused)
+tip-jar | 5 clauses, ran to 100%; lid lifts in outline, the coin sign drops in and pops
+tire | 5 clauses, tread blinked; rolls a short way, tread marks shift
+coin-vertical | slide 29 over the cap, ran to 100%; a shorter roll (scan read 168)
+coins | ran to 100%; filled coins are one fused mass and left slivers, so filled lifts and settles whole

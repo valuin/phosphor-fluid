@@ -1,0 +1,51 @@
+airplay: 0 jab 0,-18 0-65 ; 1 pop 6 @128,120 28-84 ; pour up through on 1
+aperture: 1,2,3,4,5,6 tilt 40 @128,128 0-75 ; all pop 6 @128,128 45-90 ; pour out @128,128 on 1
+article: 1/2/3 draw 0-90 ; pour right 0-36
+article-medium: 0,1,2,3,8 slide 0,-10 0-50 ; 4/5/6/7 draw 8-90 ; pour right 0-36
+article-ny-times: 4,5,6 slide 0,-10 0-50 ; 0/1/2/3 draw 8-90 ; pour right 0-36
+article-ny-times@bold: 4,5,6 slide 0,-10 0-50 ; 0/1/2/3 draw 8-90
+camera: 1 pop -60 @128,132 0-58 ; 1 pop 18 @128,132 54-92 ; all tilt -5 @128,208 10-52 ; pour out @128,132 on 1
+camera-plus: 0,1 turn 90 @128,136 0-85 ; 0,1 pop 28 @128,136 0-75 ; pour out @128,136 on 2
+camera-rotate: 1,2,3,4 turn 180 @128,132 6-86 ; 0 tilt 7 @128,132 10-80 ; pour sweep @128,132 on 1
+camera-slash: 0 draw 6-62 ; 1 pop -40 @128,136 22-78 ; all shake 5,0 44-90 ; pour out @128,136 on 2
+closed-captioning: 1/2 slide 0,-14 0-84 ; 1/2 pop 12 10-88 ; pour right on 1
+copyleft: 1 draw 0-80 ; 1 slide -10,0 34-88 ; pour out @128,128 0-36
+copyright: 1 draw 0-80 ; 1 slide 10,0 34-88 ; pour out @128,128 0-36
+corners-in: 0 jab -16,16 0-84 ; 1 jab 16,-16 0-84 ; 2 jab -16,-16 0-84 ; 3 jab 16,16 0-84 ; pour in through on 1
+corners-out: 0 jab 22,-22 0-86 ; 1 jab -22,22 0-86 ; 2 jab 22,22 0-86 ; 3 jab -22,-22 0-86 ; pour out through on 1
+faders-horizontal: 4 slide -32,0 0-74 ; 1 pinch 29 @40,80 0-74 ; 0 pinch -100 @216,80 0-74 ; 5 slide 32,0 16-90 ; 3 pinch -67 @40,176 16-90 ; 2 pinch 33 @216,176 16-90 ; pour right on 1
+film-reel: 2,3,4,5 turn 180 @128,128 0-88 ; 1 pinch -12 @128,224 10-80 ; pour sweep @128,128 on 1
+film-script: all pinch 18 @48,128 0-68 ; all tilt -4 @48,128 0-68 ; 1/3/2 pop 28 10-85 ; pour right on 1
+film-slate: 1,2,3 strike 15 @40,112 0-76 ; all slide 0,9 35-82 ; pour down on 1
+film-strip: 1,4,5,6,7 slide -24,0 0-48 ; 1,4,5,6,7 slide -24,0 42-90 ; pour left through on 2
+four-k: line 0 slide 0,-17 0-76 ; line 1 slide 0,17 0-76 ; fill all pop 14 @128,128 0-76 ; 5/2,3,4 pop 14 10-88 ; pour out @128,128 on 1
+frame-corners: 0 jab 14,-10 0-78 ; 1 jab -14,10 0-78 ; pour out @128,128 through on 1
+gif: 3/0/1,2 slide 0,-18 0-88 ; pour right on 1
+high-definition: line 3 slide 0,-14 0-70 ; line 4 slide 0,14 0-70 ; fill all pop 11 @128,128 0-70 ; 1,2,5/0 pop 14 12-86 ; pour out @128,128 on 1
+image: line 3 draw 0-68 ; line 2 draw 22-82 ; 1 slide 0,-18 10-85 ; 1 pop 30 15-80 ; pour out @156,100 on 3
+image-square: line 2 draw 0-70 ; 1 slide 0,-16 10-82 ; 1 pop 30 15-80 ; pour out @96,96 on 2
+images: line 0,1,2 slide 8,-10 0-72 ; line 0,1,2 tilt 6 @144,112 0-72 ; line 3 slide -8,10 0-72 ; line 3 tilt -6 @112,144 0-72 ; fill 3 slide -10,10 0-72 ; 1 pop 30 20-75 ; pour out @172,84 on 6
+images-square: line 0,1,3 slide 8,-10 0-70 ; line 0,1,3 tilt 5 @144,112 0-70 ; line 2 slide -8,10 0-70 ; line 2 tilt -5 @112,144 0-70 ; fill 2 slide -10,10 0-70 ; 1 pop 28 20-75 ; pour out @120,88 on 6
+newspaper: all tilt -7 @128,200 0-68 ; 0/1 draw 8-88 ; pour right on 1
+newspaper-clipping: 3 pop 20 @88,128 0-52 ; 1/2 draw 12-88 ; pour right on 1
+panorama: 1 slide -66,-12 0-88 ; 1 pop 30 10-80 ; pour left on 1
+picture-in-picture: line 1 pop -50 @224,200 0-60 ; line 1 pop 16 @224,200 48-92 ; fill all pop -8 @224,200 0-60 ; pour out @224,200 on 1
+screencast: 1/2/3 pop 23 @32,208 0-80 ; 1/2/3 blink 72 6-82 ; pour out @32,208 6-60
+screencast@bold: 1/2/3 pop 19 @36,204 0-80 ; 1/2/3 blink 72 6-82
+sliders: 0 slide 0,-34 0-70 ; 3 dip 39 @56,32 0-70 ; 6 dip -47 @56,224 0-70 ; 1 slide 0,22 10-80 ; 5 dip -55 @128,32 10-80 ; 8 dip 18 @128,224 10-80 ; 2 slide 0,-22 20-90 ; 4 dip 18 @200,32 20-90 ; 7 dip -55 @200,224 20-90
+sliders-horizontal: 0 slide 32,0 0-74 ; 3 pinch -57 @32,80 0-74 ; 2 pinch 31 @224,80 0-74 ; 1 slide -20,0 16-90 ; 4 pinch -50 @224,176 16-90 ; 5 pinch 17 @32,176 16-90 ; pour right on 1
+slideshow: 0 pinch 24 @56,128 0-78 ; 1 slide -36,0 0-78 ; 2 slide -10,0 8-70 ; pour left through on 2
+speaker-hifi: 2 pop 18 0-40 ; 1 pop 26 10-48 ; 2 pop 28 36-86 ; pour out @128,152 on 3
+standard-definition: line 1 slide 0,-9 0-66 ; line 2 slide 0,9 0-66 ; fill all pop 7 @128,128 0-66 ; 3/0 pop 12 12-84 ; pour out @128,128 on 1
+subtitles: 1/2/3/4 draw 0-84 ; 1/2/3/4 pop 14 12-88 ; pour right 0-36
+subtitles-slash: 1 draw 0-60 ; 0,2,3,4 pop -36 20-80 ; all shake 6,0 42-90 ; pour right on 2
+television: 2 pop 30 @188,116 0-40 ; 1 swing 20 @128,72 8-90 ; 3 pop 24 @188,164 36-76 ; pour out @92,140 12-52
+television-simple: 1 swing 20 @128,72 0-84 ; 0 pop 5 @128,140 30-80 ; pour out @128,140 10-48
+three-d: all pinch 36 @128,128 0-70 ; 0/1 pop 14 28-88 ; pour out @128,128 on 1
+video-camera: 1 pinch 36 @200,128 0-78 ; all tilt -8 @80,144 15-87 ; pour left on 1
+video-camera-slash: 1 pop 12 @128,128 0-60 ; 0 pinch 36 @200,128 12-80 ; all tilt 6 @128,128 14-82 ; pour left on 2
+video-conference: 3 pop 40 0-48 ; 4 pop 40 16-66 ; 5,6 pop 24 @96,168 34-90
+video-conference@bold: line 5 pop 34 0-48 ; line 6 pop 34 16-66 ; line 0,1 pop 18 @64,168 34-90
+visor: all tilt 12 @32,96 0-84 ; 1 slide 24,0 6-66 ; 1 pinch 36 @176,96 10-75 ; pour right on 2
+webcam: 1 slide 16,0 0-50 ; 1 slide -16,0 36-88 ; 1 pop -30 22-76 ; pour out @128,104 on 3
+webcam-slash: 4,6 pop -42 @128,104 0-68 ; 1 pop 14 @128,128 16-80 ; pour out @128,104 on 1

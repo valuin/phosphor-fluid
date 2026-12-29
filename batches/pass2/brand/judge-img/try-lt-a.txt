@@ -1,0 +1,1 @@
+linktree-logo: 0 slide 0,-9 0-60 ; 1,2,3,4 pop 16 @128,104 12-84 ; pour out @128,104 on 2

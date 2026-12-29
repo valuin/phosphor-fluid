@@ -1,0 +1,21 @@
+# education: Phosphor's own category. How to write a line: docs/writing-scores.md
+book: line 0 pinch 45 @48,216 0-87 ; line 0 dip 8 @48,216 0-87 ; fill all pinch 37 @48,216 0-87 ; fill all dip 6 @48,216 0-87 ; all tilt -5 @48,216 18-83
+book-bookmark: line 0 dip -28 @144,32 0-72 ; all tilt -10 @48,216 12-81 ; fill all slide 0,-9 5-72
+book-open: line 0 pinch 61 @128,160 0-77 ; line 0 dip 10 @128,160 0-77 ; line 1 pinch 27 @128,160 23-92 ; line 1 dip 5 @128,160 23-92 ; fill all pinch 39 @128,160 0-89
+book-open-text: 2/3/4 draw 0-95 ; line 1 pinch 23 @128,160 0-68
+book-open-text@bold: line 2/3 draw 0-95 ; line 1 pinch 23 @128,160 0-68 ; fill all pinch 25 @128,160 0-83
+book-open-user: 2 slide 22,3 0-81 ; 2 tilt 10 @128,40 13-83 ; all tilt -5 @128,168 10-80
+bookmark: all jab 0,24 0-79 ; line 1 slide 0,-22 23-82
+bookmark-simple: all slide 0,-26 0-66 ; all jab 0,19 22-91
+bookmarks: line 1 slide -31,31 0-67 ; fill 1 slide -24,24 0-67 ; all jab 0,16 22-91
+bookmarks-simple: 1 slide -32,32 0-76 ; all slide 0,17 18-92
+books: 1,4,5,6 tilt 11 @192,210 0-78 ; 0,2,3 tilt -6 @48,216 40-91
+certificate: 1/0 draw 0-62 ; line 4 swing 16 @196,158 35-100 ; all jab 0,12 12-82
+chalkboard: line 2 slide -48,0 0-78 ; fill all swing 12 @128,48 0-96
+chalkboard-simple: line 2 slide -104,0 5-88 ; line 2 pop 8 15-75 ; line 0,1 shake 4,0 25-75 ; fill all slide 0,-24 0-72 ; fill all shake 0,5 52-95
+chalkboard-teacher: line 0 tilt 34 @104,176 0-72 ; line 2 draw 5-94 ; fill all tilt -9 @104,208 0-70 ; fill all slide 10,0 0-70
+exam: 1,2 pop 22 @96,128 0-52 ; 3,4 pop 32 @168,128 22-78 ; all slide 0,-12 18-75 ; all tilt -7 @128,216 20-85 ; all squash 6 @128,216 62-100
+graduation-cap: all slide 0,-27 0-86 ; all tilt -11 @128,96 4-86 ; line 1 swing 18 @128,96 11-100
+lectern: 0,1 tilt -7 @128,136 0-52 ; 0,1 tilt 5 @128,136 48-92 ; 1 draw 25-85
+student: line 2,0 slide 0,-14 0-60 ; line 2,0 tilt 10 @128,64 0-65 ; line 3 dip 8 @128,176 45-90 ; fill all slide 0,-16 0-55 ; fill all squash 6 @128,216 48-90 ; 0 swing 24 @32,64 10-100
+video: 0 jab 13,0 0-66 ; 2 pinch 82 @32,208 0-99

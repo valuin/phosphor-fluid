@@ -1,0 +1,138 @@
+arrows-clockwise: all turn 180 @128,128 0-94 ; all pop -9 0-62
+arrows-counter-clockwise: all turn -180 @128,128 0-94 ; all pop -9 0-62
+arrows-down-up: 0,1 jab 0,32 0-77 ; 2,3 jab 0,-32 16-93
+arrows-horizontal: all pinch 37 0-72 ; all pinch -10 48-97
+arrows-in: 0,1 jab -10,10 0-84 ; 2,3 jab 10,-10 0-84 ; 4,5 jab -10,-10 0-84 ; 6,7 jab 10,10 0-84
+arrows-in-cardinal: 0,1 slide 0,19 0-65 ; 2,3 slide 0,-19 0-65 ; 4,5 slide -19,0 33-98 ; 6,7 slide 19,0 33-98
+arrows-in-line-horizontal: 1,2 jab 17,0 0-80 ; 3,4 jab -17,0 0-80 ; 0 dip 24 29-88
+arrows-in-line-vertical: 1,2 jab 0,17 0-80 ; 3,4 jab 0,-17 0-80 ; 0 pinch 24 29-88
+arrows-in-simple: 0,1 slide 21,-21 0-52 ; 2,3 slide -21,21 0-52 ; 0,1 jab -6,6 19-89 ; 2,3 jab 6,-6 19-89
+arrows-left-right: 2,3 jab -32,0 0-75 ; 0,1 jab 32,0 15-90
+arrows-merge: all pinch 39 @128,160 0-76 ; all jab 0,12 22-93 ; 1 pop 23 @128,232 36-91
+arrows-out: 0,1 jab 28,-28 0-90 ; 2,3 jab -28,28 0-90 ; 4,5 jab 28,28 0-90 ; 6,7 jab -28,-28 0-90
+arrows-out-cardinal: 1,2 jab 0,-16 0-74 ; 0,3 jab 0,16 0-74 ; 4,7 jab -16,0 18-92 ; 5,6 jab 16,0 18-92
+arrows-out-line-horizontal: 0 dip 33 0-65 ; 1,2 slide 17,0 0-50 ; 3,4 slide -17,0 0-50 ; 1,2 jab -9,0 22-91 ; 3,4 jab 9,0 22-91
+arrows-out-line-vertical: 0 pinch 33 0-65 ; 1,2 slide 0,17 0-50 ; 3,4 slide 0,-17 0-50 ; 1,2 jab 0,-9 22-91 ; 3,4 jab 0,9 22-91
+arrows-out-simple: 0,1 jab 32,-32 0-89 ; 2,3 jab -32,32 0-89
+arrows-split: all jab 0,19 0-85 ; all pinch -24 @128,72 19-91 ; 0 pop 12 @64,216 30-80 ; 1 pop 12 @192,216 30-80
+arrows-vertical: all dip 37 0-72 ; all dip -10 48-97
+article: 1/2/3 draw 0-95
+article-medium: 0,1,2,3,8 slide 0,-12 0-53 ; 4/5/6/7 draw 11-100
+article-ny-times: 4,5,6 slide 0,12 0-53 ; 0/1/2/3 draw 12-100
+asclepius: line 1 flow -1 0-43 ; line 2 flow -1 21-91 ; 3 tilt 22 @96,56 32-94
+asterisk: 0,1,2 turn 180 @128,128 0-86
+asterisk-simple: 0,1,2,3,4 turn -360 @128,128 ; 0,1,2,3,4 pop -23 @128,128 0-67
+at: line 1 draw 0-90 ; line 0 pop 16 47-95 ; fill all tilt -32 @128,128 0-90
+atom: all turn 180 @128,128 ; line 2 pop 50 12-83
+avocado: all tilt -13 @128,198 0-86 ; 0 slide -5,-15 11-76 ; 0 pop 10 20-73
+axe: all strike 34 @114,130 0-82 ; all jab 7,18 0-82 ; all shake 0,6 35-79
+baby: 0,1 dip 92 0-40 ; 2 pop 36 @128,168 12-79 ; 4 swing 18 @128,32 19-98 ; all tilt 8 12-91
+baby-carriage: all slide 15,0 0-94 ; 1,5 dip 68 @144,112 10-82
+backpack: 5 slide -39,0 0-84 ; 5 swing -26 @144,168 5-87 ; 2 dip 28 @128,48 42-90
+backspace: 1,2 pop -55 0-57 ; all jab -14,0 0-73 ; 1,2 blink 90 0-50
+bag: all slide 0,-14 0-83 ; all swing 15 @128,24 8-98
+bag-simple: all tilt 12 @128,25 0-80 ; all slide 11,-15 0-80
+balloon: all slide 7,-17 0-91 ; all swing -13 @128,112 ; 2 swing 18 @128,200 14-99 ; 1 blink 73 14-77
+bandaids: line 0,2,3 tilt -36 @128,128 0-78 ; fill all tilt -26 @128,128 0-73 ; fill all pop -14 31-80
+barcode: line 4/7/6/5 dip 64 0-84 ; line 3,1 slide 9,0 0-50 ; line 0,2 slide -9,0 43-93 ; fill all slide 19,0 0-85 ; fill all blink 67 23-55
+barn: line 2,3,4 dip 58 @128,120 0-92 ; fill 5 pinch -72 @128,88 0-88 ; fill 5 dip -90 @128,88 0-88
+barricade: all slide 0,-20 0-57 ; all tilt -6 @64,200 0-54 ; all shake 0,7 35-88
+baseball: all turn 180 @128,128 0-95 ; all jab 20,-16 0-82
+article-ny-times@bold: 4,5,6 slide 0,12 0-53 ; 0/1/2/3 draw 12-100
+backpack@bold: all slide 0,-12 0-65 ; line 2 dip -28 @128,60 0-55 ; all swing 9 @128,20 10-96
+bandaids@bold: line 0 tilt -36 @128,128 0-78 ; fill all tilt -26 @128,128 0-73 ; fill all pop -14 31-80
+barcode@bold: line 4/6/5 dip 64 0-84 ; fill 4,5,6 dip 74 0-83 ; line 3,1 slide 9,0 0-50 ; line 0,2 slide -9,0 43-93
+barn@bold: line 3,4 dip 58 @128,124 0-92 ; fill 0 pinch -72 @128,88 0-88 ; fill 0 dip -90 @128,88 0-88
+baseball-cap: all tilt -15 @48,141 0-85 ; all slide 5,-7 0-85
+baseball-helmet: all slide 0,-22 0-58 ; all tilt 9 @88,156 24-78 ; all shake 0,5 40-87
+basket: 1 dip 71 @128,88 0-70 ; all slide 0,-14 33-87 ; all swing 8 @128,24 43-100
+basketball: all turn 180 @128,128 0-94 ; all slide 0,22 0-61 ; all squash 9 @128,224 22-56 ; all slide 0,-22 37-95
+bathtub: line 2 slide -34,0 0-85 ; line 2 dip -32 @168,96 15-74 ; fill 4 tilt 32 @56,104 0-81
+battery-charging: 2 jab -8,15 0-65 ; 2 blink 86 0-28 ; 2 pop 24 37-85 ; line 1 slide -12,0 27-79
+battery-charging-vertical: 0 jab -6,18 0-65 ; 0 blink 86 0-28 ; 0 pop 22 37-85 ; line 1 slide 0,12 27-79
+battery-empty: line 1 jab -14,0 0-58 ; line 0 shake 0,7 21-70 ; line 1 blink 92 37-85 ; fill all tilt 9 @20,128 0-72 ; fill all blink 67 22-74
+battery-full: line 4/3/2/1 dip 90 0-93 ; 5 slide -13,0 0-80 ; fill 5 dip -55 10-88 ; fill 5 blink 65 40-79
+battery-high: line 3/2/1 dip 87 0-88 ; fill 4 slide -12,0 0-72 ; fill 4 dip -34 0-72 ; fill 4 blink 82 15-70
+battery-low: line 1 blink 92 0-38 ; line 1 blink 84 39-83 ; line 1 dip 55 6-78 ; fill 2 slide -11,0 0-70 ; fill 2 dip 80 11-83 ; fill 2 blink 90 24-73
+battery-medium: line 2/1 dip 82 0-84 ; fill 3 slide -12,0 0-44 ; fill 3 slide -12,0 40-88
+battery-plus: 0,1 turn 90 @116,128 0-71 ; 0,1 pop 34 @116,128 18-82 ; line 3 jab -12,0 21-78
+battery-plus-vertical: 2,3 turn 90 @128,140 0-71 ; 2,3 pop 34 @128,140 18-82 ; line 0 jab 0,12 21-78
+battery-vertical-empty: line 0 jab 0,14 0-58 ; line 1 shake 7,0 21-70 ; line 0 blink 92 37-85 ; fill all slide 0,10 0-65 ; fill all blink 73 19-78
+battery-vertical-full: line 5/4/3/2 pinch 85 0-93 ; 0 slide 0,13 0-80 ; fill 0 pinch -55 10-88 ; fill 0 blink 65 40-79
+battery-vertical-high: line 4/3/2 pinch 82 0-88 ; fill 0 slide 0,12 0-72 ; fill 0 pinch -34 0-72 ; fill 0 blink 82 15-70
+battery-vertical-low: line 2 blink 92 0-38 ; line 2 blink 84 39-83 ; line 2 pinch 55 6-78 ; fill 0 slide 0,11 0-70 ; fill 0 pinch 80 11-83 ; fill 0 blink 90 24-73
+battery-vertical-medium: line 3/2 pinch 82 0-84 ; fill 0 slide 0,12 0-44 ; fill 0 slide 0,12 40-88
+battery-warning: 2,3 jab 0,10 0-65 ; 2,3 pop 21 @116,128 26-69 ; 2,3 shake 6,0 31-75
+battery-warning-vertical: 0,1 jab 0,11 0-65 ; 0,1 pop 18 @128,140 26-69 ; 0,1 shake 6,0 31-75
+beach-ball: all slide -17,-26 0-88 ; all turn -360 @128,128 6-100
+beanie: 4,5 lean 17 @128,168 ; 5 swing 29 @128,56 7-100 ; 0,1,2,3 dip -21 @128,168 27-85
+bed: line 0,3 dip 38 @128,168 0-64 ; line 0,3 dip 13 @128,168 48-95 ; fill 0,3 dip 21 @128,168 0-74
+beer-bottle: all tilt 31 @128,128 0-85 ; all slide -2,-12 10-81
+beer-stein: all slide -8,-12 0-75 ; all tilt -9 @155,136 3-76 ; line 2 dip -39 @128,72 25-91
+behance-logo: 0,2 slide 0,-12 0-81
+bell-ringing: line 0,3 swing 15 @128,40 0-91 ; fill all swing 12 @128,40 0-91 ; 1 slide 10,-8 8-68 ; 2 slide -10,-8 24-83 ; 1/2 blink 78 12-94
+bell-simple: line 1 swing 16 @128,32 0-89 ; fill all swing 15 @128,32 0-89 ; 0 shake 17,0 8-92
+bell-simple-ringing: line 3 swing 14 @128,40 0-89 ; fill all swing 12 @128,40 0-89 ; 0 shake 18,0 6-93 ; 1 slide 13,-7 9-63 ; 2 slide -13,-7 22-77 ; 1/2 blink 82 12-93
+bell-simple-slash: 1 shake 14,0 0-37 ; 0 pop 12 @128,128 16-65 ; all tilt -6 @128,40 0-39
+bell-simple-z: 1 slide 6,-14 0-94 ; 1 pop 17 15-80 ; 0 slide 0,-10 21-85
+bell-slash: all swing 9 @128,40 0-51 ; 0 pop 13 @128,128 16-69
+bell-z: 0 slide 7,-13 0-93 ; 0 pop 19 14-78 ; all tilt -8 @128,40 8-90
+belt: line 0 tilt 48 @184,128 0-57 ; line 6 slide 28,0 12-88 ; line 0 swing -12 @184,128 48-95 ; fill all pinch 16 @144,128 0-82 ; fill all jab -10,0 11-75
+bezier-curve: line 0,1,2 slide 0,-29 0-91 ; line 5,6 dip -42 @128,152 0-91 ; fill all dip -31 @128,176 0-91
+bicycle: all tilt -16 @48,160 0-79 ; all slide -8,0 0-79 ; all shake 0,5 55-94
+binary: 0,1 pop -39 0-52 ; 0,1 blink 86 0-52 ; 2,3 pop -38 39-94 ; 2,3 blink 86 39-94
+binoculars: all tilt -9 @128,168 0-73 ; all pop 10 @128,168 14-79
+biohazard: all tilt 23 @128,140 0-78 ; all blink 57 23-54
+bird: all tilt 12 @104,216 0-66 ; 0 dip 93 19-55 ; 2 tilt 12 @55,216 32-96
+blueprint: 1/2 draw 0-72 ; 3/4 draw 25-97
+bluetooth: line 2,3 flow 1 0-55 ; line 0,1 blink 74 22-75 ; fill all blink 75 0-43 ; fill all pop 11 @128,128 12-78
+bluetooth-connected: 4 pop 54 0-55 ; 4 slide 18,0 0-55 ; 5 pop 54 36-93 ; 5 slide -18,0 36-93
+bluetooth-slash: 1 pop 14 @136,128 10-74 ; 0,2,3 blink 74 17-81
+bluetooth-x: 3,4 pop 29 @208,80 0-46 ; 3,4 shake 9,0 14-79 ; 0,1,2,5 blink 62 27-75
+boat: all slide 0,-16 0-73 ; all swing 12 @128,169 0-100
+bomb: 1 swing 14 @112,64 0-70 ; 1 blink 78 24-63 ; all shake 5,0 42-86
+bone: all turn 180 @128,128 0-98 ; all slide 0,-18 0-80
+book: line 0 pinch 45 @48,216 0-87 ; line 0 dip 8 @48,216 0-87 ; fill all pinch 37 @48,216 0-87 ; fill all dip 6 @48,216 0-87 ; all tilt -5 @48,216 18-83
+book-bookmark: line 0 dip -28 @144,32 0-72 ; all tilt -10 @48,216 12-81 ; fill all slide 0,-9 5-72
+book-open: line 0 pinch 61 @128,160 0-77 ; line 0 dip 10 @128,160 0-77 ; line 1 pinch 27 @128,160 23-92 ; line 1 dip 5 @128,160 23-92 ; fill all pinch 39 @128,160 0-89
+book-open-text: 2/3/4 draw 0-95 ; line 1 pinch 23 @128,160 0-68
+book-open-user: 2 slide 22,3 0-81 ; 2 tilt 10 @128,40 13-83 ; all tilt -5 @128,168 10-80
+bookmark: all jab 0,24 0-79 ; line 1 slide 0,-22 23-82
+bookmark-simple: all slide 0,-26 0-66 ; all jab 0,19 22-91
+bookmarks: line 1 slide -31,31 0-67 ; fill all tilt 11 @128,50 0-71 ; all jab 0,16 22-91
+bookmarks-simple: line 1 slide -32,32 0-76 ; all slide 0,17 18-92 ; fill all slide 0,-23 0-56
+books: 1,4,5,6 tilt 11 @192,210 0-78 ; 0,2,3 tilt -6 @48,216 40-91
+boot: all tilt -16 @52,207 0-61 ; all jab 0,21 22-83 ; all shake 0,6 53-93
+boules: all turn 180 @128,128 0-91 ; all slide 24,0 4-89
+bounding-box: all pinch 31 @40,40 0-82 ; all dip 26 @40,40 6-87 ; 2 pop 18 @192,192 24-80
+bowl-food: 0,1,2 dip -26 @128,112 0-75 ; all slide 0,7 31-84
+bowl-steam: 3/2/1 slide 0,-19 0-95 ; 3/2/1 lean 14 @128,88 0-95 ; 3/2/1 blink 72 14-100
+bowling-ball: all turn 360 @128,128 0-96 ; all jab 29,0 0-90
+box-arrow-down: 2,3 jab 0,17 0-76 ; 3 pop 19 @128,184 12-66 ; 0,1 slide 0,8 33-83
+boxing-glove: all jab -19,-23 0-73 ; all strike -10 @137,190 0-73 ; 1,2 pinch 22 @136,176 37-80
+brackets-angle: 0 jab 35,0 0-84 ; 1 jab -35,0 0-84
+brackets-curly: 0 slide 19,0 0-83 ; 1 slide -19,0 0-83 ; 0,1 dip -16 15-72
+brackets-round: 0 slide 25,0 0-78 ; 1 slide -25,0 7-85 ; 0,1 dip 13 12-76
+brackets-square: 0 slide 17,0 0-64 ; 1 slide -17,0 0-64 ; 0,1 dip 29 23-91
+brain: line 5/4 draw 0-74 ; line 0/1 flow 1 18-94 ; fill 0,2,5 blink 62 0-55 ; fill 1,3,4 blink 62 32-90 ; fill all pop 8 20-81
+brandy: all tilt 11 @128,209 0-86 ; line 3 tilt -12 @128,88 0-86 ; line 3 swing 9 @128,88 44-99
+bread: line 0,1 dip -52 @128,112 0-84 ; fill all dip -21 @128,208 0-84
+bridge: line 0/4/3/1 blink 80 0-93 ; line 0,1 dip -14 @128,168 0-78 ; fill 0/4/3/1 dip 77 @128,160 0-93
+briefcase: all slide 0,-20 0-80 ; all tilt 8 @128,32 7-84 ; line 3 slide 0,9 19-79
+briefcase-metal: 1 dip 67 @128,64 0-65 ; all jab 0,-17 26-92
+broadcast: 0 pop 25 0-53 ; 1 slide 13,0 10-67 ; 2 slide -13,0 10-67 ; 3 slide 10,0 29-89 ; 4 slide -10,0 29-89 ; 3,4 blink 87 38-97
+broom: all slide -25,0 0-80 ; all lean 13 @128,224 0-86 ; 0 tilt -17 @83,176 10-74
+browser: line 1 slide 0,61 0-84 ; fill all pinch 41 @32,48 0-80 ; fill all dip 31 @32,48 6-82
+browsers: line 1 slide -32,32 0-76 ; fill all pinch 22 @32,208 0-77 ; all slide 11,-10 17-83
+bug: all slide 0,-19 0-82 ; 4 swing 33 @203,171 ; 5 swing -33 @203,85 ; 6 swing 33 @53,85 ; 7 swing -33 @53,171 ; 0,1 dip 88 39-77
+bug-beetle: all jab 0,-22 0-84 ; line 1 swing 29 @200,144 ; line 2 swing 29 @56,144 ; line 3 swing -29 @58,176 ; line 6 swing -29 @198,176 ; 7 swing 23 @175,57 4-94 ; 8 swing -23 @81,57 4-94
+bug-droid: 2,3 dip 89 0-41 ; 4 swing 32 @180,52 9-94 ; 5 swing -32 @76,52 9-94 ; all tilt 8 @128,128 16-83
+book-open-text@bold: line 2/3 draw 0-95 ; line 1 pinch 23 @128,160 0-68 ; fill all pinch 25 @128,160 0-83
+battery-full@bold: line 4/3/2/1 dip 90 0-93 ; line 5 slide -10,0 54-96 ; fill all jab 0,-17 0-85 ; fill all tilt -5 @128,128 0-85
+battery-high@bold: line 3/2/1 dip 87 0-88 ; fill all jab 0,-13 0-75 ; fill all blink 45 17-51
+battery-medium@bold: line 2/1 dip 82 0-84 ; fill all slide 0,-9 0-42 ; fill all slide 0,-9 40-88
+battery-low@bold: line 1 blink 92 0-38 ; line 1 blink 84 39-83 ; line 1 dip 55 6-78 ; fill all shake 0,7 0-70 ; fill all blink 68 16-68
+battery-vertical-full@bold: line 5/4/3/2 pinch 85 0-93 ; line 0 slide 0,10 54-96 ; fill all jab 0,-10 0-81 ; fill all tilt -6 @128,128 10-91
+battery-vertical-high@bold: line 4/3/2 pinch 82 0-88 ; fill all jab 0,-9 0-75 ; fill all blink 45 17-51
+battery-vertical-medium@bold: line 3/2 pinch 82 0-84 ; fill all slide 0,-8 0-42 ; fill all slide 0,-8 40-88
+battery-vertical-low@bold: line 2 blink 92 0-38 ; line 2 blink 84 39-83 ; line 2 pinch 55 6-78 ; fill all shake 7,0 0-70 ; fill all blink 68 16-68

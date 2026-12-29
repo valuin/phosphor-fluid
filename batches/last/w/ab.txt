@@ -1,0 +1,1 @@
+apple-logo@bold: line 1 tilt 27 @138,24 0-78 ; line 1 slide -12,6 0-78 ; fill all slide -16,0 0-78 ; fill 0 slide 16,0 0-78 ; 0 pop 6 @128,136 15-75

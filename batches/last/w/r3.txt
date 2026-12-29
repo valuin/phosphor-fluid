@@ -1,0 +1,16 @@
+ruler: line all slide 13,-13 0-85 ; line 3/2/1 draw 5-100 ; fill all tilt 14 @40,216 0-70 ; fill all slide 13,-13 32-94
+record: 1 pop -31 0-54 ; 0 pop 11 17-73 ; 1 pop 12 45-96
+paperclip-horizontal: line 0 draw 0-94 ; fill all slide -24,0 0-90 ; fill all shake 0,5 10-60
+peace: line 3 draw 0-64 ; line 1,2 draw 30-96 ; fill all swing 18 @128,32 0-100
+path: 1 flow 1 0-78 ; 0 pop 30 @200,200 55-100
+projector-screen: line 0,1 dip -8 @128,72 0-22 ; line 3,4,5 slide 0,9 0-22 ; line 0,1 dip 58 @128,72 20-85 ; line 3,4,5 slide 0,-65 20-85 ; fill 0,1,2,5 dip 45 @128,40 10-90 ; fill 3,4 slide 0,-65 10-90
+pencil-line: all shake 0,-9 5-80 ; 1,2,3 slide 16,0 0-90 ; 0 slide 16,0 0-90
+air-traffic-control: 1 pinch 88 @128,24 0-48 ; 1 pinch -50 @128,24 24-72 ; 1 pinch 88 @128,24 50-98
+amazon-logo: 2 flow -1 0-80 ; 0 jab 9,-4 45-98
+apple-logo: 1 swing 20 @136,40 0-100
+address-book-tabs: 1/0 slide 0,16 0-70 ; 3,4 slide 0,-10 30-92 ; 3,4 pop 14 @112,144 30-92
+bandaids: 0,2,3 tilt -36 @128,128 0-78 ; 1 tilt 14 @128,128 10-90
+at: line 1 draw 0-90 ; line 0 pop 16 47-95 ; fill 0 draw 0-90
+browser: line 1 draw 0-90 ; fill all pop -45 @128,208 0-88
+barn: 2,3,4 pinch 74 @72,160 0-92
+arrows-split: line 2,3 flow 1 0-75 ; line 0,1 jab 0,10 45-100 ; fill 0,1 jab 0,12 20-95

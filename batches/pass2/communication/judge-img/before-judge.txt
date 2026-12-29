@@ -1,0 +1,82 @@
+# communication: Phosphor's own category. How to write a line: docs/writing-scores.md
+address-book: all pinch 22 @56,128 0-74 ; 0,4 slide 0,-8 24-84 ; pour right on 1
+address-book-tabs: 1/0 slide 0,12 0-60 ; 3,4 jab 0,-10 22-88 ; 3,4 pop 14 @112,168 22-88 ; pour left on 1
+asterisk: 0,1,2 turn 180 @128,128 0-84 ; pour out @128,128 0-36
+asterisk-simple: 0,1,2,3,4 turn 360 @128,128 0-88 ; pour out @128,128 0-36
+at: all tilt -18 @128,128 0-76 ; 0 pop 18 @128,128 14-72 ; pour out @128,128 on 1
+broadcast: 0 pop 28 0-50 ; 1,2 pop 16 @128,128 10-64 ; 3,4 pop 9 @128,128 24-84 ; pour out @128,128 on 1
+cell-tower: 1 pop 24 @128,88 0-56 ; 2 pop 14 @128,88 18-80 ; 1/2 blink 60 10-88 ; pour up on 1
+cell-tower@bold: 2 pop 24 @128,92 0-56 ; 3 pop 14 @128,92 18-80 ; 2/3 blink 60 10-88
+chat: all pop 14 @32,232 0-60 ; all swing 8 @32,232 14-90 ; pour out @32,232 on 1
+chat-centered: all pop 14 @128,224 0-60 ; all swing 8 @128,224 14-90 ; pour out @128,224 on 1
+chat-centered-dots: all pop 10 @128,224 0-52 ; 1/0/2 slide 0,-20 18-90 ; pour out @128,224 on 1
+chat-centered-dots@bold: all pop 10 @128,224 0-52 ; 0/1 slide 0,-20 18-90
+chat-centered-slash: all pop 9 @128,224 0-54 ; 0 jab 12,13 20-84 ; pour out @128,224 on 1
+chat-centered-text: all pop 10 @128,224 0-52 ; 0/1 draw 14-90 ; pour out @128,224 on 1
+chat-circle: all pop 14 @32,224 0-60 ; all swing 8 @32,224 14-90 ; pour out @32,224 on 1
+chat-circle-dots: all pop 10 @32,224 0-52 ; 1/0/2 slide 0,-20 18-90 ; pour out @32,224 on 1
+chat-circle-dots@bold: all pop 10 @32,224 0-52 ; 0/1 slide 0,-20 18-90
+chat-circle-slash: all pop 9 @32,224 0-54 ; 0 jab 12,13 20-84 ; pour out @32,224 on 1
+chat-circle-text: all pop 10 @32,224 0-52 ; 0/1 draw 14-90 ; pour out @32,224 on 1
+chat-dots: all pop 10 @32,232 0-52 ; 1/0/2 slide 0,-20 18-90 ; pour out @32,232 on 1
+chat-dots@bold: all pop 10 @32,232 0-52 ; 0/1 slide 0,-20 18-90
+chat-slash: all pop 9 @32,232 0-54 ; 0 jab 12,13 20-84 ; pour out @32,232 on 1
+chat-teardrop: all pop 14 @40,216 0-60 ; all swing 8 @40,216 14-90 ; pour out @40,216 on 1
+chat-teardrop-dots: all pop 10 @40,216 0-52 ; 2/1/3 slide 0,-20 18-90 ; pour out @40,216 on 1
+chat-teardrop-dots@bold: all pop 10 @40,216 0-52 ; 1/2 slide 0,-20 18-90
+chat-teardrop-slash: all pop 9 @40,216 0-54 ; 0 jab 12,13 20-84 ; pour out @40,216 on 1
+chat-teardrop-text: all pop 10 @40,216 0-52 ; 0/1 draw 14-90 ; pour out @40,216 on 1
+chat-text: all pop 10 @32,232 0-52 ; 1/2 draw 14-90 ; pour out @32,232 on 1
+chats: 0 pop 10 @32,176 0-54 ; 1 slide 14,-3 0-54 ; 1 pop 13 @152,116 36-90 ; pour out @32,176 on 1
+chats-circle: 0 pop 10 @28,176 0-54 ; 1 slide 11,-6 0-54 ; 1 pop 13 @140,126 36-90 ; pour out @28,176 on 1
+chats-teardrop: 0 pop 10 @24,176 0-54 ; 1 slide 11,-5 0-54 ; 1 pop 13 @140,126 36-90 ; pour out @24,176 on 1
+cross: all slide 0,-16 0-84 ; pour up on 1
+envelope: 0 dip 50 @128,56 0-70 ; 2,3 dip -51 @128,198 0-70 ; all squash 5 @128,200 50-92 ; pour down 26-64
+envelope-open: all dip -12 @128,208 0-72 ; 3 dip 40 @128,96 8-78 ; 1,2 dip -36 @128,206 8-78 ; pour up on 1
+envelope-simple: 1 dip 75 @128,56 0-70 ; all squash 6 @128,200 50-92 ; pour down 26-64
+envelope-simple-open: all dip -12 @128,208 0-72 ; 1 dip 40 @128,96 8-78 ; pour up on 1
+export: 1,2 jab 0,-22 0-76 ; 0 dip 5 @128,216 14-60 ; pour up through on 1
+hash: 2 slide -12,0 0-76 ; 1 slide 12,0 0-76 ; 0 slide 0,-12 12-88 ; 3 slide 0,12 12-88 ; pour out @128,128 0-36
+hash-straight: 0,1,2,3 turn 90 @128,128 0-72 ; 0,1,2,3 pop 10 @128,128 40-88 ; pour right 0-36
+letter-circle-h: 1 slide -10,0 0-74 ; 2 slide 10,0 0-74 ; 3 pinch -31 0-74 ; 0 pop 5 @128,128 0-74 ; pour out @128,128 0-34
+letter-circle-p: 1 tilt -16 @104,168 0-72 ; 1 pop 12 @104,168 14-80 ; pour out @128,128 0-34
+letter-circle-v: 1 swing 18 @128,176 0-92 ; 1 pop 12 @128,176 0-60 ; pour out @128,128 0-34
+mailbox: 1 tilt 32 @160,144 0-72 ; all squash 5 @128,224 44-90 ; pour up on 1
+matrix-logo: 0 slide -14,0 0-84 ; 1 slide 14,0 0-84 ; pour out @128,128 on 1
+megaphone: all tilt 9 @200,150 0-80 ; all jab -16,0 8-88 ; pour left on 2
+megaphone-simple: all jab -14,0 0-46 ; all jab -20,0 26-86 ; pour left on 2
+numpad: 0/1/2/3/4/5/6/7/9/8 pop 60 0-90 ; pour down on 1
+paper-plane: all jab 0,-24 0-80 ; all swing 7 @128,128 24-94 ; pour up through on 1
+paper-plane-right: all jab 24,0 0-80 ; all swing 7 @128,128 24-94 ; pour right through on 1
+paper-plane-tilt: all jab 18,-18 0-80 ; all swing 7 @128,128 24-94 ; pour up-right through on 1
+peace: all swing 10 @128,32 0-92 ; pour out @128,128 on 1
+phone: 0 jab 0,-18 0-66 ; 0 swing 12 @128,128 14-92 ; pour up on 1
+phone-call: 2 swing 14 @128,128 0-84 ; 1/0 slide 9,-9 8-80 ; 1/0 blink 60 8-80 ; pour up-right on 1
+phone-disconnect: 0 jab 0,22 0-70 ; 1 slide 0,8 24-76 ; pour down on 1
+phone-incoming: 0,1 jab -18,18 0-66 ; 2 swing 12 @128,128 24-92 ; pour down-left through on 1
+phone-list: 0 tilt -8 @128,128 0-60 ; 1/2 draw 0-84 ; pour up on 1
+phone-outgoing: 2 swing 12 @128,128 0-68 ; 0,1 jab 18,-18 12-84 ; pour up-right through on 2
+phone-pause: 0 swing 10 @128,128 0-60 ; 2,1 dip 28 @176,104 20-80 ; pour up on 1
+phone-plus: 0 tilt 8 @128,128 0-66 ; 1,2 turn 90 @176,80 8-70 ; 1,2 pop 22 @176,80 8-76 ; pour up on 1
+phone-slash: 1,2 swing 8 @128,128 0-60 ; 0 jab 12,13 20-84 ; pour up on 2
+phone-transfer: 1 swing 12 @128,128 0-68 ; 0,2 jab 22,0 12-84 ; pour right through on 2
+phone-x: 0,1 turn 90 @176,80 0-60 ; 0,1 pop 22 @176,80 14-76 ; 2 jab 0,14 20-84 ; pour down on 3
+quotes: 0/1 jab 0,16 0-88 ; 0/1 tilt -9 0-88 ; pour right on 1
+radio: 1 tilt -6 @32,72 0-60 ; 2 pop 18 @160,136 0-46 ; 2 pop 30 @160,136 34-88 ; 3/4/5 pinch 34 @left 10-86 ; pour out @160,136 on 3
+radio@bold: 1 tilt -6 @32,72 0-60 ; 2 pop 18 @160,136 0-46 ; 2 pop 30 @160,136 34-88 ; 3/4 pinch 34 @left 10-86
+rss: 3 pop 40 0-46 ; 0/1/2 blink 65 6-88 ; 0/1/2 pop 9 @56,200 6-88 ; pour out @56,200 0-46
+rss-simple: 2 pop 40 0-46 ; 1/0 blink 65 6-88 ; 1/0 pop 9 @64,192 6-88 ; pour out @64,192 0-46
+share: 0,2 jab 20,-6 0-78 ; 0 pop 12 @224,104 26-84 ; pour right through on 1
+share-fat: all tilt -9 @24,200 0-72 ; all jab 20,-6 8-86 ; pour right through on 2
+share-network: 0 pop 26 0-44 ; 3 flow -1 8-62 ; 4 flow 1 8-62 ; 1,2 pop 24 34-90 ; pour right 4-56
+signature: line 1 flow 1 0-90 ; fill 1 draw 0-84 ; pour right 0-34
+star: all pop 14 @128,128 0-58 ; all swing 12 @128,128 12-92 ; pour out @128,132 on 1
+star-and-crescent: 1 pop 20 @204,128 0-60 ; 1 tilt 24 @204,128 0-76 ; 0 tilt -7 @88,128 14-84 ; pour left on 1
+star-half: all pop 14 @128,128 0-58 ; all swing 12 @128,128 12-92 ; pour right on 1
+star-of-david: 0 slide 0,10 0-78 ; 1 slide 0,-10 0-78 ; pour out @128,128 on 1
+sticker: 1 pop 26 @216,216 0-56 ; all tilt -8 @40,40 0-60 ; all squash 5 @128,216 44-90 ; pour down-right on 3
+thumbs-down: all jab 0,20 0-72 ; all tilt 14 @52,100 0-72 ; all pop 8 @156,140 20-76 ; pour down on 1
+thumbs-up: all jab 0,-20 0-72 ; all tilt -14 @52,156 0-72 ; all pop 8 @156,116 20-76 ; pour up on 1
+translate: 2,3,4,5 slide 0,-12 0-52 ; 0,1 slide 0,-12 32-88 ; 0,1 pop 12 @184,216 32-88 ; pour down-right 0-40
+voicemail: 0 pop -26 @56,176 0-84 ; 1 pop 18 @200,176 8-92 ; line 2 flow 1 0-84 ; pour right on 2
+yin-yang: all turn 360 @128,128 0-88 ; pour sweep @128,128 on 1

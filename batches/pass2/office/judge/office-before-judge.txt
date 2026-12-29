@@ -1,0 +1,140 @@
+# office: Phosphor's own category. How to write a line: docs/writing-scores.md
+# Shared ideas. File types: the letters are typed left to right and the page inks along with them; each type has its own gesture.
+# Plus fills outward from the sign, minus closes on it. Headings: the higher the level, the bigger the swell. Align: the ink goes to the margin the text goes to.
+archive: 0 slide 0,-20 0-60 ; 0 tilt -8 @128,76 8-62 ; 1,2 slide 0,8 34-88 ; pour up 16-54
+box-arrow-down: 2,3 jab 0,17 0-76 ; 3 pop 19 @128,184 12-66 ; 0,1 slide 0,8 33-83 ; pour down through on 1
+box-arrow-up: 0,1 squash 9 @128,216 0-48 ; 2,3 slide 0,-26 12-80 ; 3 pop 18 @128,104 25-75 ; pour up through on 2
+briefcase: all slide 0,-20 0-80 ; all tilt 8 @128,32 7-84 ; line 3 slide 0,9 19-79
+briefcase-metal: 1 dip 67 @128,64 0-65 ; all jab 0,-17 26-90
+cards: line 1 jab 14,-12 0-84 ; line 1 strike 8 @144,112 0-84 ; line 0 jab -12,10 0-84 ; line 0 strike -7 @112,144 0-84 ; fill all jab -12,10 0-84 ; fill all strike -7 @112,144 0-84 ; pour down-left 0-40
+cards-three: 2 slide 0,-20 0-72 ; 1 slide 0,-10 8-76 ; 0 slide 0,12 16-88 ; pour down on 3
+clipboard: line 1 dip 55 @128,40 0-68 ; fill 1 pinch 38 0-64 ; all tilt -7 @128,40 24-90 ; pour down 8-46
+clipboard-text: line 3 dip 50 @128,40 0-46 ; 1/0 draw 8-90 ; pour down 4-44
+copy: line 0 jab 14,-14 0-80 ; line 1 jab -14,14 0-80 ; fill all jab -14,14 0-80 ; pour down-left on 2
+copy-simple: line 1 jab 14,-14 0-80 ; line 0 jab -14,14 0-80 ; fill all jab -14,14 0-80 ; pour down-left on 2
+cursor-text: 0,1,2,3 slide 20,0 0-90 ; 0,1,2,3 blink 55 10-44 ; 0,1,2,3 blink 55 52-86 ; pour right 0-38
+file: all slide 0,-14 0-62 ; all tilt -6 @48,224 10-72 ; all squash 6 @128,224 50-90 ; line 1 draw 15-80 ; pour down 18-56
+file-archive: line 5/3/4 slide 0,-10 0-78 ; line 5/3/4 pop 20 0-78 ; fill all squash 6 @128,224 0-60 ; pour up 8-54
+file-archive@bold: 3/4 slide 0,-10 0-78 ; 3/4 pop 20 0-78
+file-arrow-down: 2,3 jab 0,16 0-78 ; all slide 0,9 32-90 ; pour down through on 1
+file-arrow-up: 2,3 jab 0,-16 0-78 ; all slide 0,-9 32-90 ; pour up through on 1
+file-audio: 0 jab 8,0 0-50 ; 1 slide 14,0 12-82 ; 1 pop 24 12-82 ; pour right 4-42
+file-c: 0 jab 0,12 0-70 ; 0 pop 16 @60,180 8-68 ; pour right 8-48
+file-c-sharp: 0 jab 0,10 0-60 ; 3,4,5,6 slide 0,-9 20-84 ; 3,4,5,6 pop 12 @144,176 20-84 ; pour right 10-52
+file-cloud: 2 slide 10,-12 0-78 ; 2 pop 8 @92,180 12-72 ; 1,0 slide 0,-6 32-90
+file-code: 2 jab -9,0 0-74 ; 1 jab 9,0 0-74 ; 1,2 pop 18 @128,152 15-70 ; pour out @128,152 on 1
+file-cpp: 0 jab 0,12 0-54 ; 3,4 turn 90 @128,180 12-66 ; 5,6 turn 90 @196,180 32-86 ; 3,4/5,6 pop 16 14-88 ; pour right 8-58
+file-cpp@bold: 0 jab 0,12 0-54 ; 3,4 turn 90 @128,180 12-66 ; 5,6 turn 90 @200,180 32-86 ; 3,4/5,6 pop 16 14-88
+file-css: 2/3/4 lean 18 @128,208 0-90 ; pour right 8-54
+file-csv: 0 slide -8,8 0-56 ; 1 slide 0,8 16-72 ; 4 slide 8,8 32-88 ; pour right 8-54
+file-dashed: 2/1,3/4/6/0/5 pop 26 0-90 ; pour sweep 6-46
+file-doc: 0/4/1 pop 24 @bottom 0-86 ; pour right 8-54
+file-html: 2,3,6 slide -7,0 0-76 ; 8 slide 5,0 0-76 ; 4,5/7 jab 0,11 14-86 ; pour right 10-56
+file-image: 0 dip -16 @88,224 0-68 ; 0 pop 10 @88,224 10-72 ; 1,2 slide 0,-6 32-90 ; pour up on 1
+file-ini: 0 slide 0,14 0-60 ; 1 slide 0,-10 14-74 ; 2 slide 0,14 28-88 ; pour right 8-52
+file-jpg: 4,2,3 dip 38 @128,180 0-54 ; 4,2,3 pop 11 @128,180 34-86 ; pour right 14-50
+file-js: 3/2 slide 0,-9 0-84 ; 3/2 swing 11 0-88 ; pour right 8-52
+file-jsx: 3/2 slide 0,-9 0-66 ; 3/2 swing 11 0-70 ; 4,5 tilt 26 @188,180 24-88 ; pour right 8-56
+file-lock: line 1 tilt 28 @104,184 0-62 ; 0,1 slide 0,-10 0-52 ; 0,1 jab 0,9 30-82 ; pour down on 3
+file-magnifying-glass: 2,3 slide -14,-10 0-52 ; 2,3 slide 12,8 35-88 ; 2,3 pop 18 @128,152 20-78 ; pour down-right 14-58
+file-md: 3/2 slide 0,16 0-86 ; pour right 8-50
+file-minus: 2 pinch 38 @128,152 0-68 ; all slide 0,8 16-80 ; pour in @128,152 on 1
+file-pdf: 2,3,0,1 slide 0,14 0-62 ; 2,3,0,1 pop 14 @128,180 0-62 ; pour right 4-40
+file-plus: 2,3 turn 90 @128,152 0-78 ; 2,3 pop 22 @128,152 0-68 ; all slide 0,-8 16-80 ; pour out @128,152 on 2
+file-png: 0/4/3 pop 22 0-88 ; pour right 8-54
+file-ppt: 0,1/3/2 jab 14,0 0-86 ; pour right through 10-56
+file-py: 2 lean 16 @66,208 0-72 ; 3,4 lean -16 @128,208 14-88 ; pour right 8-50
+file-rs: 1,3 tilt -13 @66,208 0-78 ; 4 tilt 13 @130,208 0-78 ; pour right 6-46
+file-sql: 3/0 jab 0,10 0-86 ; 4,5 pop 18 @136,180 12-72 ; 4,5 tilt -24 @136,180 12-80 ; pour right 8-54
+file-svg: 0,3,4 pop 17 @44,208 0-84 ; pour right 6-44
+file-text: 2/3 draw 0-88 ; pour down 4-44
+file-ts: 3,4/0 jab 0,12 0-84 ; pour right 8-54
+file-tsx: 5,6/4 jab 0,12 0-66 ; 2,3 tilt 26 @188,180 24-88 ; pour right 8-56
+file-txt: 4,5/2,3/6,7 jab 0,10 0-86 ; pour right 8-56
+file-video: 2,3 tilt -10 @80,184 0-75 ; 3 pop 20 @120,184 20-75 ; pour right on 1
+file-vue: 1 pop 20 @60,208 0-58 ; 5/0,4 jab 0,10 20-88 ; pour right 8-54
+file-x: 2,3 pop 26 @128,152 0-58 ; 2,3 tilt 12 @128,152 0-48 ; all shake 10,0 18-78 ; pour down 4-42
+file-xls: 3,4 dip -10 @68,208 0-58 ; 0 dip -17 @134,208 14-72 ; 5 dip -24 @190,208 28-88 ; pour right 8-52
+file-zip: 2 slide 12,0 0-74 ; 0 slide -12,0 0-74 ; 1 dip -16 @128,180 8-80 ; pour right 4-42
+files: line 1 jab 11,-11 0-78 ; line 1 strike 6 @80,192 0-78 ; line 0,2,3 jab -11,11 0-78 ; fill all jab -11,11 0-78 ; pour down-left 0-40
+floppy-disk: all slide 0,-20 0-81 ; 1 dip 38 @128,216 16-77 ; pour up 14-54
+floppy-disk-back: line 2 slide 22,0 0-80 ; 1 pop -40 12-76 ; pour right on 1
+folder: 0 dip 18 @128,208 0-88 ; 1 dip -72 @80,48 0-88 ; pour up on 1
+folder-dashed: 4/3/2/1/0/5 pop 26 0-90 ; pour sweep 0-40
+folder-lock: line 3 tilt 28 @208,168 0-62 ; 1,3 slide 0,-10 0-52 ; 1,3 jab 0,8 30-82 ; pour down on 3
+folder-minus: 2 pinch 38 0-68 ; all slide 0,8 16-80 ; pour in @128,144 on 1
+folder-open: line 1 lean -14 @32,208 0-90 ; fill all lean -14 @32,208 0-90 ; pour up on 1
+folder-plus: 2,3 slide 0,-21 0-57 ; 2,3 pop 30 33-88 ; pour out @128,144 on 2
+folder-simple: all lean -9 @32,208 0-88 ; all dip 12 @32,208 0-88 ; pour up 4-42
+folder-simple-dashed: 0/4/3/2/1/5 pop 26 0-90 ; pour sweep 0-40
+folder-simple-lock: line 2 tilt 28 @208,168 0-62 ; 1,2 slide 0,-10 0-52 ; 1,2 jab 0,8 30-82 ; pour down on 3
+folder-simple-minus: 1 pinch 38 0-68 ; all slide 0,8 16-80 ; pour in @128,144 on 1
+folder-simple-plus: 1,2 turn 90 @128,144 0-83 ; 1,2 pop 32 @128,144 27-90 ; pour out @128,144 on 2
+folder-simple-star: 1 tilt -19 @184,176 0-70 ; 1 pop 25 @149,151 16-87 ; pour out @184,176 on 2
+folder-simple-user: 0,1 pop 24 @192,224 0-74 ; line 1 tilt 10 @192,200 11-86 ; pour up on 1
+folder-star: 2 pop -42 0-50 ; 2 swing 16 @184,176 23-90 ; 2 pop 22 @144,144 32-90 ; pour out @184,176 on 3
+folder-user: 0,1 pop 24 @192,224 0-74 ; line 0 tilt 10 @192,200 11-86 ; pour up on 1
+folders: line 2 jab 9,-9 0-82 ; line 0,1 jab -9,9 0-82 ; line 0,1 strike -5 @32,208 0-82 ; fill all jab -9,9 0-82 ; fill all strike -5 @32,208 0-82 ; pour down-left 0-40
+folders@bold: 1 jab 9,-9 0-82 ; 0 jab -9,9 0-82 ; 0 strike -5 @28,212 0-82
+folders@light: 1 jab 9,-9 0-82 ; 0 jab -9,9 0-82 ; 0 strike -5 @32,208 0-82
+folders@thin: 1 jab 9,-9 0-82 ; 0 jab -9,9 0-82 ; 0 strike -5 @32,208 0-82
+funnel: all shake 16,0 0-70 ; all jab 0,18 42-90 ; pour down on 2
+funnel-simple: 1/0/2 pinch 38 0-88 ; 1/0/2 slide 0,12 0-88 ; pour down 0-40
+funnel-simple-x: 1/0/2 pinch 38 0-78 ; 3,4 pop 24 @192,200 32-90 ; 3,4 tilt 12 @192,200 32-84 ; pour down 0-38
+funnel-x: 0 shake 12,0 0-62 ; 0 jab 0,14 36-88 ; 1,2 turn 90 @216,192 18-87 ; pour down on 2
+kanban: line 1 slide 0,14 0-58 ; 3 slide 0,-14 25-85 ; pour right 8-56
+list: 1/0/2 slide 16,0 0-88 ; pour right 0-40
+list-bullets: 3/4/5 pop 40 0-78 ; 0/1/2 slide 12,0 12-90 ; pour right 0-40
+list-checks: line 3/4/5 draw 0-78 ; line 1/0/2 slide 10,0 16-90 ; fill all slide 0,-10 0-45 ; fill all squash 5 @128,216 40-86 ; pour right 0-40
+list-dashes: 3/4/5 jab 10,0 0-76 ; 0/1/2 slide 10,0 14-90 ; pour right 0-40
+list-numbers: 3 pop 28 @48,72 0-48 ; 1 slide 12,0 8-52 ; 4 pop 28 @56,176 34-82 ; 0/2 slide 12,0 42-90 ; pour right 0-40
+list-plus: 0/1/2 slide 10,0 0-72 ; 3,4 turn 90 @208,192 32-90 ; 3,4 pop 14 @208,192 32-90 ; pour right 0-38
+note: 0/1/2 draw 0-90 ; pour down 4-44
+note@bold: 0/1 draw 0-90
+note-blank: line 1 draw 0-84 ; all tilt -12 @40,40 0-81 ; pour down on 2
+note-pencil: 0,1 slide -16,1 0-44 ; 0,1 slide 18,-3 28-81 ; 0,1 swing 5 @96,160 7-90 ; pour down-left 10-50
+notebook: all pinch 30 @80,128 0-70 ; 0/1 draw 20-90 ; pour right on 1
+notepad: 0/1 draw 5-90 ; all swing 9 @128,32 0-88 ; pour down 4-44
+paperclip: 0 swing 10 @128,128 0-66 ; 0 jab -14,14 28-90 ; pour out 0-36
+paperclip-horizontal: line 0 swing 10 @128,128 0-66 ; line 0 jab -14,0 28-90 ; fill all swing 10 @128,128 0-66 ; fill all jab -14,0 28-90 ; pour out 0-36
+paragraph: all slide 0,14 0-48 ; all jab -18,0 24-88 ; pour left on 2
+presentation: 1 tilt 14 @156,176 0-62 ; 2 tilt -14 @100,176 0-62 ; all slide 0,-16 0-60 ; all squash 6 @128,224 50-90
+presentation-chart: 3/4/5 dip 85 @bottom 0-85 ; 0,6 pop 4 @128,184 50-90 ; pour up 0-40
+printer: 3 blink 85 0-40 ; 3 pop 28 @188,116 0-40 ; 0 dip 38 @128,80 8-62 ; 1 slide 0,24 25-90 ; pour down 22-60
+projector-screen: 3,4 slide 0,12 0-60 ; all slide 0,8 12-72 ; 3,4 swing 22 @128,184 26-90 ; pour down on 2
+projector-screen-chart: 6,7 slide 0,12 0-60 ; all slide 0,8 12-72 ; 2/3/4 dip 85 @bottom 20-90 ; pour down on 2
+push-pin: all jab -22,22 0-68 ; all swing 7 @48,208 42-90 ; pour down-left on 1
+push-pin-simple: all slide 0,-18 0-42 ; all jab 0,14 32-85 ; pour down on 2
+push-pin-simple-slash: all slide 0,-18 0-52 ; 2 jab 12,13 30-90 ; pour down 18-56
+push-pin-slash: all slide 14,-14 0-52 ; 1 jab 14,15 30-90 ; pour down-left 18-56
+sort-ascending: 1/0/2 pinch 38 @left 0-88 ; 3,4 jab 0,16 11-89 ; pour down through 4-42
+sort-descending: 2/0/1 pinch 38 @left 0-88 ; 3,4 jab 0,-16 11-89 ; pour up through 4-42
+text-aa: 0,3 pop 12 @80,192 0-52 ; 1,2 pop 20 @200,192 36-88 ; pour right 0-40
+text-align-center: 1 slide -18,0 0-68 ; 3 slide 18,0 10-80 ; pour in 12-52
+text-align-justify: 1 pinch 22 @128,104 0-68 ; 3 pinch 34 @128,184 10-80 ; pour out 12-52
+text-align-left: 1 slide 28,0 0-68 ; 3 slide 28,0 12-80 ; pour left 12-54
+text-align-right: 1 slide -28,0 0-68 ; 3 slide -28,0 12-80 ; pour right 12-54
+text-b: 0 pop 14 @128,128 0-65 ; 0 pinch -10 @128,128 10-70 ; 0 squash 6 @128,200 50-90 ; pour right 0-40
+text-columns: 0,1,2,3 slide -10,0 0-70 ; 4,5,6,7 slide 10,0 0-70 ; 0,4/1,5/2,6/3,7 pinch 14 0-88 ; pour out on 1
+text-h: 0,1,2 pop 14 @56,200 0-68 ; 0,1,2 squash 7 @128,200 44-90 ; pour right 0-40
+text-h-one: 0,1,2 pop 14 @40,176 0-60 ; 3 pop 40 @216,208 32-90 ; pour right 0-36
+text-h-two: 0,1,2 pop 12 @40,176 0-60 ; 3 pop 34 @216,208 32-90 ; pour right 0-36
+text-h-three: 0,1,2 pop 10 @40,176 0-60 ; 3 pop 28 @216,208 32-90 ; pour right 0-36
+text-h-four: 0,1,2 pop 8 @40,176 0-60 ; 3 pop 23 @216,208 32-90 ; pour right 0-36
+text-h-five: 0,1,2 pop 7 @40,176 0-60 ; 3 pop 18 @216,208 32-90 ; pour right 0-36
+text-h-six: 0,1,2 pop 6 @40,176 0-60 ; 3,4 pop 14 @216,208 32-90 ; pour right 0-36
+text-indent: 3 jab 18,0 0-68 ; 1,0 slide 14,0 16-84 ; pour right through on 1
+text-italic: 0,1,2 lean 14 @104,200 0-85 ; 0,1,2 pop 6 @128,128 15-70 ; pour right 0-40
+text-outdent: 3 jab -18,0 0-68 ; 1,0 slide -14,0 16-84 ; pour left through on 1
+text-strikethrough: 0 draw 0-76 ; 1,2 shake 6,0 36-84 ; pour right 0-40
+text-subscript: 1,2 pop 8 @92,116 0-50 ; 0 jab 0,14 22-90 ; 0 pop -14 @216,160 28-84 ; pour down 0-38
+text-superscript: 1,2 pop 8 @92,140 0-50 ; 0 jab 0,-14 22-90 ; 0 pop -14 @216,96 28-84 ; pour up 0-38
+text-t: 0,1,2 slide 0,-10 0-48 ; 0,1,2 squash 7 @128,200 36-86 ; pour right 0-40
+text-t-slash: 0 draw 0-74 ; 1,2,3,4,5 shake 7,0 36-86 ; pour right 0-40
+text-underline: 1 pop 10 @128,128 0-55 ; 0 draw 15-88 ; pour right 0-40
+textbox: 3,4 pop 28 @64,128 0-42 ; 0 slide 12,0 10-60 ; 0 blink 85 24-56 ; 0 blink 85 58-90 ; pour right 8-46
+trash: 0,4 tilt -24 @56,56 0-85 ; 1,2 slide 0,14 10-72 ; pour up 8-48
+trash-simple: 0,1 slide 0,-19 0-80 ; 0,1 tilt 7 @128,56 5-77 ; 2 squash 5 @128,216 40-88 ; pour up 8-48
+tray: 1 slide 0,18 0-70 ; all jab 0,10 30-90 ; pour down on 1
+tray-arrow-down: 1,3 slide 0,-12 0-42 ; 1,3 jab 0,11 22-84 ; line 2 slide 0,8 38-87 ; pour down through on 2
+tray-arrow-up: 1,3 jab 0,-14 0-78 ; line 2 slide 0,-8 24-80 ; pour up through on 1

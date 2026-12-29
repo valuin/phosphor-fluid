@@ -1,0 +1,3 @@
+// node set.mjs <scores.txt> <lines.txt> : replaces the lines with the same names, reports any it cannot find
+import { readFileSync, writeFileSync } from 'node:fs'; const [f, l] = process.argv.slice(2); let s = readFileSync(f, 'utf8').split('\n'); const k = x => x.split(':')[0];
+for (const n of readFileSync(l, 'utf8').split('\n').filter(x => x.trim() && x[0] !== '#')) { const i = s.findIndex(x => k(x) === k(n)); if (n.endsWith(': DELETE')) { if (i >= 0) s.splice(i, 1); } else if (i >= 0) s[i] = n; else { const b = s.findLastIndex(x => k(x).split('@')[0] === k(n).split('@')[0]); if (b < 0) console.log('missing', k(n)); else s.splice(b + 1, 0, n); } } writeFileSync(f, s.join('\n'));

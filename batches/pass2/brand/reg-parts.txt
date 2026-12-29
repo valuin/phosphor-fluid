@@ -1,0 +1,74 @@
+amazon-logo  0[208,168,240,200] 1[80,88,168,176] 2[32,168,240,224] 3[85,40,168,176]  | filled: cut out, moves on its own 0,1,2,3
+android-logo  0[152,136,176,160] 1[80,136,104,160] 2[24,56,232,192] 3[32,48,63,79] 4[193,48,224,79]  | filled: solid 2; ink line 3,4; cut out, moves on its own 0,1
+angular-logo  0[32,32,224,232] 1[88,88,168,160] 2[101,136,155,136]  | filled: solid 0; cut out, moves on its own 1,2
+app-store-logo  0[147,104,208,208] 1[104,32,128,73] 2[48,192,57,208] 3[76,32,152,160] 4[180,160,232,160] 5[24,160,142,160]  | filled: cut out, moves on its own 0,1,2,3,4,5
+apple-logo  0[24,56,216,216] 1[136,8,168,32]  | filled: solid 0,1
+apple-podcasts-logo  0[104,96,152,144] 1[96,144,160,224] 2[64,64,192,145] 3[32,32,224,208]  | filled: solid 0,1,2,3
+behance-logo  0[168,80,232,80] 1[32,64,128,192] 2[160,112,240,192]  | filled: cut out, moves on its own 0,1,2
+coda-logo  0[48,40,208,216]  | filled: solid 0
+codepen-logo  0[232,96,232,160] 1[24,96,24,160] 2[128,40,128,104] 3[128,152,128,216] 4[24,104,232,216] 5[24,40,232,152]  | filled: solid 4,5; ink line 0,1,2; absent 3
+codesandbox-logo  0[32,24,224,232] 1[128,128,128,232] 2[32,126,80,207] 3[176,126,224,207] 4[83,47,173,72] 5[33,76,223,128]  | filled: solid 0,2,3,4; ink line 1,5
+dev-to-logo  0[16,64,240,192] 1[120,96,144,160] 2[120,128,136,128] 3[172,96,208,160] 4[56,96,88,160]  | filled: solid 0; cut out, moves on its own 1,2,3,4
+discord-logo  0[80,128,104,152] 1[152,128,176,152] 2[147,48,240,216] 3[16,48,109,216] 4[80,72,176,78] 5[80,178,176,184]  | filled: solid 2,3; cut out, moves on its own 0,1; absent 4,5
+dribbble-logo  0[32,32,224,224] 1[71,128,224,205] 2[34,53,188,112] 3[86,42,165,218]  | filled: solid 0; cut out, moves on its own 1,2,3
+dropbox-logo  0[24,48,128,120] 1[128,48,232,120] 2[24,120,128,192] 3[128,120,232,192] 4[104,211,152,228]  | filled: solid 0,1,2,3,4
+facebook-logo  0[32,32,224,224] 1[128,88,168,224] 2[96,144,160,144]  | filled: solid 0; cut out, moves on its own 1,2
+fediverse-logo  0[128,24,168,64] 1[192,104,232,144] 2[136,192,176,232] 3[36,164,76,204] 4[32,64,72,104] 5[167,141,201,195] 6[160,60,200,108] 7[70,52,130,76] 8[128,125,192,128] 9[128,63,143,128] 10[69,94,128,128] 11[128,128,150,193] 12[75,189,137,207] 13[72,128,128,172] 14[53,104,55,164]  | filled: solid 0,1,2,3,4,7; ink line 5,6,8,9,10,11,12,13,14
+figma-logo  0[136,96,200,160] 1[136,32,200,96] 2[64,32,136,96] 3[64,96,136,160] 4[64,160,136,232]  | filled: solid 0,2,4; ink line 1,3
+framer-logo  0[56,40,200,240]  | filled: solid 0
+github-logo  0[64,32,208,160] 1[104,160,168,232] 2[8,144,104,208]  | filled: solid 0,1,2
+gitlab-logo  0[93,111,220,200] 1[36,111,163,200] 2[32,40,224,224]  | filled: solid 1,2; ink line 0
+gitlab-logo-simple  0[32,40,224,224]  | filled: solid 0
+goodreads-logo  0[72,32,184,168] 1[80,32,184,224]  | filled: cut out, moves on its own 0,1
+google-chrome-logo  0[32,32,224,224] 1[88,88,168,168] 2[128,88,215,88] 3[119,148,163,224] 4[50,72,93,148]  | filled: solid 0,1; ink line 2,3,4
+google-drive-logo  0[24,32,232,208] 1[55,33,159,207] 2[97,33,201,207] 3[24,152,232,152]  | filled: solid 0,2; ink line 1,3
+google-logo  0[40,40,216,216]  | filled: cut out, moves on its own 0
+google-photos-logo  0[128,24,192,128] 1[24,64,128,128] 2[64,128,128,232] 3[128,128,232,192]  | filled: solid 0,2; ink line 1,3
+google-play-logo  0[56,24,240,232] 1[58,26,192,160] 2[58,96,192,230]  | filled: solid 0,2; ink line 1
+google-podcasts-logo  0[128,16,128,48] 1[176,64,176,96] 2[128,208,128,240] 3[128,88,128,168] 4[80,64,80,120] 5[176,136,176,192] 6[32,112,32,144] 7[80,160,80,192] 8[224,112,224,144]  | filled: cut out, moves on its own 0,1,2,3,4,5,6,7,8
+instagram-logo  0[88,88,168,168] 1[32,32,224,224] 2[168,64,192,88]  | filled: solid 1; cut out, moves on its own 0,2
+lastfm-logo  0[16,72,240,192]  | filled: cut out, moves on its own 0
+linkedin-logo  0[32,32,224,224] 1[120,112,120,176] 2[88,112,88,176] 3[120,112,176,176] 4[76,72,100,96]  | filled: solid 0; cut out, moves on its own 1,2,3,4
+linktree-logo  0[128,160,128,232] 1[72,48,184,160] 2[72,48,184,160] 3[48,104,208,104] 4[128,24,128,96]  | filled: cut out, moves on its own 0,1,2,3,4
+linux-logo  0[32,24,224,208] 1[88,88,112,112] 2[144,88,168,112] 3[96,136,160,152] 4[88,184,168,208]  | filled: solid 0; cut out, moves on its own 1,2,3,4
+mastodon-logo  0[40,40,216,224] 1[80,80,128,136] 2[128,80,176,136]  | filled: solid 0; cut out, moves on its own 1,2
+medium-logo  0[16,72,128,184] 1[160,72,208,184] 2[240,72,240,184]  | filled: solid 0,1; ink line 2
+messenger-logo  0[80,112,176,144] 1[32,32,224,224]  | filled: solid 1; cut out, moves on its own 0
+meta-logo  0[24,56,232,200]  | filled: cut out, moves on its own 0
+microsoft-excel-logo  0[152,96,208,96] 1[152,160,208,160] 2[64,32,208,224] 3[136,184,136,224] 4[136,32,136,72] 5[32,72,152,184] 6[72,104,112,152] 7[72,104,112,152]  | filled: solid 2,5; ink line 0,1,3,4; cut out, moves on its own 6,7
+microsoft-outlook-logo  0[32,72,144,184] 1[64,104,112,152] 2[80,112,224,216] 3[104,40,200,129] 4[144,158,221,214] 5[152,112,224,164]  | filled: solid 0,2; ink line 3,4,5; cut out, moves on its own 1
+microsoft-powerpoint-logo  0[136,184,136,224] 1[136,32,136,72] 2[152,128,232,128] 3[32,72,152,184] 4[80,104,112,152] 5[58,32,232,224]  | filled: solid 3,5; ink line 0,1,2; cut out, moves on its own 4
+microsoft-teams-logo  0[32,72,144,184] 1[82,88,192,224] 2[72,104,104,104] 3[88,104,88,152] 4[184,88,224,184] 5[104,24,168,87] 6[167,40,208,88]  | filled: solid 0,1,4,5,6; cut out, moves on its own 2,3
+microsoft-word-logo  0[152,96,208,96] 1[152,160,208,160] 2[64,32,208,224] 3[64,104,120,152] 4[32,72,152,184]  | filled: solid 2,4; ink line 0,1; cut out, moves on its own 3
+notion-logo  0[40,48,192,208] 1[40,208,88,208] 2[168,48,216,48] 3[64,48,192,208]  | filled: solid 0,3; ink line 1,2
+ny-times-logo  0[160,136,184,160] 1[96,129,96,217] 2[49,112,128,224] 3[48,64,204,224] 4[40,40,216,96]  | filled: solid 0,2,3,4; ink line 1
+open-ai-logo  0[104,45,221,142] 1[72,24,161,156] 2[28,59,152,174] 3[35,114,152,211] 4[95,100,184,232] 5[104,82,229,197]  | filled: solid 0,1,2,3,4,5
+patreon-logo  0[48,32,224,232]  | filled: solid 0
+paypal-logo  0[40,32,192,192] 1[80,80,224,224]  | filled: solid 0,1
+phosphor-logo  0[72,40,144,168] 1[72,168,144,240] 2[72,40,144,168] 3[144,40,216,168]  | filled: solid 0; ink line 1,2,3
+pinterest-logo  0[96,88,128,224] 1[56,32,216,184]  | filled: solid 1; absent 0
+read-cv-logo  0[39,23,217,233] 1[97,60,180,74] 2[92,91,175,106] 3[86,123,128,130]  | filled: solid 0; cut out, moves on its own 1,2,3
+reddit-logo  0[168,16,200,48] 1[128,24,168,72] 2[16,72,240,216] 3[72,112,104,144] 4[152,112,184,144] 5[96,176,160,184]  | filled: solid 0,1,2; cut out, moves on its own 3,4,5
+replit-logo  0[64,32,224,224]  | filled: solid 0
+sketch-logo  0[16,40,240,224] 1[80,40,176,224] 2[16,104,240,104]  | filled: solid 0,1; ink line 2
+skype-logo  0[96,80,160,176] 1[32,32,224,224]  | filled: solid 1; cut out, moves on its own 0
+slack-logo  0[32,80,128,128] 1[80,32,128,80] 2[128,32,176,128] 3[176,80,224,128] 4[128,128,224,176] 5[128,176,176,224] 6[80,128,128,224] 7[32,128,80,176]  | filled: solid 1,2,3,5,6,7; absent 0,4
+snapchat-logo  0[16,24,240,224] 1[40,112,66,123] 2[190,112,216,123]  | filled: solid 0; ink line 1,2
+soundcloud-logo  0[16,120,16,168] 1[48,96,48,192] 2[80,88,80,192] 3[112,56,112,192] 4[144,48,248,192]  | filled: solid 4; ink line 0,1,2,3
+spotify-logo  0[32,32,224,224] 1[104,160,152,166] 2[72,96,184,110] 3[88,128,168,138]  | filled: solid 0; cut out, moves on its own 1,2,3
+square-logo  0[40,40,216,216] 1[96,96,160,160]  | filled: solid 1; ink line 0
+stack-overflow-logo  0[48,152,208,216] 1[88,176,168,176] 2[95,123,172,144] 3[115,74,185,114] 4[148,32,204,88]  | filled: cut out, moves on its own 0,1,2,3,4
+steam-logo  0[32,32,224,224] 1[128,80,184,136] 2[80,144,120,184] 3[85,90,134,151] 4[113,130,174,179] 5[36,100,86,150]  | filled: solid 0; cut out, moves on its own 1,3,4,5; absent 2
+stripe-logo  0[96,80,160,176] 1[40,40,216,216]  | filled: solid 1; cut out, moves on its own 0
+telegram-logo  0[16,32,224,216] 1[80,32,223,135] 2[80,135,124,208]  | filled: solid 0,1,2
+threads-logo  0[48,32,200,224]  | filled: cut out, moves on its own 0
+tidal-logo  0[8,56,88,136] 1[88,56,168,136] 2[88,136,168,216] 3[168,56,248,136]  | filled: solid 0,1,2,3
+tiktok-logo  0[32,24,224,224]  | filled: solid 0
+tumblr-logo  0[64,24,192,232]  | filled: solid 0
+twitch-logo  0[40,40,216,240] 1[168,88,168,136] 2[120,88,120,136]  | filled: solid 0; cut out, moves on its own 1,2
+twitter-logo  0[40,48,240,224]  | filled: solid 0
+wechat-logo  0[120,128,144,152] 1[176,128,200,152] 2[88,80,232,224] 3[24,32,164,176]  | filled: solid 2; ink line 3; cut out, moves on its own 0,1
+whatsapp-logo  0[72,72,184,184] 1[32,32,224,224]  | filled: solid 1; cut out, moves on its own 0
+windows-logo  0[128,144,208,216] 1[32,144,96,196] 2[128,40,208,112] 3[32,60,96,112]  | filled: solid 0,1,2,3
+x-logo  0[48,40,208,216] 1[48,144,114,216] 2[142,40,208,112]  | filled: solid 0,1; ink line 2
+youtube-logo  0[112,96,160,160] 1[24,48,232,208]  | filled: solid 1; cut out, moves on its own 0

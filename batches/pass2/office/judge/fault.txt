@@ -1,0 +1,4 @@
+list-plus: 3,4 turn 90 @208,192 0-90 ; pour right 0-38
+text-h-four: 3 pop 40 @216,208 0-90
+text-h-five: 3 pop 40 @216,208 0-90
+text-h-six: 3,4 pop 40 @216,208 0-90

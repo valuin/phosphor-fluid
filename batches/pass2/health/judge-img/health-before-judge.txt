@@ -1,0 +1,31 @@
+# health: Phosphor's own category. How to write a line: docs/writing-scores.md
+# Medical signs move once and firmly. Hearts beat twice, small then large, and the ink lands on the large beat. Vehicles drive the way they face. Liquids rise with a wet edge.
+ambulance: all jab 18,0 0-76 ; all tilt -4 @192,216 10-60 ; 4,5 pop 30 @112,120 28-88 ; pour right through on 1
+asclepius: 1,2,3 pinch 30 @128,128 0-86 ; pour up on 1
+bandaids: 0,2,3 tilt -24 @128,128 0-78 ; all pop -8 @128,128 30-86 ; pour down-right on 1
+bandaids@bold: 0 tilt -24 @128,128 0-78 ; all pop -8 @128,128 30-86
+barbell: all slide 0,-26 0-80 ; 0,3,6 tilt -7 @96,128 8-88 ; 1,2,5 tilt 7 @160,128 8-88 ; pour up on 1
+bed: 0,3 dip 26 @128,168 0-62 ; 0,3 dip 10 @128,168 46-90 ; pour left on 1
+brain: line 0,2,5 pop 10 @128,128 0-56 ; line 1,3,4 pop 10 @128,128 28-88 ; fill all pop 9 @128,128 28-88 ; pour right on 2
+dna: all pinch 58 @128,128 0-88 ; pour up on 1
+face-mask: all pop 8 @128,128 0-80 ; 1 slide 0,-8 10-78 ; 2 slide 0,8 10-78 ; pour out @128,128 on 1
+fire-truck: all jab 14,0 0-68 ; 6,7,8,9,10 tilt 20 @152,104 20-90 ; pour right through on 1
+first-aid: all pop 14 @128,128 0-72 ; pour out @128,128 on 1
+first-aid-kit: all slide 0,-14 0-60 ; 2,3 pop 35 @128,136 18-80 ; pour out @128,136 on 2
+flask: all tilt -14 @128,170 0-80 ; line 2 swing 16 @128,164 8-90 ; pour up wet 10-60
+hand-heart: 2 pop 8 @148,137 0-44 ; 2 pop 15 @148,137 32-86 ; all slide 0,-10 10-84 ; pour out @148,137 on 2
+hand-soap: 2 slide 0,21 0-72 ; 3 dip 53 @128,64 0-72 ; pour up wet 10-50
+heartbeat: 0 draw 0-75 ; 0,1 pop 6 @128,128 0-42 ; 0,1 pop 12 @128,128 32-84 ; pour out @128,128 on 3
+lifebuoy: all slide 0,-12 0-50 ; all slide 0,8 40-90 ; all swing 16 @128,128 0-90 ; pour up on 1
+microscope: 2 slide 0,16 0-70 ; 1 slide -22,0 18-86 ; 2 slide 0,10 52-90 ; pour down on 1
+pill: all swing 20 @128,128 0-90 ; pour down-left 6-46
+prescription: 0 pop 13 @72,144 0-48 ; 1/2 draw 26-88 ; pour right 0-36
+pulse: line 0 flow 1 0-86 ; fill 0 draw 4-80 ; pour right 0-36
+stethoscope: 0,1 pop 16 @208,160 0-42 ; 0,1 pop 32 @208,160 34-88 ; 3 pinch 12 @104,140 10-88 ; pour out @208,160 on 2
+stethoscope@bold: 0 pop 14 @208,160 0-42 ; 0 pop 24 @208,160 34-88 ; 2 pinch 12 @104,140 10-88
+syringe: 0,5 slide -24,24 0-80 ; all slide -8,8 22-86 ; pour down-left wet on 1
+test-tube: all swing 16 @128,128 0-90 ; line 1 dip 35 @120,136 15-80 ; pour up wet 8-60
+toilet: 1 slide 0,8 0-44 ; all shake 9,0 24-88 ; pour down wet 18-62
+toilet-paper: 3,4,5 slide 0,46 0-88 ; line 2 dip -8 @148,40 0-88 ; pour down on 1
+tooth: 0,1 pop 30 0-46 ; all swing 8 @128,204 6-90
+virus: all tilt 16 @128,128 0-82 ; all pop 8 @128,128 0-76 ; 1/2/3 pop 32 8-90 ; pour out @128,128 on 1

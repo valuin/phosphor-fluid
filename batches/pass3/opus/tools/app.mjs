@@ -1,0 +1,8 @@
+// node tools/app.mjs <18|19> [base] : an app folder in out/ with React from the local package cache and the built package, its library files replaced by the changed ones (or, with base, by the untouched ones).
+import { execFileSync } from 'node:child_process'; import { existsSync, mkdirSync, writeFileSync } from 'node:fs'; import { homedir } from 'node:os'; import { fileURLToPath } from 'node:url';
+const [v, from = 'src'] = process.argv.slice(2), at = p => fileURLToPath(new URL('../' + p, import.meta.url)), app = at(`out/app${v}${from === 'src' ? '' : '-' + from}`), cache = homedir() + '/.bun/install/cache/', nm = app + '/node_modules';
+const copy = (a, b) => existsSync(b) || execFileSync('cp', ['-Rc', a, b]); mkdirSync(nm + '/@phosphor-icons', { recursive: true });
+const [r, s] = v === '18' ? ['18.3.1', '0.23.2'] : ['19.3.1', '0.28.0']; for (const [n, x] of [['react', r], ['react-dom', r], ['scheduler', s], ['@phosphor-icons/react', '2.1.10'], ['loose-envify', '1.4.0'], ['js-tokens', '4.0.0']]) existsSync(cache + n + '@' + x + '@@@1') && copy(cache + n + '@' + x + '@@@1', nm + '/' + n);
+copy(at('../../../dist/package'), nm + '/afterglow-icons'); writeFileSync(app + '/package.json', '{"type":"module"}');
+const LIB = { base: 'react/base', stage: 'react/stage', score: 'score', art: 'react/art', ssr: 'react/ssr', motion: 'react/motion', index: 'react/lib', listen: 'listen', player: 'player', cut: 'compile/cut' };
+for (const [f, src] of Object.entries(LIB)) writeFileSync(`${nm}/afterglow-icons/dist/lib/${f}.js`, (f === 'base' ? '"use client";\n' : '') + execFileSync('bun', ['build', '--no-bundle', '--minify', at(`${from}/${src}.js`)], { encoding: 'utf8' }).replace(/(["'])\.\.?\/(?:compile\/)?(\w+)\.js\1/g, '"./$2.js"')); console.log(app);

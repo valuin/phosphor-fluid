@@ -1,0 +1,9 @@
+user-check: 0,1 lean 9 @108,200 0-60 ; line 2 draw 10-78 ; 2 pop 16 @240,144 44-90 ; pour right on 2
+user-gear: 2,3,4,5,6,7,8 turn 180 @224,136 0-84 ; 0,1 lean 9 @108,200 8-80 ; pour sweep @224,136 on 1
+user-sound: 0,1 lean 9 @108,208 0-60 ; 2/3 slide 6,0 10-84 ; 2/3 pop 16 10-84 ; pour right on 2
+user-rectangle: 0,2 lean 13 @128,208 0-76
+user-square: 0,2 lean -13 @128,216 0-76
+users: 0,1 lean -9 @84,208 0-76 ; line 2,3 lean 7 @200,208 10-84
+users-four: 1/4/2/0 dip 30 @bottom 0-86
+hands-clapping: 3,4,8 strike 5 @80,208 0-70 ; line 5,6,7 strike -5 @148,184 0-70 ; fill 5,6,7 strike 5 @80,208 0-70 ; 0,1,2 pop -26 @164,76 0-66 ; pour out @128,128 on 1
+smiley-blank: 1,2 slide -22,0 0-70 ; all slide -8,0 10-76 ; 1,2 dip 64 50-86

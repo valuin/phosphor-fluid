@@ -1,0 +1,76 @@
+# weather: Phosphor's own category. How to write a line: docs/writing-scores.md
+# Shared ideas. Rain, snow, bolts and acorns come from above, so does their ink. Whatever grows bends at the foot and inks from the root. Fire licks upward, wet. Things that fly or swim fill the way they go and leave through the nose.
+# Lights pour out of their source. Petals and leaves open round the flower in the order of the sweep. Thermometers fill from the bulb. Animals and rocks have no pour: nothing in the picture fills them. A cloud with a sun or moon behind it is one shape when filled, so the pair drifts together; only the outline moon rocks.
+acorn: all jab 0,16 0-62 ; 1,2 slide 0,-12 30-84 ; all squash 7 @128,240 32-86 ; pour down on 1
+atom: all tilt 20 @128,128 0-86 ; 2 pop 50 @128,128 10-80 ; pour out @128,128 on 2
+bird: all tilt 12 @104,216 0-66 ; 0 dip 90 18-54 ; 2 tilt 12 @55,216 32-90
+bone: all slide 0,-16 0-66 ; all swing 15 @128,128 0-90
+butterfly: all slide 0,-14 6-88 ; all pinch 46 @128,128 0-48 ; all pinch 34 @128,128 42-90 ; pour out @128,120 14-54
+cactus: 1 lean 8 @136,216 0-88 ; 1 dip -6 @136,216 0-70 ; pour up on 2
+campfire: 3 lean 11 @128,160 0-55 ; 3 lean -9 @128,160 42-90 ; 2 pop 26 @128,160 10-80 ; pour up wet 6-50
+cat: all tilt 11 @128,224 0-80 ; 1,2 dip 88 14-62 ; 0,4 pop 18 @128,192 42-86
+cloud: all slide 18,0 0-88 ; all dip -8 @128,208 10-86 ; pour right through on 1
+cloud-fog: 3 slide 12,0 0-88 ; 0,1 slide -30,0 0-84 ; 2 slide 34,0 8-90 ; pour right through on 1
+cloud-lightning: 1 blink 100 0-30 ; all jab 0,14 8-66 ; 1 pop 16 @132,160 34-88 ; pour down on 2
+cloud-moon: all slide 12,0 0-84 ; all dip -6 @128,216 10-86 ; line 0 swing 10 @128,128 24-92 ; pour right through on 1
+cloud-rain: 2 dip 9 @128,160 0-60 ; 0/1 slide 13,-19 0-84 ; 0/1 blink 95 0-62 ; 0/1 slide -8,12 27-90 ; pour down wet 5-52
+cloud-snow: 5 slide 8,0 0-86 ; 0,2/1/3,4 slide 0,-18 0-84 ; 0,2/1/3,4 blink 90 0-62 ; 1/2,3/0,4 slide -14,0 19-90 ; pour down 5-52
+cloud-snow@bold: 3 slide 8,0 0-86 ; 2/0/1 slide 0,-18 0-84 ; 2/0/1 blink 90 0-62 ; 1/2,0 slide -14,0 19-90
+cloud-sun: all slide 12,0 0-84 ; 0,1,2,3 pop 24 @94,96 8-88 ; 2/1/0/3 pop 30 0-88 ; pour out @94,96 on 1
+clover: all lean 8 @208,240 0-90 ; 0/3/2/1 pop 16 @128,120 0-86 ; pour sweep @128,120 4-66
+cow: 4,5 dip 92 6-50 ; 2/3 pop 40 20-80 ; 6 swing -13 @178,96 0-84 ; 7 swing 13 @78,96 0-84 ; all tilt 5 @128,192 16-88
+cow@bold: 2,3 dip 92 6-50 ; 4 swing -11 @178,96 0-84 ; all tilt 6 @128,192 20-90
+dog: all tilt 15 @128,132 0-88 ; 5,6 dip 90 18-54
+dog@bold: all tilt 15 @128,132 0-88 ; 0,1 dip 90 18-54
+drop: all jab 0,16 0-60 ; all squash 9 @128,224 34-90 ; 1 pop 20 @156,172 34-88 ; pour up wet on 2
+drop-simple: all jab 0,16 0-60 ; all squash 9 @128,224 34-90 ; pour up wet on 2
+feather: all slide 0,-16 0-74 ; all slide 12,0 18-90 ; all swing 11 @128,128 0-90 ; pour up-right 6-46
+fire: all lean 10 @128,224 0-52 ; all lean -8 @128,224 42-90 ; all dip -9 @128,224 10-65 ; 0 pop 26 15-78 ; pour up wet 6-50
+fire-simple: all lean -10 @128,224 0-52 ; all lean 8 @128,224 42-90 ; all dip -11 @128,224 6-60 ; pour up wet 6-50
+fish: all jab 14,-14 0-80 ; all swing 10 @144,112 0-90 ; 0 dip 80 15-55 ; pour up-right through on 1
+fish-simple: all jab 14,-14 0-80 ; all swing -10 @144,112 0-90 ; pour up-right through on 1
+flame: all lean 11 @128,224 0-88 ; 1 dip -16 @128,224 6-60 ; all dip -7 @128,224 10-70 ; pour up wet 6-50
+flower: 1/6/5/4/3/2 pop 18 @128,128 0-80 ; 0 pop 24 50-90 ; pour sweep @128,128 6-62
+flower-lotus: 3 tilt 12 @128,200 0-80 ; 4 tilt -12 @128,200 0-80 ; 1 tilt -8 @128,200 8-88 ; 2 tilt 8 @128,200 8-88 ; pour out @128,200 on 1
+flower-tulip: all lean 10 @128,232 0-88 ; 4 dip -21 @128,66 16-88 ; pour up on 1
+hurricane: all turn -180 @128,128 0-88 ; 0 pop 24 @128,128 20-80 ; pour unsweep @128,128 4-60
+island: 1,2,3,4,5,6 lean 10 @128,192 0-88 ; 2,3,4,5,6 swing 12 @176,72 12-90 ; 7 slide 0,-14 0-80 ; pour up on 3
+leaf: all lean 12 @40,216 0-72 ; all swing -8 @40,216 32-90 ; pour up-right on 1
+log: all slide -8,0 0-46 ; all tilt -4 @80,200 0-46 ; all slide 12,0 38-90 ; all tilt 6 @180,200 38-90
+meteor: all jab -18,18 0-88 ; 4/2/1/3 slide 14,-14 8-80 ; pour down-left through on 1
+moon: 0 slide 0,-14 0-80 ; 0 swing 15 @128,128 0-90 ; pour left on 1
+moon-stars: 4 slide 0,-10 0-80 ; 4 swing 12 @128,128 0-90 ; 2,3/0,1 pop 34 14-88 ; pour left on 1
+mountains: 0 slide -34,-10 0-88 ; 0 pop 14 20-80
+paw-print: all jab 0,13 0-62 ; 0,1,2,3 pop 13 @128,176 28-88 ; 4 squash 8 @128,216 30-86 ; pour down on 1
+planet: all slide 0,-12 0-76 ; all tilt -13 @128,128 0-84
+plant: all lean 7 @120,224 0-84 ; 1,2 tilt -12 @120,192 12-84 ; pour up on 1
+rabbit: 4 swing -15 @96,112 0-84 ; 3 swing 15 @160,112 8-90 ; 2 shake 0,6 15-72 ; 0,1 dip 88 40-76
+rainbow: line 2/1/0 flow -1 0-88 ; all pop 8 @128,184 0-76 ; pour right 4-58
+rainbow@bold: line 0/2/1 flow -1 0-88 ; all pop 8 @128,184 0-76
+rainbow-cloud: line 1/2/3 flow 1 0-84 ; 0 pop 12 @184,200 34-90 ; 0 slide 0,-9 34-90 ; pour right 4-54
+rainbow-cloud@bold: line 3/2/1 flow 1 0-84 ; 0 pop 12 @184,200 34-90 ; 0 slide 0,-9 34-90
+shooting-star: 0 jab 20,-20 0-84 ; 0 tilt 14 8-80 ; 1/2/3 slide -14,14 6-84 ; pour up-right through on 1
+shooting-star@bold: 0 jab 20,-20 0-84 ; 0 tilt 14 8-80 ; 1/2/3 slide -14,14 6-84
+shrimp: all jab -17,5 6-84 ; all tilt -10 @128,152 6-86 ; 3 swing 15 @212,80 0-90 ; pour left through on 1
+snowflake: line all slide 0,16 34-92 ; line all turn 180 @128,128 0-88 ; fill 0,1,2,3,4,5,6,7,8 turn 180 @128,128 0-88 ; pour out 0-40
+sparkle: 0 turn 90 @112,144 0-86 ; 0 pop -16 @112,144 0-62 ; 1,3/2,4 pop 34 24-90 ; pour out @112,144 4-46
+star-four: 0 turn 90 @128,128 0-86 ; 0 pop 6 @128,128 12-70 ; pour out @128,128 on 2
+sun: 1 pop 12 @128,128 0-58 ; 0,2,3,4,5,6,7,8 pop 13 @128,128 14-78 ; 0,2,3,4,5,6,7,8 turn 90 @128,128 0-88 ; pour out @128,128 4-46
+sun-dim: 1 pop -12 @128,128 0-70 ; 0,2,3,4,5,6,7,8 pop -22 @128,128 6-80 ; 0,2,3,4,5,6,7,8 turn 90 @128,128 0-88 ; pour out @128,128 4-46
+sun-horizon: 2 dip 55 @128,160 0-74 ; 4/3/6/5 pop -20 @128,160 5-85 ; 1 pinch 20 @128,200 10-85 ; pour up 26-72
+thermometer: 1 dip -55 @120,160 0-72 ; 1,2,3 pop 6 @120,184 8-76 ; 0 pop 34 40-90 ; pour up on 1
+thermometer@bold: 1 dip -50 @108,188 0-72 ; 1,2,3 pop 6 @108,188 8-76 ; 0 pop 34 40-90
+thermometer-cold: 0 dip 65 @120,160 0-80 ; 1,2,3,4,5 turn 360 @216,80 0-86 ; 0,6,7 shake 6,0 20-82 ; pour up 6-44
+thermometer-cold@bold: 1 dip 65 @108,160 0-80 ; 2,3,4,5,6 turn 360 @212,80 0-86 ; 0,1,7 shake 6,0 20-82
+thermometer-hot: line 0 dip 60 @120,160 0-60 ; 0,1,2 pop 8 @120,184 8-80 ; 3,4 slide 0,-15 14-88 ; pour up on 2
+thermometer-hot@bold: 0 dip 60 @108,188 0-60 ; 0,1,2 pop 8 @108,188 8-80 ; 3,4 slide 0,-15 14-88
+thermometer-simple: 0 dip -60 @128,160 0-76 ; all pop 8 @128,184 8-80 ; pour up on 1
+thermometer-simple@bold: 0 dip -55 @128,188 0-76 ; all pop 8 @128,188 8-80
+tornado: line 0/1/2/3/4/5/6 shake 25,0 0-88 ; fill all shake 13,0 0-88 ; all lean -9 @128,232 8-88 ; pour down 6-54
+tornado@bold: line 0/1/2/3/4 shake 27,0 0-88 ; all lean -9 @128,220 8-88
+tree: all lean 8 @128,232 0-88 ; line 1 tilt 14 @128,152 8-70 ; line 2 tilt -14 @128,128 14-86 ; pour up on 1
+tree-evergreen: 0 swing 10 @128,192 0-90 ; 1 lean 3 @128,240 8-90 ; pour up 4-46
+umbrella: 1,2 pinch 50 @128,136 0-70 ; all slide 0,-10 20-84 ; pour out @128,136 28-62
+umbrella-simple: 1 pinch 50 @128,136 0-70 ; all slide 0,-10 20-84 ; pour out @128,136 28-62
+waves: 2/1/0 slide 20,0 0-82 ; 2/1/0 slide -12,0 35-90 ; pour up wet 0-38
+wind: line 1/2/0 flow -1 0-88 ; 1/2/0 slide 16,0 3-86 ; pour right through on 2

@@ -1,0 +1,1 @@
+sun>moon moon>sun play>pause pause>play copy>check lock>lock-open lock-open>lock eye-slash>eye bell-slash>bell check>copy x>list minus>plus spinner>check spinner-gap>check-circle cloud-arrow-up>cloud-check download-simple>check trash>check-fat sidebar>x magnifying-glass>x heart>star gear>user caret-right>caret-down sort-ascending>sort-descending

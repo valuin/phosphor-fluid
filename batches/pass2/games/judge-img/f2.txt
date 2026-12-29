@@ -1,0 +1,4 @@
+crown: all jab 0,12 0-66 ; line 2/0/1 pop 25 30-90 ; fill all squash 6 @128,208 40-90 ; pour down on 1
+tree-palm: all lean 7 @128,224 0-88 ; 0,1 swing 6 @128,104 8-90 ; 2,3 swing 8 @128,104 14-92 ; pour up 4-50
+golf: 0,1,2 jab 22,-8 0-80 ; 3,4 swing 14 @128,248 30-92 ; pour up-right through on 1
+medal-military: all swing 5 @128,48 0-80 ; 0 swing 9 @128,152 8-92 ; pour down 4-44

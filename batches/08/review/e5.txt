@@ -1,0 +1,6 @@
+mosque: line 0 draw 0-93 ; fill 1,2 dip 45 @128,208 0-85
+map-pin-line: fill 1,2 tilt -9 @128,226 0-70 ; line all slide 0,1
+map-pin-area: 0,1 slide 0,-26 0-57 ; 2 pop -34 @128,184 0-72 ; 0 pop 30 45-95
+microsoft-outlook-logo: line 5/4 draw 0-95 ; fill 1 pop 34 0-83
+notion-logo: 0,3 slide 0,-12 0-60 ; 1,2 slide 0,12 0-60
+notches: 0 slide 26,26 0-70 ; 1 slide 26,26 10-85

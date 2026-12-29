@@ -1,0 +1,5 @@
+asclepius: line 1,2,3 pinch 30 @128,128 0-86 ; fill all pinch 24 @128,128 0-86 ; pour up on 1
+bandaids: line 0,2,3 tilt -24 @128,128 0-58 ; fill all tilt -8 @128,128 0-58 ; all pop -8 @128,128 36-88 ; pour down-right 44-80
+bandaids@bold: 0 tilt -24 @128,128 0-58 ; all pop -8 @128,128 36-88
+heartbeat: line 0 draw 0-75 ; all pop 6 @128,128 0-42 ; all pop 12 @128,128 32-84 ; pour out @128,128 on 3
+microscope: 2 slide 0,12 0-66 ; 1 slide -22,0 18-86 ; 2 slide 0,8 56-90 ; pour down on 1

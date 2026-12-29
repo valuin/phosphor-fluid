@@ -1,0 +1,7 @@
+battery-high battery-full battery-vertical-high battery-vertical-full
+cloud-arrow-up cloud-arrow-down code-block line-vertical
+barcode book-bookmark chalkboard chart-scatter cards cardholder dresser faders-horizontal file-archive film-strip dots-three door-open
+currency-inr currency-jpy currency-krw currency-ngn currency-rub currency-gbp
+selection selection-plus selection-foreground sidebar-simple solar-roof shipping-container ruler record
+paperclip-horizontal peace path projector-screen pencil-line
+air-traffic-control amazon-logo apple-logo address-book-tabs bandaids at browser barn arrows-split

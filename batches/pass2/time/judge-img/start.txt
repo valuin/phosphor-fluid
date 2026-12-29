@@ -1,0 +1,31 @@
+# time: Phosphor's own category. How to write a line: docs/writing-scores.md
+alarm: all slide 0,-10 0-70 ; all swing 12 @128,136 5-90 ; 1 shake -6,-6 5-80 ; 2 shake 6,-6 5-80 ; pour out @128,136 on 2
+calendar: 4,5 dip 80 @128,88 0-55 ; all swing 8 @128,40 42-96 ; 4/5 pop 16 50-92 ; pour down on 1
+calendar-blank: all dip 22 @128,40 0-66 ; all swing 5 @128,40 34-94 ; pour down on 1
+calendar-check: 1,2 slide 0,-12 0-45 ; 4 draw 10-85 ; 0,3 squash 5 @128,216 40-90 ; pour down on 1
+calendar-dot: 1,2 slide 0,-10 0-40 ; 4 pop 45 15-75 ; 0,3 squash 5 @128,216 45-92 ; pour down on 1
+calendar-dots: 1,2 slide 0,-10 0-40 ; 4/5/6/7/8 pop 40 10-92 ; pour down on 1
+calendar-heart: 3 pop 12 6-44 ; 3 pop 22 34-88 ; all slide 0,-8 10-68 ; pour down on 2
+calendar-minus: 4 pinch 77 @left 0-75 ; 4 slide -6,0 0-75 ; all slide 0,7 20-72 ; pour down on 3
+calendar-plus: 1,2 slide 0,-10 0-40 ; 4,5 turn 90 @128,152 10-82 ; 4,5 pop 26 @128,152 10-75 ; pour down on 1
+calendar-slash: 1,4 slide -9,10 12-82 ; 0,2,3 slide 10,-9 12-82 ; pour down on 1
+calendar-slash@bold: all slide 10,-9 12-82 ; 1 slide -19,19 12-82
+calendar-star: 1,2 slide 0,-10 0-40 ; 3 pop 26 @128,136 10-75 ; 3 swing 18 @128,136 10-92 ; pour down on 1
+calendar-x: 1,2 slide 0,-10 0-40 ; 4/5 draw 8-75 ; all shake 8,0 40-90 ; pour down on 1
+clock: 1 turn 360 @128,128 0-90 ; pour sweep @128,128 on 1
+clock-afternoon: 1 tilt 30 @128,128 0-56 ; 1 tilt 30 @128,128 44-100 ; pour sweep @128,128 6-66
+clock-clockwise: all turn 360 @128,128 0-88 ; pour sweep @128,128 on 1
+clock-countdown: 4/3/2 blink 100 0-88 ; 4/3/2 pop -58 0-88 ; 1 tilt -86 @128,128 6-90 ; pour unsweep @128,128 on 3
+clock-countdown@bold: 2/3 blink 100 0-88 ; 2/3 pop -58 0-88 ; 1 tilt -86 @128,128 6-90
+clock-counter-clockwise: all turn -360 @128,128 0-88 ; pour unsweep @128,128 on 1
+clock-user: 0 turn 360 @128,128 0-88 ; 0 pop -34 @128,128 0-88 ; 2 pop 16 @192,176 46-90 ; pour sweep @128,128 on 1
+hourglass: all slide 0,-12 0-54 ; all turn 180 @128,128 0-76 ; pour down wet 30-86
+hourglass-high: all tilt -8 @128,128 0-46 ; 2 slide 0,18 14-82 ; 2 pinch 26 @128,64 14-82 ; pour down wet on 2
+hourglass-low: all tilt -8 @128,128 0-46 ; 2 slide 0,-14 14-82 ; 2 pinch 24 @128,184 14-82 ; pour down wet on 2
+hourglass-medium: 2 stretch 0,24 @top 0-70 ; 3 slide 0,14 10-80 ; 3 pinch 30 @128,88 10-80 ; pour down wet on 2
+hourglass-simple: all slide 0,-10 0-52 ; all turn 180 @128,128 0-76 ; pour down wet 30-86
+hourglass-simple-high: all tilt -8 @128,128 0-46 ; 2 slide 0,18 14-82 ; 2 pinch 30 @128,72 14-82 ; pour down wet on 2
+hourglass-simple-low: all tilt -8 @128,128 0-46 ; 2 slide 0,-14 14-82 ; 2 pinch 30 @128,176 14-82 ; pour down wet on 2
+hourglass-simple-medium: 2 stretch 0,24 @top 0-70 ; 3 slide 0,14 10-80 ; 3 pinch 34 @128,80 10-80 ; pour down wet on 2
+timer: 2 jab 0,14 0-28 ; 0 squash 5 @128,224 8-38 ; 1 turn 360 @128,136 15-88 ; 2 jab 0,12 76-100 ; pour sweep @128,136 on 3
+watch: 3 turn 360 @128,128 0-90 ; pour sweep @128,128 on 1

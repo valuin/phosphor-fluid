@@ -1,0 +1,6 @@
+// zoom.mjs <out> <size> <weight> <scores> icon... : outline row then filled row per icon, ten frames
+import { browser, player } from '../../../tools/browser.mjs'; import { compileAll } from '../../../tools/compile.mjs'; import { load, split } from '../../../tools/scores.mjs';
+const [out, size, weight, file, ...want] = process.argv.slice(2);
+await browser(async page => { const { icons, errors, loose } = await compileAll(page, split(load([file]), new Set(want)), weight); if (errors.length || loose.length) console.log(errors, loose);
+  await page.setViewportSize({ width: 70 + 10 * (+size + 6), height: 10 }); await page.setContent(`<style>body{margin:4px;font:10px system-ui}div{display:flex;gap:6px;align-items:center;height:${+size + 6}px}i{width:56px;overflow-wrap:anywhere}span{width:${size}px;height:${size}px}</style>`); await page.addScriptTag({ content: player() + ';window.Glyph=Glyph' });
+  await page.evaluate(D => { for (const n in D) for (const m of ['outline', 'fill']) { const r = document.createElement('div'); r.innerHTML = `<i>${m === 'fill' ? '' : n}</i>`; document.body.append(r); for (const p of [0, .08, .16, .25, .34, .43, .54, .66, .8, .97]) { const h = document.createElement('span'); r.append(h); const g = new Glyph(h, D[n], m); g.begin('play'); g.paint(p * g.c.ms); } } }, icons); await page.screenshot({ path: out, fullPage: true }); });

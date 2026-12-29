@@ -1,0 +1,110 @@
+# map: Phosphor's own category. How to write a line: docs/writing-scores.md
+air-traffic-control: 1 pinch 88 @128,24 0-48 ; 1 pinch -50 @128,24 24-72 ; 1 pinch 88 @128,24 50-98
+airplane: 0 jab 0,-28 0-85 ; 0 pop 8 @128,128 15-70
+airplane-in-flight: 1 slide 18,-6 0-80 ; 1 swing 5 @128,112 10-95 ; 0 slide -16,0 5-85
+airplane-landing: 1 slide 12,30 0-82 ; 1 tilt -14 @128,136 0-82
+airplane-takeoff: 1 jab 24,-24 0-85 ; 1 tilt -10 @96,152 15-80
+airplane-taxiing: all slide 26,0 0-82 ; 0 slide 0,4 15-48 ; 0 slide 0,-4 48-80 ; 1,2 squash 8 @bottom 15-50
+airplane-tilt: 0 jab 22,-22 0-85 ; 0 tilt 10 @128,128 15-75
+anchor: all jab 0,18 0-60 ; all swing 12 @128,56 28-100
+anchor-simple: all slide 0,20 0-58 ; all swing 14 @128,64 26-100
+barricade: all slide 0,-20 0-57 ; all tilt -6 @64,200 0-54 ; all shake 0,7 35-88
+bicycle: all tilt -16 @48,160 0-79 ; all slide -8,0 0-79 ; all shake 0,5 55-94
+boat: all slide 0,-16 0-73 ; all swing 12 @128,169 0-100
+bus: all slide 0,6 0-45 ; all swing 5 @128,216 15-95 ; 7 slide -5,0 15-70 ; 8 slide 5,0 15-70 ; 5,6 pop 38 10-55 ; 5,6 blink 90 10-50 ; 5,6 blink 90 50-88
+bus@bold: all slide 0,6 0-45 ; all swing 5 @128,216 15-95 ; 6 slide -5,0 15-70 ; 7 slide 5,0 15-70 ; 4,5 pop 38 10-55 ; 4,5 blink 90 10-50 ; 4,5 blink 90 50-88
+cable-car: 1,2,3,4,5 slide 28,-5 0-82 ; 1,2,3,4,5 swing 11 @128,52 10-100
+car: 0,3,4,5 shake 0,4 0-35 ; 0,3,4,5 slide 0,8 25-75 ; 1,2 dip 25 @128,208 25-75 ; 3,4 blink 90 10-48 ; 3,4 blink 90 48-85 ; 3,4 pop 45 15-80
+car@bold: 0,3 shake 0,4 0-35 ; 0,3 slide 0,8 25-75 ; 1,2 dip 20 @128,208 25-75 ; all tilt -5 @128,208 25-80
+car-profile: all jab 12,0 0-88 ; line 2,3,4 tilt -4 @64,176 5-52 ; line 2,3,4 tilt 4 @192,176 48-92 ; fill all tilt -4 @64,176 5-52 ; fill all tilt 4 @192,176 48-92
+car-simple: all slide 18,0 0-75 ; all tilt -7 @48,208 8-78 ; all swing 4 @208,208 48-100
+charging-station: 3 swing 10 @168,128 0-75 ; 3 pop 8 @168,128 15-70 ; 0 pop 32 10-50 ; 0 jab 0,8 10-50 ; 0 pop 26 48-90 ; 0 blink 65 15-45 ; 0 blink 65 52-82 ; 1 pop 4 @112,216 15-65
+church: 1,2 pop 36 @128,72 0-80
+compass: 1 swing 78 @128,128
+compass-rose: all turn 90 @128,128 0-82 ; all swing -14 @128,128 38-100
+crosshair: all turn 90 @128,128 0-88 ; 5 pop -49 18-81
+crosshair-simple: all slide 17,-13 0-60 ; all pop -19 24-88
+elevator: all slide 0,-18 0-48 ; 3 pop 40 35-85 ; 3 blink 85 35-85 ; 2 blink 95 42-92 ; line 1 pinch -14 @128,160 40-92
+engine: all shake 0,6 0-95 ; 1,4 slide 0,12 5-48 ; 1,4 slide 0,12 45-88 ; all tilt 7 @128,216 12-78
+escalator-down: 0,1 jab 0,22 0-72 ; 0 pop 18 @200,104 20-70 ; 2 slide 10,10 15-82
+escalator-up: 1,2 jab 0,-22 0-72 ; 1 pop 18 @200,152 20-70 ; 0 slide 10,-10 15-82
+flag: 1 pinch 24 @48,56 0-62 ; 1 pinch -11 @48,56 38-94
+flag-banner: all swing -14 @152,224 ; all pinch 14 @184,152 10-75
+flag-banner-fold: line 1 pinch 28 @118,122 0-75 ; fill all pinch 18 @184,112 0-75 ; all tilt -10 @152,224 14-87
+flag-checkered: all strike 22 @48,224 0-85 ; all pinch 16 @48,56 24-92
+flag-pennant: all pinch 29 @56,216 0-64 ; all pinch -5 @56,216 40-94
+gas-can: all tilt -29 @128,132 0-91 ; all slide -10,7 11-86
+gas-pump: 2 tilt 16 @168,128 0-88 ; 3 pinch 79 @88,112 13-63 ; 3 blink 80 49-82
+globe: line 1 pinch 69 @128,128 0-82 ; line 1 dip 11 @128,128 0-82 ; fill all turn 360 @128,128 0-98
+globe-hemisphere-east: all tilt 53 @128,128 0-100
+globe-hemisphere-west: all tilt -57 @128,128 0-100
+globe-simple: all tilt 72 @128,128 0-97
+globe-simple-x: 0,1 turn 90 @192,192 0-80 ; 0,1 pop 29 24-82 ; line 2 flow 1 4-71
+globe-stand: 3 tilt 39 @136,104 0-96
+globe-x: line 2 flow 1 0-77 ; 4,5 jab 10,10 15-84 ; 4,5 pop 32 35-91
+goggles: 5 dip 46 @128,152 0-75 ; 4/3 blink 95 23-92
+goggles@bold: line 3 dip 46 @128,152 0-75 ; all slide 0,15 23-92 ; fill all tilt -9 @128,152 0-80
+gps: all turn 90 @128,128 0-90
+gps-fix: all pop -16 @128,128 0-69 ; 5 pop 55 @128,128 23-84 ; 5 blink 80 21-59
+gps-slash: 4 draw 0-85 ; 0,1,2,3 blink 85 22-87
+headlights: 0,1,2,3 blink 85 0-28 ; 0,1,2,3 stretch 10,0 @left 15-65 ; 0,1,2,3 blink 75 55-82 ; 0,1,2,3 stretch 8,0 @left 65-100 ; 4 pop 5 @136,128 15-60
+headlights@bold: 0,1,2 blink 85 0-28 ; 0,1,2 stretch 10,0 @left 15-65 ; 0,1,2 blink 75 55-82 ; 0,1,2 stretch 8,0 @left 65-100 ; 3 pop 5 @136,128 15-60
+hospital: 3,4 pop 34 @104,96 0-42 ; 3,4 pop 24 @104,96 38-82
+house: 0 slide 0,-18 0-54 ; 0 pop 7 @128,128 0-50 ; 0 squash 6 @128,216 44-94
+house-line: line 1,2,3,4 slide 0,-10 0-42 ; line 1 pinch 62 @104,184 26-92 ; fill 1 blink 92 0-85
+house-simple: 0 slide 0,-16 0-55 ; 0 squash 6 @128,216 42-95
+jeep: all slide 0,-12 0-42 ; 2,3,4,5,6,7 tilt -6 @128,168 18-68 ; 2,3,4,5,6,7 slide 0,6 38-82 ; 6,7 pop 34 30-75 ; 6,7 blink 85 20-65
+jeep@bold: all slide 0,-12 0-42 ; 2,3,4,5,6 tilt -6 @128,168 18-68 ; 2,3,4,5,6 slide 0,6 38-82 ; 3,4,5 blink 70 25-70
+lighthouse: line 2 slide -26,0 0-48 ; line 2 slide 26,0 44-94 ; line 2 pop 35 15-80 ; line 2 blink 85 0-28 ; line 2 blink 85 52-82 ; line 3 pop 5 @128,100 18-75 ; fill 2 pop 90 0-46 ; fill 2 pop 90 46-94
+lockers: line 3,4 pinch 55 @40,88 0-58 ; line 1,2 pinch 55 @216,88 28-86 ; fill 0 pinch -150 0-70 ; all shake 5,0 72-100
+map-pin: all slide 0,-21 0-58 ; 0 pop 29 28-80 ; all swing 8 @128,232 34-98
+map-pin-area: 0,1 slide 0,-26 0-57 ; 2 pop -34 @128,184 0-72 ; 0 pop 30 45-95
+map-pin-line: line 1,2 tilt -17 @128,232 0-70 ; line 0 pinch 60 @128,232 0-70 ; fill all jab 0,12 0-72 ; 1 pop 23 39-95
+map-pin-plus: 1,2 pop -48 @128,104 0-39 ; 1,2 pop 40 @128,104 23-85 ; all jab 0,14 14-92
+map-pin-simple: all tilt 22 @128,232 0-62 ; all slide 0,-18 5-65 ; all swing -7 @128,232 42-100
+map-pin-simple-area: 0,1 tilt -26 @128,176 0-65 ; 0,1 slide 0,-21 0-60 ; 2 pop 13 @128,176 32-91
+map-pin-simple-line: line 0,1 tilt 29 @128,216 0-75 ; line 2 pinch 46 0-72 ; line 0,1 swing -8 @128,216 44-100 ; fill 0,1 tilt 14 @128,212 0-75
+map-trifold: all pinch 54 @128,128 0-83 ; all lean 5 @128,128 41-100
+moped: all shake 0,4 0-28 ; 0,1,3,4 tilt -14 @56,168 18-80 ; all squash 6 @136,200 68-100
+moped@bold: all shake 0,4 0-28 ; 0,2,3,4 tilt -14 @56,168 18-80 ; all squash 6 @136,200 68-100
+moped-front: 1 blink 50 0-40 ; 1 pop 16 @128,48 0-40 ; all squash 7 @128,240 0-38 ; all swing 12 @128,240 20-100
+mosque: 1,2 dip 45 @128,208 0-85 ; line 0 draw 15-93
+motorcycle: all shake 0,4 0-34 ; all tilt -21 @40,160 13-83 ; all slide 10,0 19-83 ; all shake 0,3 62-96
+navigation-arrow: all tilt 29 @128,128 0-54 ; all jab -26,-26 24-98
+park: 5,6 lean 14 @192,200 0-80 ; 5,6 swing 6 @192,200 25-100 ; 7 pop 20 @116,68 10-80 ; 7 slide 0,-10 10-80
+path: 1 flow 1 0-70 ; 0 pop 24 @200,200 60-100
+police-car: 6 blink 90 0-28 ; 6 pop 30 @128,24 0-32 ; 6 blink 90 36-64 ; 6 pop 30 @128,24 36-68 ; 6 blink 90 70-96 ; 3 blink 90 10-48 ; 4 blink 90 48-86 ; all squash 6 @128,208 0-40 ; all swing 6 @128,208 20-95
+police-car@bold: 4 blink 90 0-28 ; 4 pop 30 @128,20 0-32 ; 4 blink 90 36-64 ; 4 pop 30 @128,20 36-68 ; 4 blink 90 70-96 ; all squash 6 @128,208 0-40 ; all swing 6 @128,208 20-95
+road-horizon: 2/3/4 draw 0-95
+rocket: all jab 0,-30 ; 0 stretch 0,20 10-75 ; 4 tilt 9 @84,150 10-80 ; 3 tilt -9 @172,150 10-80
+rocket-launch: all jab 28,-28 0-98 ; 3 pop 47 @95,161 10-79 ; 3 shake -5,5 12-78
+sailboat: all swing 8 @128,184 ; all slide 10,-9 0-94 ; 1,2 lean 5 @136,176 8-100
+scooter: all jab 16,0 0-94 ; all tilt -10 @44,172 15-73 ; all shake 0,4 62-99
+seat: 1 tilt -11 @118,200 0-90 ; 1 slide 0,9 0-90
+shipping-container: line 2 tilt 83 @72,128 0-60 ; all slide 0,-24 24-94 ; all swing 5 @128,0 24-100
+signpost: 0 tilt -13 @128,112 0-73 ; 0 jab 13,0 20-89
+steering-wheel: all tilt -42 @128,128 0-50 ; all tilt 36 @128,128 42-95
+steps: line 0 draw 0-78 ; fill all jab 12,-12 0-48 ; fill all jab 12,-12 44-95
+subway: line 1,2,5,6 pop 16 @128,152 0-75 ; line 1,2,5,6 shake 5,2 10-75 ; line 0 shake 2,0 20-65 ; fill all pop 10 @128,160 0-70 ; fill all shake 5,2 15-75
+subway@bold: line 1,2,5 pop 16 @128,152 0-75 ; line 1,2,5 shake 5,2 10-75 ; line 0 shake 2,0 20-65 ; fill all pop 10 @128,160 0-70 ; fill all shake 5,2 15-75
+suitcase: all slide 0,-18 0-60 ; all swing 14 @128,32 10-95 ; all squash 5 @128,208 65-100
+suitcase-rolling: 6 dip 45 @bottom 0-38 ; all tilt -12 @88,240 28-88 ; all slide 16,0 32-88
+suitcase-simple: 1 dip 15 @bottom 0-35 ; all slide 0,-18 8-62 ; all swing 14 @128,32 14-95
+swimming-pool: 5 slide 14,0 0-80 ; 6 slide -14,0 12-92 ; 5 slide 0,-6 15-65 ; 6 slide 0,6 25-75
+synagogue: 2,3,4 dip -10 @56,216 0-60 ; line 6,7,8 dip -14 @128,216 16-76 ; fill 8 dip -40 @bottom 16-76 ; 0,1,5 dip -10 @200,216 32-92
+synagogue@bold: 2,3,4 dip -10 @60,216 0-60 ; 6,7,8,9 dip -14 @128,216 16-76 ; 0,1,5 dip -10 @196,216 32-92
+taxi: 0,3,4,5,6 squash 6 @128,176 0-48 ; 6 pop 20 @128,56 10-65 ; 3,4 blink 85 15-55 ; 3,4 blink 85 55-90 ; 0,3,4,5,6 swing 4 @128,176 20-95
+taxi@bold: 0,1,4 squash 6 @128,168 0-48 ; 0 pop 22 @128,56 10-65 ; 0,1,4 swing 5 @128,168 20-95
+tent: all dip 14 @128,192 0-48 ; all lean 9 @128,192 38-95
+tipi: line 1 pinch 50 @128,216 0-60 ; fill 1 pinch -35 @128,216 0-60 ; all lean 9 @128,216 30-98
+traffic-cone: all tilt -10 @24,216 0-56 ; all tilt 5 @232,216 38-83
+traffic-sign: 0,2 jab 23,0 0-82 ; 2 pop 18 @168,120 28-76
+traffic-signal: 1 pop 22 0-45 ; 2 blink 95 0-48 ; 1 blink 95 29-96 ; 2 pop 29 33-94
+train: 6,7 pop 50 0-54 ; all pop 10 @128,216 10-100 ; all swing 3 @128,208 28-100
+train-regional: 3 pinch 70 0-54 ; all pop -36 @128,200 0-90
+train-simple: 4,5 pop 60 0-50 ; all swing 7 @128,240 5-100
+tram: 4,7 tilt 24 @128,56 0-67 ; all tilt -5 @128,224 8-81 ; all slide -9,0 14-98
+trolley: all jab 19,0 0-94 ; all tilt -8 @72,224 12-68
+trolley-suitcase: all slide -17,0 0-92 ; 4,5 jab 0,-18 8-74 ; 4,5 tilt 7 @152,152 14-82
+truck: all jab 14,0 0-94 ; all tilt -5 @80,192 7-62 ; all tilt 3 @192,192 43-91
+van: all slide -22,0 0-91 ; all tilt 5 @192,184 10-68 ; all tilt -3 @80,184 51-93

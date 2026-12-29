@@ -1,0 +1,2 @@
+exclamation-mark: all jab 0,18 0-62 ; 1 dip -8 @128,48 0-62 ; 0 pop 40 22-80 ; pour right 0-36
+password: all jab 0,10 0-54 ; 1,2,3,4,5 pop 36 @112,128 0-48 ; 6,7,8,9,10 pop 36 @208,128 22-72 ; 0 blink 85 40-90 ; pour right 0-30

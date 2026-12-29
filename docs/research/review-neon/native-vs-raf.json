@@ -1,0 +1,144 @@
+{
+  "throttle": 4,
+  "reps": 6,
+  "durationMs": 600,
+  "elapsedSec": 49.5,
+  "loadAvgBefore": [
+    8.02,
+    10.61,
+    16.4
+  ],
+  "loadAvgAfter": [
+    9.11,
+    10.67,
+    16.09
+  ],
+  "summary": {
+    "idle x0": {
+      "startMs": 0,
+      "mainMsPerFrame": 1.04,
+      "scriptMsPerFrame": 0.07,
+      "layoutMsPerFrame": 0.12,
+      "styleMsPerFrame": 0.03,
+      "p95GapMs": 18.4,
+      "frames": 40
+    },
+    "raf-act x1": {
+      "startMs": 1.7,
+      "mainMsPerFrame": 12.53,
+      "scriptMsPerFrame": 0.42,
+      "layoutMsPerFrame": 0.7,
+      "styleMsPerFrame": 0.66,
+      "p95GapMs": 18.8,
+      "frames": 40
+    },
+    "raf-body x1": {
+      "startMs": 7.4,
+      "mainMsPerFrame": 13.58,
+      "scriptMsPerFrame": 0.85,
+      "layoutMsPerFrame": 0.78,
+      "styleMsPerFrame": 0.67,
+      "p95GapMs": 18.9,
+      "frames": 40
+    },
+    "waapi-svg-wave x1": {
+      "startMs": 6.4,
+      "mainMsPerFrame": 16.55,
+      "scriptMsPerFrame": 0.14,
+      "layoutMsPerFrame": 0.58,
+      "styleMsPerFrame": 0.96,
+      "p95GapMs": 20.4,
+      "frames": 39
+    },
+    "waapi-html-wave x1": {
+      "startMs": 5.2,
+      "mainMsPerFrame": 4.33,
+      "scriptMsPerFrame": 0.1,
+      "layoutMsPerFrame": 0.26,
+      "styleMsPerFrame": 1.28,
+      "p95GapMs": 19.1,
+      "frames": 40
+    },
+    "waapi-straight x1": {
+      "startMs": 4.1,
+      "mainMsPerFrame": 4.06,
+      "scriptMsPerFrame": 0.1,
+      "layoutMsPerFrame": 0.26,
+      "styleMsPerFrame": 0.83,
+      "p95GapMs": 18.6,
+      "frames": 40
+    },
+    "raf-act x5": {
+      "startMs": 5.5,
+      "mainMsPerFrame": 15.52,
+      "scriptMsPerFrame": 1.23,
+      "layoutMsPerFrame": 1.06,
+      "styleMsPerFrame": 0.88,
+      "p95GapMs": 21.5,
+      "frames": 40
+    },
+    "raf-body x5": {
+      "startMs": 44.5,
+      "mainMsPerFrame": 18.39,
+      "scriptMsPerFrame": 3.54,
+      "layoutMsPerFrame": 1.14,
+      "styleMsPerFrame": 1.05,
+      "p95GapMs": 21.3,
+      "frames": 36
+    },
+    "waapi-svg-wave x5": {
+      "startMs": 25.6,
+      "mainMsPerFrame": 37.59,
+      "scriptMsPerFrame": 0.17,
+      "layoutMsPerFrame": 1.12,
+      "styleMsPerFrame": 1.83,
+      "p95GapMs": 55,
+      "frames": 19
+    },
+    "waapi-html-wave x5": {
+      "startMs": 25.2,
+      "mainMsPerFrame": 7.81,
+      "scriptMsPerFrame": 0.2,
+      "layoutMsPerFrame": 0.29,
+      "styleMsPerFrame": 2.15,
+      "p95GapMs": 19,
+      "frames": 38
+    },
+    "waapi-straight x5": {
+      "startMs": 13.9,
+      "mainMsPerFrame": 6.02,
+      "scriptMsPerFrame": 0.09,
+      "layoutMsPerFrame": 0.29,
+      "styleMsPerFrame": 1.81,
+      "p95GapMs": 18.7,
+      "frames": 39
+    }
+  },
+  "traceK5_totalCpuMs": {
+    "idle": {
+      "mainMs": 17.9,
+      "compositorMs": 1.1,
+      "rasterMs": 0.1
+    },
+    "raf-act": {
+      "mainMs": 133,
+      "compositorMs": 4.8,
+      "rasterMs": 5.4
+    },
+    "waapi-svg-wave": {
+      "mainMs": 480.5,
+      "compositorMs": 18.9,
+      "rasterMs": 21.5
+    },
+    "waapi-html-wave": {
+      "mainMs": 129,
+      "compositorMs": 13.7,
+      "rasterMs": 7
+    },
+    "waapi-straight": {
+      "mainMs": 112.8,
+      "compositorMs": 10.6,
+      "rasterMs": 12.6
+    }
+  }
+}

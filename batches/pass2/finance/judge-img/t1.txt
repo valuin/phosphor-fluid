@@ -1,0 +1,10 @@
+plus: 0,1 pop 26 @128,128 0-74 ; pour right 0-36
+plus-circle: 1,2 pop 38 @128,128 0-68 ; 0 pop 7 @128,128 24-84 ; pour out @128,128 0-36
+plus-minus: 1,2 pop 44 @72,72 0-58 ; 3 pinch 38 @184,184 30-88 ; pour right 0-36
+bank: all slide 0,-14 0-56 ; all squash 5 @128,216 40-88
+chart-scatter: line 3/2/1/4/6/5 pop 60 0-88 ; all slide 0,-10 20-84 ; pour right 0-36
+chart-scatter: 1,2,3,4,5,6 pop 26 0-60 ; all slide 0,-10 20-84 ; pour right 0-36
+infinity: line 0 flow 1 0-88 ; fill 0 swing 9 @128,128 0-88 ; pour right 0-36
+table: line 3 slide 40,0 0-76 ; line 2 slide 0,-12 12-86 ; fill all slide 0,-8 0-76 ; pour down 4-50
+table: 3 slide 24,0 0-76 ; 2 slide 0,-12 12-86 ; pour down 4-50
+number-eight: 0,1 pop 9 0-30 ; 1 pop 14 @128,120 0-56 ; 0 pop 14 @128,120 24-84 ; pour right 0-36

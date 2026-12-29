@@ -1,0 +1,4 @@
+user-circle-dashed: 1/4/2 pop 22 @128,128 0-88 ; pour sweep @128,128 on 1
+person-simple: all slide 0,-10 6-70 ; 3 swing 8 @128,108 0-90 ; pour up on 1
+hand-deposit: all jab 0,-9 0-72 ; pour up through on 1
+hand-withdraw: all jab 0,9 0-72 ; pour down through on 1

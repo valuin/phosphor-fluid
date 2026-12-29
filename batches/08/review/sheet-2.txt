@@ -1,0 +1,41 @@
+minus-circle  0[88,128,168,128] 1[32,32,224,224]  | filled: solid 1; cut out, moves on its own 0
+minus-square  0[40,40,216,216] 1[88,128,168,128]  | filled: solid 0; cut out, moves on its own 1
+money  0[96,96,160,160] 1[16,64,240,192] 2[200,64,240,104] 3[200,152,240,192] 4[16,152,56,192] 5[16,64,56,104]  | filled: solid 0,2,3,4,5; ink line 1
+money-wavy  0[16,56,240,200] 1[104,104,152,152] 2[48,96,48,144] 3[208,112,208,160]  | filled: solid 0; ink line 2; cut out, moves on its own 1,3
+monitor  0[32,48,224,192] 1[96,224,160,224]  | filled: solid 0; ink line 1
+moon-stars  0[208,72,208,120] 1[184,96,232,96] 2[160,32,160,64] 3[144,48,176,48] 4[40,45,211,216]  | filled: solid 4; ink line 0,1,2,3
+mosque  0[48,128,208,128] 1[208,136,240,208] 2[16,136,48,208] 3[48,24,208,208]  | filled: solid 1,2,3; ink line 0
+motorcycle  0[8,128,72,192] 1[184,128,248,192] 2[144,56,216,160] 3[16,80,216,160]  | filled: solid 0,1,2,3
+mountains  0[144,32,184,72] 1[8,72,168,200] 2[50,128,126,128] 3[147,104,248,200]  | filled: solid 0,1,3; ink line 2
+mouse  0[56,24,200,232] 1[128,24,128,112] 2[56,112,200,112]  | filled: solid 0; ink line 1,2
+mouse-left-click  0[56,24,200,232] 1[128,24,128,112] 2[56,112,200,112] 3[81,33,128,80] 4[60,60,112,112]  | filled: ink line 0,2,3,4; absent 1
+mouse-middle-click  0[112,80,144,144] 1[56,24,200,232] 2[128,24,128,80] 3[56,112,112,112] 4[144,112,200,112]  | filled: solid 0; ink line 1,2,3,4
+mouse-right-click  0[56,24,200,232] 1[128,24,128,112] 2[56,112,200,112] 3[128,33,175,80] 4[144,60,196,112]  | filled: solid 4; ink line 0,1,2,3
+mouse-scroll  0[56,24,200,232] 1[104,64,152,88] 2[104,168,152,192] 3[128,64,128,192]  | filled: solid 0; cut out, moves on its own 1,2,3
+mouse-simple  0[56,24,200,232] 1[128,64,128,112]  | filled: solid 0; cut out, moves on its own 1
+music-note  0[48,144,128,224] 1[128,40,208,184]  | filled: solid 0,1
+music-note-simple  0[48,144,128,224] 1[128,40,208,184]  | filled: solid 0; ink line 1
+music-notes  0[152,136,208,192] 1[24,168,80,224] 2[80,72,208,104] 3[80,24,208,196]  | filled: solid 0,1,3; ink line 2
+music-notes-minus  0[176,48,224,48] 1[152,136,208,192] 2[24,168,80,224] 3[80,42,136,196] 4[208,88,208,164] 5[80,84,160,104]  | filled: solid 1,2,3; ink line 0,4,5
+music-notes-plus  0[200,24,200,72] 1[176,48,224,48] 2[152,136,208,192] 3[24,168,80,224] 4[80,42,136,196] 5[208,112,208,164] 6[80,84,160,104]  | filled: solid 2,3,4; ink line 0,1,5,6
+music-notes-simple  0[152,136,208,192] 1[24,168,80,224] 2[80,24,208,196]  | filled: solid 0,1; ink line 2
+navigation-arrow  0[48,48,240,240]  | filled: solid 0
+needle  0[168,72,184,88] 1[40,40,216,216]  | filled: solid 1; cut out, moves on its own 0
+network  0[104,32,152,80] 1[40,168,88,216] 2[168,168,216,216] 3[128,80,128,120] 4[192,120,192,168] 5[64,120,64,168] 6[24,120,232,120]  | filled: solid 0,1,2; ink line 3,4,5,6
+network-slash  0[40,168,88,216] 1[64,120,64,168] 2[104,32,152,80] 3[48,40,208,216] 4[164,120,232,120] 5[24,120,121,120] 6[192,120,192,151]  | filled: solid 0,2; ink line 1,3,4,5,6
+network-x  0[104,32,152,80] 1[40,168,88,216] 2[128,80,128,120] 3[64,120,64,168] 4[192,120,192,144] 5[24,120,232,120] 6[168,168,216,216] 7[168,168,216,216]  | filled: solid 0,1; ink line 2,3,4,5,6,7
+newspaper  0[96,112,176,112] 1[96,144,176,144] 2[32,56,224,200] 3[16,88,32,200]  | filled: solid 2,3; cut out, moves on its own 0,1
+newspaper-clipping  0[32,48,224,216] 1[144,112,192,112] 2[144,144,192,144] 3[64,96,112,160]  | filled: solid 0; cut out, moves on its own 1,2,3
+not-equals  0[40,160,216,160] 1[40,96,216,96] 2[48,40,208,216]  | filled: cut out, moves on its own 0,1,2
+not-member-of  0[48,40,208,216] 1[48,48,200,208] 2[48,128,200,128]  | filled: cut out, moves on its own 0,1,2
+not-subset-of  0[48,40,208,216] 1[48,48,200,208]  | filled: cut out, moves on its own 0,1
+not-superset-of  0[56,48,208,160] 1[48,40,208,216] 2[63,200,208,200]  | filled: cut out, moves on its own 0,1,2
+notches  0[128,128,208,208] 1[40,40,192,192]  | filled: ink line 0,1
+note  0[96,96,160,96] 1[96,128,160,128] 2[96,160,128,160] 3[40,40,216,216] 4[160,160,215,215]  | filled: solid 3; ink line 4; cut out, moves on its own 0,1,2
+note-blank  0[40,40,216,216] 1[160,160,215,215]  | filled: solid 0; ink line 1
+note-pencil  0[96,32,224,160] 1[168,56,200,88] 2[40,40,216,216]  | filled: solid 0; ink line 1,2
+notebook  0[112,112,176,112] 1[112,144,176,144] 2[40,40,216,216] 3[80,40,80,216]  | filled: solid 2; ink line 3; cut out, moves on its own 0,1
+notepad  0[96,128,160,128] 1[96,160,160,160] 2[48,40,208,224] 3[80,24,80,56] 4[128,24,128,56] 5[176,24,176,56]  | filled: solid 2; ink line 3,4,5; cut out, moves on its own 0,1
+notification  0[40,48,208,216] 1[168,32,224,88]  | filled: solid 1; ink line 0
+notion-logo  0[40,48,192,208] 1[40,208,88,208] 2[168,48,216,48] 3[64,48,192,208]  | filled: solid 0,3; ink line 1,2
+nuclear-plant  0[136,24,192,56] 1[104,8,160,56] 2[16,216,240,216] 3[38,88,178,216] 4[136,88,215,216]  | filled: solid 0,1,3,4; ink line 2

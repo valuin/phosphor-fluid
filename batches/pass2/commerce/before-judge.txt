@@ -1,0 +1,200 @@
+# commerce: Phosphor's own category. How to write a line: docs/writing-scores.md
+armchair: all squash 7 @128,208 0-80 ; line 0 slide 0,12 4-66 ; pour down on 1
+avocado: all tilt -13 @128,198 0-86 ; 0 slide -5,-15 11-76 ; 0 pop 10 20-73
+axe: all strike 24 @114,130 0-80 ; all jab 6,14 0-80 ; all shake 0,5 36-78 ; pour down on 1
+baby-carriage: all slide 15,0 0-88 ; 1,5 dip 50 @144,112 10-80 ; pour right through on 1
+backpack: all slide 0,-10 0-65 ; 2 dip -28 @128,60 0-55 ; all swing 7 @128,20 10-90 ; pour up on 1
+backpack@bold: all slide 0,-10 0-65 ; 2 dip -28 @128,60 0-55 ; all swing 7 @128,20 10-90
+bag: all slide 0,-14 0-80 ; all swing 12 @128,24 8-90 ; pour up on 1
+bag-simple: all slide 8,-14 0-80 ; all tilt 12 @128,25 0-80 ; pour up on 1
+balloon: all slide 6,-16 0-86 ; all swing -10 @128,112 0-90 ; 2 swing 18 @128,200 14-90 ; pour up on 1
+barcode: line 4/7/6/5 dip 50 0-80 ; line 0,1,2,3 pop -8 @128,128 30-88 ; fill all pop -7 @128,128 20-84 ; pour right on 1
+barcode@bold: 4/6/5 dip 50 0-80 ; 0,1,2,3 pop -8 @128,128 30-88
+barn: line 2,3,4 pinch 45 @72,160 0-88 ; fill 5 pop 40 0-60 ; fill all squash 6 @128,200 26-84 ; pour right on 1
+barn@bold: 3,4 pinch 45 @72,160 0-88
+baseball-cap: all slide 5,-7 0-84 ; all tilt -15 @48,141 0-84
+basket: 1 dip -24 @128,88 0-60 ; all slide 0,-12 8-80 ; all swing 7 @128,24 20-90 ; pour up on 2
+bathtub: 4 swing 12 @56,104 0-70 ; 2 slide 0,-14 24-86 ; pour up wet 16-62
+beanie: 4,5 lean 14 @128,168 0-90 ; 5 swing 24 @128,56 6-90 ; 0,1,2,3 dip -16 @128,168 24-84
+beer-bottle: all slide -2,-10 8-80 ; all tilt 18 @128,128 0-84 ; pour up wet on 2
+beer-stein: all slide -8,-12 0-75 ; all tilt -9 @155,136 3-76 ; 2 dip -39 @128,72 25-88 ; pour up wet on 1
+belt: 0 tilt 40 @184,128 0-56 ; 6 slide 24,0 12-86 ; 0 swing -12 @184,128 46-90
+binoculars: all tilt -9 @128,168 0-73 ; all pop 10 @128,168 14-79
+boot: all tilt -12 @52,207 0-60 ; all jab 0,14 22-82 ; all shake 0,5 52-90 ; pour down on 2
+bowl-food: 0,1,2 dip -26 @128,112 0-75 ; all slide 0,7 31-84 ; pour up on 1
+bowl-steam: 1,2,3 slide 0,-16 0-80 ; 3/2/1 lean 18 @128,88 0-88 ; pour up wet on 1
+brandy: all tilt 11 @128,209 0-84 ; 3 tilt -11 @128,88 0-84 ; 3 swing 7 @128,88 44-90 ; pour up wet on 1
+bread: line 0,1 dip -52 @128,112 0-84 ; fill all dip -21 @128,208 0-84 ; pour up on 1
+bridge: line 2 flow 1 0-80 ; line 4/3 dip 50 @128,168 10-84 ; all jab 0,8 24-84 ; pour right 8-56
+broom: all slide -22,0 0-80 ; all lean 12 @128,224 0-86 ; 0 tilt -17 @83,176 10-74 ; pour left on 1
+building: 7/8/5/6/3/4 blink 95 0-90 ; 7/8/5/6/3/4 pop 42 0-90 ; all dip -7 @128,232 0-62
+building-apartment: 6/9/5/8/7/4/3/2 blink 95 0-90 ; 6/9/5/8/7/4/3/2 pop 40 0-90 ; all dip -7 @128,216 0-62
+building-apartment@bold: 5/7/6/4/3/2 blink 95 0-90 ; 5/7/6/4/3/2 pop 40 0-90 ; all dip -7 @128,216 0-62
+building-office: 6,7/4,5 blink 95 0-88 ; 6/7/4/5 pop 45 0-88 ; all dip -7 @128,216 0-62
+buildings: 5/6/4/3 blink 90 0-88 ; 5/6/4/3 pop 55 0-88 ; all dip -7 @128,216 0-62
+buildings@bold: 5/4/3/2 blink 90 0-88 ; 5/4/3/2 pop 55 0-88 ; all dip -7 @128,216 0-62
+bulldozer: 2,5 tilt -20 @192,176 0-62 ; all jab 12,0 20-88 ; all shake 0,3 0-30 ; pour right through on 2
+bulldozer@bold: 0,3 tilt -20 @188,176 0-62 ; all jab 12,0 20-88 ; all shake 0,3 0-30
+cake: 3 lean 28 @128,72 0-88 ; 3 dip -28 @128,72 8-70 ; all squash 5 @128,216 0-60 ; pour up on 2
+call-bell: 2 dip 70 @128,64 0-38 ; 3 slide 0,22 0-38 ; 0,2,3,4 shake 10,0 24-90 ; pour down on 2
+car-battery: 2 pop 40 0-50 ; 0,1 pop 40 20-70 ; all shake 9,0 26-84 ; pour right on 2
+cardholder: line 2 slide 0,-16 8-76 ; fill all slide 0,-16 8-76 ; all tilt -6 @128,200 8-78 ; pour up on 1
+cardholder@bold: 1 slide 0,-12 8-76 ; all tilt -6 @128,200 8-78
+carrot: all jab 12,-12 0-78 ; 2 tilt 14 @184,72 14-80 ; 3 tilt -14 @184,72 14-80 ; pour up-right on 1
+cash-register: 2/6/7 pop 45 0-56 ; 8 dip -50 @100,64 28-84 ; all shake 4,0 38-80
+cash-register@bold: 2/3/4 pop 45 0-56 ; 5 dip -50 @100,68 28-84 ; all shake 4,0 38-80
+chair: all tilt -14 @64,224 0-72 ; all swing 4 @192,224 54-90
+champagne: 0,1,2,6 tilt -10 @120,240 0-74 ; 5/3/4 slide 0,-16 10-88 ; 5/3/4 pop 30 10-88 ; pour up wet on 1
+cheers: 3,4,5,7 tilt -8 @64,204 0-60 ; 0,1,2,6 tilt 8 @192,228 0-60 ; 8,9,10,11 pop 35 40-88 ; pour up wet 20-58
+cheese: all tilt -9 @24,192 0-58 ; all squash 6 @128,192 46-88 ; 2,3 pop 12 46-88
+chef-hat: 3,4,0,1,2 dip -18 @128,160 0-62 ; 4 pop 14 @128,80 10-72 ; all tilt 10 @128,216 30-90
+cherries: all swing 14 @124,31 0-90 ; 0,1 swing 8 @88,140 10-90 ; 4,2 swing -8 @176,124 10-90 ; pour down on 1
+cigarette: 2,3 slide 0,-16 0-84 ; 3/2 lean 20 @188,104 0-88 ; pour left 8-58
+cigarette-slash: 3 draw 0-60 ; 1,2 dip 50 @188,104 22-82 ; all shake 6,0 42-88 ; pour left 8-58
+city: 6,8/5,7/4,9 blink 96 0-90 ; 6,8/5,7/4,9 dip 70 @bottom 0-90 ; all dip -7 @128,216 0-62
+city@bold: 6,7/5,8/4 blink 96 0-90 ; 6,7/5,8/4 dip 70 @bottom 0-90 ; all dip -7 @128,216 0-62
+coat-hanger: all swing 14 @128,42 0-90
+coffee: 0,1,2 slide 0,-14 0-80 ; 0/1/2 lean 20 @120,56 0-88 ; 4,5 slide 0,-8 14-70 ; pour up wet on 1
+coffee@bold: 3,4,5 slide 0,-14 0-80 ; 3/4/5 lean 20 @120,48 0-88 ; 0,2 slide 0,-8 14-70
+coffee-bean: all jab 0,-16 0-72 ; all swing 12 @128,128 14-90
+coin: all slide 0,-24 0-78 ; all tilt -12 @128,128 6-80 ; pour up on 1
+coin-vertical: all slide 10,0 0-80 ; all tilt 9 @104,224 0-80 ; pour right through on 1
+coins: line 0,1,2 slide 0,-22 0-64 ; line 3,4,5,6 squash 6 @160,208 38-88 ; fill all slide 0,-14 0-60 ; fill all squash 5 @128,208 38-88 ; pour down 24-60
+contactless-payment: 1/3/2 slide 14,0 0-88 ; 1/3/2 blink 70 10-88 ; pour right on 1
+contactless-payment@bold: 1/0 slide 16,0 0-88 ; 1/0 blink 70 10-88
+cookie: all jab -12,12 0-66 ; all swing 10 @176,72 22-90 ; 3/2,0/1 pop 28 26-90
+cooking-pot: 3,4,5 shake 0,4 0-80 ; 0,2/1 dip 70 @bottom 0-80 ; pour up wet 6-56
+cooking-pot@bold: 0,1,2 shake 0,5 0-80 ; 3,5/4 dip 70 @bottom 0-80
+couch: line 0,4 dip 22 @128,144 0-66 ; line all squash 5 @128,200 14-76 ; fill all dip 10 @128,200 0-66 ; fill 4 dip 40 @bottom 0-66 ; pour down on 1
+cowboy-hat: all slide 6,-9 0-82 ; all tilt -16 @75,166 0-86
+crane: 3 tilt 23 @104,88 0-88
+crane-tower: 3 slide -36,0 0-84 ; 3 swing -14 @200,88 8-90
+credit-card: all tilt -9 @232,200 0-80 ; 2/1 draw 10-90 ; pour right 6-50
+currency-btc: 2,3 slide 0,12 0-60 ; 4,5 slide 0,-12 0-60 ; 6 pop 12 @128,128 26-84 ; pour out @128,128 0-36
+currency-circle-dollar: line 0,1,3 tilt 26 @128,128 0-66 ; line 0,1,3 pop 16 @128,128 26-84 ; fill all tilt 14 @128,128 0-66 ; fill all pop 6 @128,128 26-84 ; pour out @128,128 0-36
+currency-cny: 0 slide 0,14 0-60 ; 1,2,3 slide 0,6 14-76 ; pour out @128,128 0-36
+currency-dollar: 0 dip 36 @128,128 0-66 ; 1 pop 13 @128,128 26-84 ; pour out @128,128 0-36
+currency-dollar-simple: 0 slide 0,12 0-60 ; 1 slide 0,-12 0-60 ; 2 pop 13 @128,128 26-84 ; pour out @128,128 0-36
+currency-eth: all slide 0,-12 0-80 ; all tilt 16 @128,128 0-86
+currency-eur: 0/1 jab 18,0 0-72 ; 2 pop 12 @128,128 28-86 ; pour out @128,128 0-36
+currency-gbp: 0 jab 18,0 0-64 ; 1 tilt -11 @84,208 24-86 ; pour out @128,128 0-36
+currency-inr: 1/0 jab 22,0 0-72 ; 2 pop 16 @128,128 28-86 ; pour out @128,128 0-36
+currency-jpy: 1/0 pinch 38 @128,152 0-66 ; 3 dip -24 @128,136 20-84 ; pour out @128,128 0-36
+currency-krw: 0,1 dip 20 @128,200 0-62 ; 0,1 pop 9 @128,128 26-84 ; pour out @128,128 0-36
+currency-kzt: 1 slide 0,-16 0-70 ; 0,2 slide 0,10 10-84 ; pour out @128,128 0-36
+currency-ngn: 0,1 pinch 32 @128,128 0-66 ; 0,1,2 pop 11 @128,128 26-84 ; pour out @128,128 0-36
+currency-ngn@bold: 0 pinch 32 @128,128 0-66 ; 0,1 pop 11 @128,128 26-84
+currency-rub: 0 jab 14,0 0-64 ; 1 tilt 7 @88,216 24-86 ; pour out @128,128 0-36
+desk: 4,5,6 slide 0,14 0-76 ; 2 dip -22 @128,72 0-76 ; 5/6 pinch -40 20-86
+door: 2 slide 0,10 0-40 ; 1,2 pinch 36 @56,224 8-88 ; pour right on 2
+door-open: 2,3 slide -30,0 0-86 ; pour right on 1
+door-open@bold: 2,3 slide -22,0 0-86
+dress: all swing 11 @128,16 0-90 ; all pinch -8 @128,112 20-80
+dresser: 1/2/0 pop 60 0-80 ; 1/2/0 slide 0,10 0-80 ; all squash 6 @128,224 30-88
+dresser@bold: 1/0 pop 60 0-80 ; 1/0 slide 0,10 0-80 ; all squash 6 @128,224 30-88
+egg: 0 jab 0,-10 0-28 ; 0 swing 16 @128,232 16-90
+egg-crack: all swing 14 @128,232 0-80 ; 1 pop 32 @173,54 20-82 ; all shake 6,0 30-72
+eyeglasses: all jab 0,-20 0-72 ; all tilt -6 @128,164 15-82 ; 0/1 blink 45 20-85
+factory: 0/1 blink 80 10-86 ; all squash 6 @128,216 0-44 ; all squash 6 @128,216 38-84
+fan: 1,2,3 turn 360 @128,128 0-88 ; pour sweep @128,128 on 1
+farm: line 3/4/5 flow 1 0-84 ; line 2/1/0 flow 1 10-88 ; fill 3,4 slide -18,0 0-84 ; pour right 6-56
+farm@bold: 5/4/1 flow 1 0-84 ; 6/0 flow 1 10-88
+fork-knife: 0,1,3 tilt 12 @80,224 0-60 ; 2 tilt -12 @180,224 0-60 ; 2 shake 0,6 40-90
+garage: line 2,3,4 dip 60 @128,136 0-84 ; fill 3 dip 60 @128,136 0-84 ; fill all squash 4 @128,200 30-84 ; pour down 34-72
+gavel: all strike 18 @64,192 0-76 ; pour down on 1
+gift: 0,3,4 slide 0,-14 18-84 ; 3 tilt 16 @128,80 0-62 ; 4 tilt -16 @128,80 0-62 ; pour up on 1
+grains: all lean 11 @128,224 0-90 ; all dip 14 @128,224 0-64 ; pour up 6-50
+grains-slash: 1 draw 0-62 ; all shake 6,0 34-86 ; pour up 6-50
+hair-dryer: all tilt -14 @168,173 0-84 ; 2 swing 20 @164,208 10-90 ; 0 pop 24 12-70 ; pour left on 1
+hamburger: 0 slide 0,-20 0-72 ; 2 slide 0,-11 8-76 ; 1 slide 0,-6 16-82 ; pour up on 1
+hammer: all strike 22 @60,196 0-80 ; all shake 0,4 40-80 ; pour down on 1
+hand-coins: 0,3 jab 0,24 0-72 ; 1,2 tilt 6 @32,182 30-88 ; pour down on 1
+handbag: all slide 0,-14 0-78 ; all swing 12 @128,34 0-90 ; pour up on 1
+handbag-simple: 1 dip -24 @128,72 0-56 ; all slide 0,-16 0-68 ; all tilt 8 @128,24 10-74 ; pour up on 2
+hard-hat: all slide 0,-14 0-46 ; all jab 0,10 36-78 ; pour down on 2
+high-heel: all slide 8,0 10-65 ; all tilt 16 @212,196 0-55 ; all jab 0,7 50-85
+hoodie: all swing 9 @128,40 0-90 ; 3 swing 16 @112,79 10-90 ; 2 swing -16 @144,79 14-90
+ice-cream: all swing 10 @128,236 0-90 ; 0 squash 8 @128,136 0-45 ; 0 tilt 7 @128,136 12-75 ; pour down wet on 2
+invoice: line 4/5/6 draw 0-70 ; fill 3,4,5,6 slide 0,8 0-56 ; 0,1,2 pop 22 @48,88 36-88 ; pour right 6-50
+jar: line 1,2,3 slide 0,-20 0-68 ; line 1,2,3 tilt -14 @128,40 12-66 ; fill all slide 0,-10 0-60 ; fill all tilt -8 @128,232 6-66 ; pour up on 1
+jar@bold: 1,2 slide 0,-20 0-68 ; 1,2 tilt -14 @128,42 12-66
+jar-label: line 1,2,3 slide 0,-14 0-62 ; line 1,2,3 tilt 9 @128,40 10-60 ; line 4/5 draw 20-88 ; fill all slide 0,-10 0-60 ; fill all tilt 8 @128,232 6-66 ; pour up on 1
+jar-label@bold: 3,4 slide 0,-14 0-62 ; 3,4 tilt 9 @128,40 10-60 ; line 0/1 draw 20-88
+knife: all strike -16 @184,76 0-68 ; all jab -8,10 24-78 ; pour down on 1
+ladder: 6 tilt 14 @156,73 0-75 ; 7 pinch 36 @left 0-75 ; all jab 0,5 56-90
+ladder-simple: 4/3/2 slide 0,14 0-84 ; all jab 0,-8 30-88 ; pour up on 1
+lamp: 3 stretch 0,22 @top 0-42 ; 3 swing 14 @200,152 36-90 ; 0 pop 8 @128,152 30-84 ; pour out @128,152 14-50
+lamp-pendant: all swing 12 @128,16 0-90 ; 1 pop 18 @128,176 20-78 ; pour out @128,176 on 2
+martini: all tilt 10 @128,144 0-80 ; line 3 tilt -10 @128,72 0-80 ; pour up wet on 1
+money: all pinch 38 @128,128 0-62 ; 0 pop 22 @128,128 40-88
+money-wavy: all slide 0,-16 0-78 ; all lean 12 @128,128 0-90
+needle: all jab -14,14 0-48 ; all jab -22,22 40-90 ; pour down-left through on 2
+nuclear-plant: 0,1 slide 14,-10 0-86 ; 0,1 lean 16 @128,56 4-90 ; pour up on 1
+office-chair: 2,3 pinch 46 @128,168 0-78
+onigiri: all tilt 12 @202,224 0-52 ; all tilt -8 @52,224 34-82 ; all squash 5 @128,224 58-90
+orange: all slide -20,0 0-76 ; all tilt -18 @128,152 0-76 ; 1,2 swing 16 @128,72 22-90
+orange-slice: all swing 18 @128,88 0-90 ; pour out @128,88 6-50
+oven: 1/2/3 pop 40 0-60 ; 4 dip 60 @128,184 16-88 ; pour up on 2
+oven@bold: 1/2/3 pop 40 0-60 ; 4 dip 60 @128,180 16-88
+package: all slide 0,-18 0-58 ; all squash 5 @128,232 40-86 ; line 3 draw 4-80 ; pour down 22-58
+pants: all jab 0,-10 0-45 ; all swing 9 @128,40 15-90
+pepper: all jab 0,-16 0-55 ; all shake 7,0 12-75 ; 2 swing 18 @160,48 18-90
+picnic-table: 0,1,2,3 slide 0,-10 0-42 ; 0,1,2,3 squash 6 @128,192 34-84 ; pour right 0-36
+piggy-bank: 3 swing 26 @32,120 0-90 ; 0 dip 90 25-60 ; 1 slide 0,14 0-55 ; all squash 5 @136,216 30-88 ; pour up on 3
+pint-glass: all slide 0,-16 0-58 ; all tilt -12 @128,200 10-66 ; pour up wet on 1
+pipe: 3 pop 20 @80,184 0-45 ; line 0,1 pop 14 @108,108 20-66 ; 2 pop 20 @184,80 42-88 ; fill all pop 6 @128,128 20-66 ; pour up-right through 4-62
+pipe-wrench: 1 slide -10,10 0-42 ; all strike -20 @164,84 22-88
+pix-logo: all tilt 16 @128,128 0-72 ; all pop 8 @128,128 26-84
+pizza: all slide 0,-18 0-62 ; all swing 12 @128,56 15-90 ; pour down wet on 1
+popcorn: all squash 6 @128,216 0-32 ; 3 jab 0,-16 16-72 ; 3 pop 14 @128,80 16-74 ; pour up on 2
+popsicle: all slide 0,-14 0-50 ; all swing 14 @128,232 10-90 ; pour down wet on 1
+potted-plant: 0,1,4,5 lean 10 @120,152 0-80 ; 0,1,4,5 pop 8 @120,152 0-65 ; 1,5 tilt -10 @120,136 18-88 ; pour up on 2
+receipt: all slide 0,16 0-84 ; 0/1 draw 0-88 ; pour down on 1
+receipt-x: 1,2 pop 30 @128,120 0-55 ; all shake 8,0 14-80 ; pour down 4-44
+rug: all lean 7 @128,48 0-90 ; 4,5,7,8 lean -26 @128,208 12-90 ; 1,2,6,3 lean 18 @128,48 0-76
+scales: 2,3,4 tilt 12 @128,72 0-86 ; 3 tilt -12 @56,88 0-86 ; 4 tilt -12 @200,56 0-86
+screwdriver: all jab -12,12 0-88 ; 0 slide 10,10 12-54 ; 0 slide -10,-10 48-88 ; pour down-left on 1
+seatbelt: line 1 draw 0-70 ; all jab -5,8 34-86 ; pour down on 2
+shirt-folded: all pinch 20 @128,128 0-80 ; line 2 draw 8-88
+shopping-bag: all slide 0,-18 0-80 ; all swing 10 @128,48 6-90 ; 1 dip 36 @top 0-62 ; pour up on 1
+shopping-bag-open: 1 slide 0,14 0-82 ; 2 slide 0,21 0-82 ; 2 dip 28 @top 10-88 ; pour up on 1
+shopping-bag-open@bold: 1 slide 0,12 0-82 ; 2 slide 0,19 0-82 ; 2 dip 28 @top 10-88
+shopping-cart: all jab 20,0 0-86 ; all tilt -8 @92,204 14-76 ; pour up on 1
+shopping-cart-simple: all jab 20,0 0-86 ; all tilt -8 @88,216 14-76 ; pour up on 1
+shovel: all jab -16,16 0-62 ; all tilt -12 @40,216 24-88 ; pour down-left on 1
+shower: 0,1,2,3 slide -16,16 0-80 ; 3/2,1/0 pop -40 12-88 ; pour down-left wet on 1
+sneaker: all slide -10,-8 0-68 ; all tilt 9 @230,200 0-68 ; all squash 5 @128,200 50-88
+sneaker-move: 0,1 jab 16,0 0-72 ; 0,1 tilt 10 @184,208 10-66 ; 2/3 slide -16,0 14-78 ; pour right through on 1
+sock: all swing 14 @148,24 0-90 ; all dip 12 @148,24 8-80
+solar-panel: 5 pop 20 @128,104 0-70 ; 0/1/2/3/4 pop 36 0-84 ; 0/1/2/3/4 blink 80 0-84 ; pour out @128,104 6-56
+solar-panel@bold: 5 pop 20 @128,100 0-70 ; 0/2/1/3/4 pop 36 0-84 ; 0/2/1/3/4 blink 80 0-84
+solar-roof: line 5/1/2 draw 0-80 ; all squash 6 @128,192 10-80 ; pour down 6-50
+stairs: all jab 6,-8 0-46 ; all jab 8,-12 38-88 ; pour up-right 4-66
+stool: all tilt -12 @64,224 0-48 ; all tilt 8 @192,224 40-86
+storefront: line 2/3/4 dip 30 @top 20-88 ; all slide 0,-8 0-48 ; all squash 6 @128,216 38-84
+sunglasses: all slide 0,-16 0-48 ; all tilt -6 @128,136 0-46 ; line 4/3 draw 34-88
+t-shirt: all swing 12 @128,40 0-90 ; all dip -6 @128,40 14-70
+tag: all slide 0,-8 0-40 ; all swing 16 @84,84 0-90 ; pour down-right on 2
+tag-chevron: 0 jab 22,0 0-80 ; 0 pop 8 @200,128 20-70 ; pour right through on 1
+tag-simple: 0 jab 18,0 0-75 ; 0 tilt -8 @48,128 15-80 ; pour right through on 1
+tea-bag: all jab 0,12 0-48 ; all jab 0,18 42-90 ; all swing 10 @160,16 10-90 ; pour up wet on 2
+ticket: all slide 0,-8 10-60 ; all tilt -8 @96,128 0-66 ; 0 draw 14-84 ; pour right 10-56
+tip-jar: line 1,2,3 slide 0,-12 0-48 ; 4,5,6 jab 0,14 14-70 ; 4,5,6 pop 16 @128,144 34-84 ; pour up on 2
+tip-jar@bold: 1,2 slide 0,-12 0-48 ; 3,4,5 jab 0,14 14-70 ; 3,4,5 pop 16 @128,144 34-84
+tire: 3,4 slide 0,12 0-66 ; all slide 10,0 0-70 ; all tilt 5 @128,224 0-66 ; pour right through on 2
+toolbox: 2/3 slide 0,-16 0-56 ; all slide 0,-14 34-88 ; pour up on 2
+tote: all slide 0,-14 0-78 ; all swing -11 @128,24 8-90 ; pour up on 1
+tote-simple: all slide -8,-12 0-78 ; all tilt -10 @128,24 0-82 ; pour up on 1
+towel: all lean 10 @128,32 0-90 ; 1 slide 0,-12 8-78 ; pour down wet on 1
+tractor: all shake 0,3 0-40 ; all slide 12,0 14-88 ; all tilt -6 @68,172 16-76 ; pour right through on 2
+trademark: 1,2/3 slide 0,-18 0-78 ; 0 pop 7 @128,128 30-86 ; pour out @128,128 0-36
+trademark@bold: 1,2/3 slide 0,-18 0-78 ; 0 pop 7 @128,128 30-86
+trademark-registered: 1 draw 0-70 ; 2 draw 36-88 ; pour out @128,128 0-36
+truck-trailer: all jab 14,0 0-88 ; all tilt -4 @56,184 10-78 ; pour right through on 1
+wallet: 1 slide -28,0 0-70 ; 1 pop 40 44-88 ; 0 squash 6 @128,200 40-88 ; pour right 28-66
+warehouse: 2,3 dip 60 @128,128 0-84 ; pour down 34-72
+washing-machine: 3,4 turn 360 @128,128 0-88 ; all shake 5,2 14-84 ; pour sweep @128,128 on 1
+windmill: 0,1 turn 360 @128,96 0-88 ; pour sweep @128,96 on 1
+wine: all tilt -12 @128,240 0-86 ; line 3 tilt 13 @128,108 6-84 ; pour up wet on 1
+wrench: all strike 24 @174,82 0-84
+yarn: line 1,2,3,4,5,6,7 slide 12,0 0-84 ; line 1,2,3,4,5,6,7 tilt 16 @128,128 0-84 ; line 0 pinch 30 @232,224 0-84 ; fill all slide 10,0 0-84 ; fill all tilt 5 @128,224 0-84 ; pour right through on 1

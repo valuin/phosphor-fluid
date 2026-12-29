@@ -1,0 +1,40 @@
+virus  0[40,40,216,216] 1[88,88,128,128] 2[160,112,192,144] 3[112,160,144,192] 4[128,16,128,40] 5[216,128,240,128] 6[16,128,40,128] 7[128,216,128,240] 8[48,48,66,66] 9[190,48,208,66] 10[190,190,208,208] 11[48,190,66,208]  | filled: solid 0; ink line 4,5,6,7,8,9,10,11; cut out, moves on its own 1,2,3
+visor  0[8,64,248,192] 1[80,96,176,96]  | filled: solid 0; cut out, moves on its own 1
+voicemail  0[8,80,104,176] 1[152,80,248,176] 2[56,176,200,176]  | filled: solid 0,1; ink line 2
+volleyball  0[80,45,128,128] 1[80,128,128,211] 2[128,128,224,128] 3[117,33,173,128] 4[51,89,105,186] 5[105,166,216,184] 6[32,32,224,224]  | filled: solid 3,4,5,6; ink line 0,1,2
+wall  0[128,56,128,104] 1[80,104,80,152] 2[176,104,176,152] 3[128,152,128,200] 4[32,104,224,104] 5[32,152,224,152] 6[32,56,224,200]  | filled: solid 6; cut out, moves on its own 0,1,2,3; absent 4,5
+warehouse  0[16,192,240,192] 1[16,48,240,96] 2[72,128,184,192] 3[72,160,184,160] 4[32,93,32,192] 5[224,51,224,192]  | filled: solid 2; ink line 0,1,3,4,5
+warning  0[24,32,232,216] 1[128,104,128,144] 2[116,168,140,192]  | filled: solid 0; cut out, moves on its own 1,2
+warning-circle  0[32,32,224,224] 1[128,80,128,136] 2[116,160,140,184]  | filled: solid 0; cut out, moves on its own 1,2
+warning-diamond  0[128,80,128,136] 1[116,160,140,184] 2[21,21,235,235]  | filled: cut out, moves on its own 0,1; absent 2
+warning-octagon  0[128,80,128,136] 1[32,32,224,224] 2[116,160,140,184]  | filled: solid 1; cut out, moves on its own 0,2
+watch  0[56,56,200,200] 1[88,24,168,68] 2[88,188,168,232] 3[128,88,168,128]  | filled: solid 0,1,2; cut out, moves on its own 3
+wave-sawtooth  0[24,64,232,192]  | filled: cut out, moves on its own 0
+wave-sine  0[24,64,232,192]  | filled: cut out, moves on its own 0
+wave-square  0[24,72,232,184]  | filled: cut out, moves on its own 0
+wave-triangle  0[24,56,232,200]  | filled: cut out, moves on its own 0
+waveform  0[48,96,48,160] 1[88,32,88,224] 2[128,64,128,192] 3[168,96,168,160] 4[208,80,208,176]  | filled: cut out, moves on its own 0,1,2,3,4
+waveform-slash  0[48,96,48,160] 1[48,40,208,216] 2[88,84,88,224] 3[88,32,88,36] 4[128,128,128,192] 5[128,64,128,80] 6[168,96,168,124] 7[208,80,208,168]  | filled: cut out, moves on its own 0,1,2,3,4,5,6,7
+waves  0[40,168,216,200] 1[40,112,216,144] 2[40,56,216,88]  | filled: cut out, moves on its own 0,1,2
+webcam  0[56,32,200,176] 1[96,72,160,136] 2[128,176,128,208] 3[32,208,224,208]  | filled: solid 0; ink line 2,3; cut out, moves on its own 1
+webcam-slash  0[128,176,128,208] 1[48,40,208,216] 2[56,63,163,176] 3[92,32,200,145] 4[121,72,160,114] 5[32,208,201,208] 6[96,94,135,136]  | filled: solid 2,3; ink line 0,1,5; cut out, moves on its own 6; absent 4
+webhooks-logo  0[176,152,208,184] 1[112,48,144,80] 2[48,152,80,184] 3[24,144,192,208] 4[64,24,165,168] 5[128,64,232,208]  | filled: solid 0,1,2,3,4,5
+wechat-logo  0[120,128,144,152] 1[176,128,200,152] 2[88,80,232,224] 3[24,32,164,176]  | filled: solid 2; ink line 3; cut out, moves on its own 0,1
+whatsapp-logo  0[72,72,184,184] 1[32,32,224,224]  | filled: solid 1; cut out, moves on its own 0
+wheelchair  0[104,72,248,200] 1[80,24,128,72] 2[48,96,176,224]  | filled: solid 0,1; ink line 2
+wheelchair-motion  0[152,24,200,72] 1[48,112,160,224] 2[48,80,200,216]  | filled: solid 0; ink line 1,2
+wifi-low  0[116,192,140,216] 1[88,152,168,165]  | filled: solid 0,1
+wifi-medium  0[116,192,140,216] 1[56,104,200,129] 2[88,152,168,165]  | filled: solid 0,1,2
+wifi-none  0[116,192,140,216]  | filled: cut out, moves on its own 0
+wifi-slash  0[48,40,208,216] 1[116,192,140,216] 2[24,66,72,93] 3[107,56,232,93] 4[56,106,108,129] 5[152,106,200,129] 6[88,152,155,165]  | filled: solid 1,2,3,4,5,6; ink line 0
+wifi-x  0[176,56,224,104] 1[176,56,224,104] 2[116,192,140,216] 3[88,152,168,165] 4[24,56,136,93] 5[56,104,136,129]  | filled: solid 2,3,4,5; ink line 0,1
+wind  0[40,160,176,208] 1[24,48,144,96] 2[32,80,232,128]  | filled: solid 0,1,2
+wine  0[128,184,128,240] 1[88,240,168,240] 2[56,32,200,184] 3[60,96,199,120]  | filled: solid 2,3; ink line 0,1
+wrench  0[32,32,224,224]  | filled: solid 0
+x  0[56,56,200,200] 1[56,56,200,200]  | filled: cut out, moves on its own 0,1
+x-circle  0[96,96,160,160] 1[96,96,160,160] 2[32,32,224,224]  | filled: solid 2; cut out, moves on its own 0,1
+x-logo  0[48,40,208,216] 1[48,144,114,216] 2[142,40,208,112]  | filled: solid 0,1; ink line 2
+x-square  0[40,40,216,216] 1[96,96,160,160] 2[96,96,160,160]  | filled: solid 0; cut out, moves on its own 1,2
+yarn  0[128,224,232,224] 1[32,32,224,224] 2[92,87,215,217] 3[57,54,189,193] 4[132,126,224,224] 5[32,120,85,135] 6[44,81,111,103] 7[77,47,144,76]  | filled: solid 1; ink line 0,4; cut out, moves on its own 3,7; absent 2,5,6
+yin-yang  0[32,32,224,224] 1[116,164,140,188] 2[80,32,176,224] 3[116,68,140,92]  | filled: solid 0,2,3; cut out, moves on its own 1
+youtube-logo  0[112,96,160,160] 1[24,48,232,208]  | filled: solid 1; cut out, moves on its own 0

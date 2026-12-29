@@ -1,0 +1,2 @@
+signature: 1 flow 1 0-90 ; pour right 0-34
+translate: 2,3,4,5 slide 0,-12 0-52 ; 0,1 slide 0,-12 32-88 ; pour down-right 0-40

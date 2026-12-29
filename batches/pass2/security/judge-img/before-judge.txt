@@ -1,0 +1,51 @@
+# security: Phosphor's own category. How to write a line: docs/writing-scores.md
+biohazard: 0 pop 12 @128,148 0-50 ; 1,2,3 pop 12 @128,148 12-84 ; pour out @128,148 on 2
+detective: 0,4 tilt -8 @128,120 0-80 ; 0,4 slide 0,-10 0-80 ; 1,2,3 slide 14,0 10-58 ; 1,2,3 slide -14,0 44-92
+exclamation-mark: all jab 0,18 0-62 ; 1 dip -16 @128,48 0-62 ; 0 pop 46 22-80 ; pour down 0-36
+fallout-shelter: 1,2,3 tilt 30 @128,128 0-76 ; 1,2,3 pop 14 @128,128 0-60 ; pour out @128,128 on 2
+fingerprint: all pop -8 @128,128 0-50 ; line 1/2/0,5/4,6/3 blink 65 10-90 ; fill 1/2/0,5/4 blink 65 10-90 ; pour down 4-58
+fingerprint@bold: all pop -8 @128,128 0-50 ; 0/2/1/3,4/5 blink 65 10-90
+fingerprint-simple: all pop -8 @128,128 0-50 ; line 5/1/0,4/2,3 blink 65 10-90 ; fill all pop 6 @128,128 40-90 ; pour down 4-58
+fire-extinguisher: 3 tilt 18 @136,32 0-70 ; all shake 5,0 16-80 ; pour up on 1
+info: 2 jab 0,-14 0-62 ; 2 pop 24 0-62 ; 1 dip -14 @128,176 14-74 ; 0 pop 6 @128,128 14-74 ; pour out @128,128 0-36
+key: all jab -14,14 0-46 ; all tilt 16 @128,128 28-88 ; pour down-left on 1
+keyhole: all tilt 34 @128,128 0-80 ; pour out @128,128 on 1
+lock: 2 tilt 26 @160,88 0-60 ; 2 slide 0,-14 0-60 ; all squash 6 @128,216 46-92 ; pour down 26-60
+lock-key: 0,1 tilt 30 @128,140 0-60 ; 3 slide 0,-14 0-60 ; all squash 6 @128,216 46-92 ; pour down 26-60
+lock-key-open: 2,3 tilt -30 @128,140 0-60 ; 1 tilt -22 @88,88 10-76 ; all squash 5 @128,216 52-92 ; pour up on 2
+lock-laminated: 4 slide 0,-14 0-60 ; 0/1/2 slide 0,6 30-88 ; all squash 6 @128,216 46-92 ; pour down 26-60
+lock-laminated-open: 4 tilt -22 @88,88 0-66 ; 2/1/0 slide 0,-6 10-80 ; all squash 5 @128,216 52-92 ; pour up on 1
+lock-laminated-open@bold: 3 tilt -22 @88,88 0-66 ; 1/0 slide 0,-6 10-80 ; all squash 5 @128,216 52-92
+lock-laminated@bold: 3 slide 0,-14 0-60 ; 0/1 slide 0,6 30-88 ; all squash 6 @128,216 46-92
+lock-open: 2 tilt -22 @88,88 0-66 ; 1 pop 34 14-70 ; all squash 5 @128,216 52-92 ; pour up on 1
+lock-simple: 1 slide 0,-14 0-60 ; all squash 6 @128,216 46-92 ; pour down 26-60
+lock-simple-open: 1 tilt -22 @88,88 0-66 ; all squash 5 @128,216 52-92 ; pour up on 1
+password: all jab 0,10 0-54 ; 1,2,3,4,5 pop 36 @112,128 0-48 ; 6,7,8,9,10 pop 36 @208,128 22-72 ; 0 blink 85 40-90 ; pour right 0-40
+prohibit: all swing 24 @128,128 0-92 ; pour out @128,128 on 1
+prohibit-inset: all swing 34 @128,128 0-92 ; pour out @128,128 on 1
+question: 1 tilt 18 @128,144 0-70 ; 1 slide 0,-12 0-70 ; 0 pop 34 @128,180 26-82 ; 2 pop 6 @128,128 26-82 ; pour out @128,128 0-36
+question-mark: all tilt 8 @128,216 0-72 ; 0 slide 0,-12 0-72 ; 1 pop 38 @128,208 26-82 ; pour right 0-36
+radioactive: 3 pop 44 0-46 ; 0,1,2 tilt 24 @128,128 8-86 ; 0,1,2 pop 10 @128,128 8-70 ; pour out @128,128 on 3
+seal: 0 turn 90 0-78 ; all pop 8 0-60 ; pour sweep @128,128 on 1
+seal-check: 0 turn 90 0-60 ; 1 draw 8-88 ; pour sweep @128,128 0-46
+seal-percent: 0 turn 90 0-60 ; line 1/2 pop 34 12-88 ; fill 1,2,3 pop 14 @128,128 12-80 ; pour sweep @128,128 0-46
+seal-question: 0 turn 90 0-60 ; 2 tilt 16 @128,144 10-74 ; 1 pop 34 @128,180 34-88 ; pour sweep @128,128 0-46
+seal-warning: 0 turn 90 0-60 ; 1 jab 0,10 6-62 ; 2 pop 34 28-82 ; pour sweep @128,128 0-46
+security-camera: 1,2 tilt -16 @166,142 0-60 ; 1,2 tilt 9 @166,142 42-92 ; pour down-left on 1
+shield: all jab 0,-18 0-74 ; all pop 8 @128,140 22-84 ; pour up on 1
+shield-check: all jab 0,-14 0-66 ; 1 draw 8-88 ; pour up on 1
+shield-checkered: all jab 0,-18 0-74 ; 1,2 pop 8 @128,128 22-84 ; pour up on 1
+shield-chevron: all jab 0,-14 0-66 ; 1 slide 0,-14 12-84 ; pour up on 1
+shield-plus: all jab 0,-14 0-66 ; 0,1 turn 90 @128,128 8-76 ; 0,1 pop 26 @128,128 8-76 ; pour up on 1
+shield-slash: all jab 0,-14 0-66 ; 0 jab 11,12 22-86 ; pour up on 1
+shield-star: all jab 0,-14 0-66 ; 0,1,2,3,4 pop 28 @128,136 10-74 ; 0,1,2,3,4 tilt 24 @128,136 10-84 ; pour up on 1
+shield-warning: all jab 0,-14 0-66 ; 0 jab 0,10 10-66 ; 1 pop 34 30-84 ; pour up on 1
+siren: 3,4 pop 6 @128,168 0-50 ; 4 slide -26,0 0-76 ; 2/0/1 pop 60 8-90 ; pour out @128,120 2-44
+siren@bold: 3,5 pop 6 @128,168 0-50 ; 5 slide -26,0 0-76 ; 2/0/1 pop 60 8-90
+vault: 3,4,5 turn 360 @152,128 0-84 ; 3,4,5 pop 14 @152,128 0-84 ; pour sweep @152,128 on 1
+vault@bold: 3,4 turn 360 @148,124 0-84 ; 3,4 pop 14 @148,124 0-84
+wall: all dip -10 @128,200 0-86 ; line 3 slide -22,0 0-60 ; line 1,2 slide 22,0 14-74 ; line 0 slide -22,0 28-88 ; pour up on 1
+warning: 1 jab 0,10 0-60 ; 2 pop 34 24-80 ; 0 pop 7 @128,216 0-60
+warning-circle: 1 jab 0,10 0-60 ; 2 pop 34 24-80 ; 0 pop 7 @128,128 0-60
+warning-diamond: 0 jab 0,10 0-60 ; 1 pop 34 24-80 ; all pop 7 @128,128 0-60
+warning-octagon: 0 jab 0,10 0-60 ; 2 pop 34 24-80 ; 1 pop 7 @128,128 0-60

@@ -1,0 +1,5 @@
+warehouse: line 2,3 dip 60 @128,128 0-84 ; fill 3 slide 0,-14 0-84 ; all squash 5 @128,192 34-84 ; pour down 34-72
+washing-machine: 3,4 turn 360 @128,128 0-88 ; pour sweep @128,128 on 1
+windmill: 0,1 turn 180 @128,96 0-88 ; pour sweep @128,96 on 1
+gift: 0,3,4 slide 0,-14 0-72 ; all squash 5 @128,208 50-90 ; pour up on 1
+lamp: 3 swing 16 @200,152 0-80 ; 0 pop 8 @128,152 20-80 ; pour out @128,152 14-50

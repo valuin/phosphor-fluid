@@ -1,0 +1,2 @@
+// one file per variant round, so rest.mjs can judge each
+import { readFileSync, writeFileSync } from 'node:fs'; const s = {}, r = []; for (const l of readFileSync(process.argv[2], 'utf8').split('\n').filter(Boolean)) { const n = l.split(':')[0], k = s[n] = (s[n] ?? -1) + 1; (r[k] ??= []).push(l); } r.forEach((x, i) => writeFileSync(process.argv[2].replace('.txt', `.r${i + 1}.txt`), x.join('\n') + '\n'));

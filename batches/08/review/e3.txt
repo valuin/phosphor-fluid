@@ -1,0 +1,17 @@
+package: all slide 0,-23 0-58 ; all swing 6 @128,232 36-93 ; line 3 draw 5-95
+notepad: 0/1 draw 5-95 ; all swing 9 @128,32 0-90
+messenger-logo: 0 jab 13,-8 0-83 ; 0 pop 14 10-90
+mastodon-logo: 1/2 draw 0-95
+mountains: 0 slide -38,-15 0-94 ; 0 pop 12 26-87
+money: all pinch 90 @128,128 0-62 ; 0 pop 26 48-98
+monitor: 0 pinch 58 @128,120 0-60 ; 0 pinch 34 @128,120 48-98
+number-one: 0 dip 20 @136,208 0-36 ; 0 slide 0,-26 20-92
+number-circle-one: 1 dip 20 @132,176 0-36 ; 1 slide 0,-24 20-90
+number-square-one: 1 dip 20 @132,176 0-36 ; 1 slide 0,-24 20-94
+number-seven: 0 tilt -24 @168,48 0-85 ; 0 slide 6,0 0-85
+map-pin-area: 0,1 slide 0,-22 0-57 ; 2 pinch 26 @128,184 0-50 ; 2 pinch -10 @128,184 35-94
+notion-logo: 0,3 pinch 30 @128,128 0-80
+microscope: 2 slide 0,13 0-72 ; 1 slide -21,0 18-88
+note-blank: 1 draw 0-84 ; all tilt -12 @40,40 0-81
+note: 0/1/2 draw 0-100 ; 4 pop -40 @212,212 0-60
+option: 1 slide 0,52 0-60 ; 0 flow 1 20-100

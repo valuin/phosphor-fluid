@@ -1,0 +1,242 @@
+{
+  "thermometer-cold": {
+    "better": "B",
+    "A_ok": false,
+    "B_ok": true,
+    "why": "B drops the mercury. A squashes and fades the glass."
+  },
+  "egg": {
+    "better": "B",
+    "A_ok": false,
+    "B_ok": true,
+    "why": "B rocks on its rounded base. A squashes the shell."
+  },
+  "devices": {
+    "better": "B",
+    "A_ok": false,
+    "B_ok": true,
+    "why": "B shifts attention between screens. A compresses both devices like rubber."
+  },
+  "calendar": {
+    "better": "A",
+    "A_ok": true,
+    "B_ok": false,
+    "why": "A flips the date. B barely skews the entire calendar."
+  },
+  "gitlab-logo-simple": {
+    "better": "A",
+    "A_ok": true,
+    "B_ok": false,
+    "why": "A gives the fox a head tilt. B just fades."
+  },
+  "vinyl-record": {
+    "better": "B",
+    "A_ok": true,
+    "B_ok": true,
+    "why": "B spins steadily around the spindle. A rocks back and forth."
+  },
+  "arrow-down-left": {
+    "better": "B",
+    "A_ok": false,
+    "B_ok": true,
+    "why": "B slides toward the arrowhead. A tips the shaft awkwardly."
+  },
+  "pen": {
+    "better": "A",
+    "A_ok": true,
+    "B_ok": false,
+    "why": "A flicks through writing strokes. B barely shifts its angle."
+  },
+  "file-tsx": {
+    "better": "A",
+    "A_ok": false,
+    "B_ok": false,
+    "why": "A bumps letters into the page. B merely fades the extension."
+  },
+  "monitor-arrow-up": {
+    "better": "B",
+    "A_ok": false,
+    "B_ok": true,
+    "why": "B lifts the arrow independently. A squashes the monitor instead."
+  },
+  "buildings": {
+    "better": "A",
+    "A_ok": true,
+    "B_ok": false,
+    "why": "A raises separate rooftops and lights windows. B dims everything together."
+  },
+  "washing-machine": {
+    "better": "A",
+    "A_ok": true,
+    "B_ok": false,
+    "why": "A turns the drum inside a steady casing. B flattens everything."
+  },
+  "desktop-tower": {
+    "better": "A",
+    "A_ok": true,
+    "B_ok": false,
+    "why": "A pulses the power light before the screen. B compresses hardware."
+  },
+  "box-arrow-up": {
+    "better": "A",
+    "A_ok": true,
+    "B_ok": false,
+    "why": "A pushes the lid upward. B squashes box and arrow together."
+  },
+  "moped": {
+    "better": "A",
+    "A_ok": true,
+    "B_ok": false,
+    "why": "A lifts the front wheel convincingly. B barely budges."
+  },
+  "timer": {
+    "better": "B",
+    "A_ok": false,
+    "B_ok": true,
+    "why": "B sweeps clockwise. A jerks backward twice without advancing."
+  },
+  "shopping-cart-simple": {
+    "better": "B",
+    "A_ok": false,
+    "B_ok": true,
+    "why": "B rolls and tips together. A lifts basket off stationary wheels."
+  },
+  "repeat": {
+    "better": "B",
+    "A_ok": false,
+    "B_ok": true,
+    "why": "B completes the exchange. A reverses before the arrows trade places."
+  },
+  "chat-teardrop": {
+    "better": "A",
+    "A_ok": true,
+    "B_ok": false,
+    "why": "A pops from the bubble’s tip. B barely bobs."
+  },
+  "copy": {
+    "better": "B",
+    "A_ok": false,
+    "B_ok": false,
+    "why": "Both expose rear strokes through the front sheet. B conveys duplication."
+  },
+  "power": {
+    "better": "A",
+    "A_ok": true,
+    "B_ok": true,
+    "why": "A dims the bar then ring like switching off. B presses."
+  },
+  "file-video": {
+    "better": "A",
+    "A_ok": true,
+    "B_ok": false,
+    "why": "A tilts the camera and extends its lens. B mostly fades."
+  },
+  "windows-logo": {
+    "better": "B",
+    "A_ok": false,
+    "B_ok": true,
+    "why": "B lights individual panes in sequence. A flattens the logo."
+  },
+  "ticket": {
+    "better": "B",
+    "A_ok": false,
+    "B_ok": true,
+    "why": "B traces the tear line. A just shrinks and tilts."
+  },
+  "house-simple": {
+    "better": "B",
+    "A_ok": false,
+    "B_ok": false,
+    "why": "A dims and flattens. B keeps the foundation but stretches walls."
+  },
+  "text-h-four": {
+    "better": "A",
+    "A_ok": false,
+    "B_ok": false,
+    "why": "A merely dims letters. B leaves a ghost four outside."
+  },
+  "columns": {
+    "better": "B",
+    "A_ok": false,
+    "B_ok": true,
+    "why": "B reallocates column widths. A flashes outlines without changing layout."
+  },
+  "moped-front": {
+    "better": "B",
+    "A_ok": false,
+    "B_ok": true,
+    "why": "B flashes the headlight and banks. A barely leans."
+  },
+  "number-square-eight": {
+    "better": "A",
+    "A_ok": true,
+    "B_ok": false,
+    "why": "A spins through infinity inside the square. B pulses arbitrarily twice."
+  },
+  "television-simple": {
+    "better": "B",
+    "A_ok": false,
+    "B_ok": true,
+    "why": "B swivels the aerial as reception flickers. A squashes the set."
+  },
+  "seal-question": {
+    "better": "B",
+    "A_ok": false,
+    "B_ok": true,
+    "why": "B cocks the question mark inquisitively. A just shrinks the badge."
+  },
+  "arrow-u-left-down": {
+    "better": "A",
+    "A_ok": true,
+    "B_ok": true,
+    "why": "Both dip downward. A gives the arrowhead a clearer accent."
+  },
+  "palette": {
+    "better": "B",
+    "A_ok": false,
+    "B_ok": true,
+    "why": "B highlights successive paint dots. A crowds them together."
+  },
+  "cigarette-slash": {
+    "better": "B",
+    "A_ok": false,
+    "B_ok": true,
+    "why": "B lets smoke dissipate. A rocks the entire prohibition sign."
+  },
+  "sneaker-move": {
+    "better": "B",
+    "A_ok": false,
+    "B_ok": true,
+    "why": "B kicks off independently. A rotates speed lines with the shoe."
+  },
+  "moon": {
+    "better": "B",
+    "A_ok": false,
+    "B_ok": true,
+    "why": "B rocks and dims like moonlight. A barely drifts upward."
+  },
+  "monitor-play": {
+    "better": "B",
+    "A_ok": false,
+    "B_ok": true,
+    "why": "B pulses the play triangle. A squashes the whole display."
+  },
+  "text-h-six": {
+    "better": "A",
+    "A_ok": false,
+    "B_ok": false,
+    "why": "A merely fades. B loses the crossbar, making H resemble II."
+  },
+  "file-txt": {
+    "better": "B",
+    "A_ok": false,
+    "B_ok": false,
+    "why": "A squashes letters into tiny marks. B just dims the extension."
+  },
+  "speaker-simple-high": {
+    "better": "B",
+    "A_ok": false,
+    "B_ok": true,
+    "why": "B sends waves outward. A makes the speaker body blink."
+  }
+}

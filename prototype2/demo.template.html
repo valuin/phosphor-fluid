@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Afterglow: sets with their own character</title>
+<!-- Icon geometry: Phosphor Icons, MIT License, Copyright (c) 2023 Phosphor Icons -->
+<style>
+:root{color-scheme:light dark;--fg:var(--foreground,light-dark(#1c1c1f,#f3f3f5));--mut:var(--muted-foreground,light-dark(#6b6b74,#a0a0aa));--line:var(--border,light-dark(#e2e2e7,#34343b));--hov:var(--muted,light-dark(#f2f2f5,#26262b))}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 var(--font-sans,system-ui);color:var(--fg)}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center}h2{font-size:14px;font-weight:600;margin:0}section{margin-top:28px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:6px}p{margin:0;color:var(--mut)}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;border-radius:8px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;padding:3px;gap:2px}.seg button{padding:8px 12px;color:var(--mut)}.seg [aria-pressed=true]{background:var(--hov);color:var(--fg)}
+.play{padding:10px 14px;border:1px solid var(--line);white-space:nowrap}button:focus-visible{outline:2px solid var(--ring,#5b8def);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(8,1fr);gap:4px}.grid button{aspect-ratio:1;display:grid;place-items:center}.grid span{display:block;width:44px;height:44px;pointer-events:none}.grid svg{display:block;width:100%;height:100%}
+@media(hover:hover){.grid button:hover,.play:hover{background:var(--hov)}}@media(max-width:560px){.grid{grid-template-columns:repeat(4,1fr)}}
+</style></head><body><header><div class="seg" id="mode" role="group" aria-label="Animation version"></div></header><main id="m"></main>
+<script>/*CODE*/
+const all=[],bar=document.getElementById('mode');
+for(const[k,l]of[['bounce','Same bounce'],['act','Own action'],['body','Own action + body']]){const b=document.createElement('button');b.textContent=l;b.setAttribute('aria-pressed',k==='body');b.onclick=()=>{[...bar.children].forEach(x=>x.setAttribute('aria-pressed',x===b));all.forEach(g=>g.mode=k)};bar.append(b)}
+for(const s in SETS){const[t,d,l]=SETS[s],sec=document.createElement('section');sec.innerHTML='<div class="row"><div><h2>'+t+'</h2><p>'+d+'</p></div><button class="play">Play row</button></div><div class="grid"></div>';const mine=[];
+for(const n of l.split(' ')){const b=document.createElement('button'),h=document.createElement('span');b.title=n.replace(/-/g,' ');b.setAttribute('aria-label',b.title);b.setAttribute('aria-pressed',false);b.append(h);const g=new Glyph(h,D[n],s);g.mode='body';all.push(g);mine.push([g,b]);
+b.onpointerenter=e=>{if(e.pointerType==='mouse')g.play()};b.onclick=()=>{g.play(true);b.setAttribute('aria-pressed',!!g.fill)};sec.lastChild.append(b)}
+sec.querySelector('.play').onclick=()=>mine.forEach(([g,b],i)=>setTimeout(()=>{g.play(true);b.setAttribute('aria-pressed',!!g.fill)},i*110));document.getElementById('m').append(sec)}
+</script></body></html>

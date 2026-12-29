@@ -1,0 +1,15 @@
+phone-plus: 0 tilt 8 @128,128 0-66 ; 1,2 turn 90 @176,80 8-70 ; 1,2 pop 22 @176,80 8-76 ; pour up on 1
+phone-x: 0,1 turn 90 @176,80 0-60 ; 0,1 pop 22 @176,80 14-76 ; 2 jab 0,14 20-84 ; pour down on 3
+camera-plus: 0,1 turn 90 @128,136 0-85 ; 0,1 pop 28 @128,136 0-75 ; pour out @128,136 on 2
+shield-plus: all jab 0,-14 0-66 ; 0,1 turn 90 @128,128 8-76 ; 0,1 pop 26 @128,128 8-76 ; pour up on 1
+battery-plus: 0,1 turn 90 @116,128 0-66 ; 0,1 pop 26 @116,128 22-82 ; all slide -7,0 28-82 ; pour right 12-58
+battery-plus-vertical: 2,3 turn 90 @128,140 0-66 ; 2,3 pop 26 @128,140 22-82 ; all slide 0,7 28-82 ; pour up 12-58
+bluetooth-x: 3,4 turn 90 0-60 ; 3,4 pop 24 16-74 ; 0,1,2,5 jab -8,0 26-84 ; pour right 10-50
+cell-signal-x: 0,1 turn 90 0-60 ; 0,1 pop 22 16-74 ; line 6/5/4/2/3 dip 24 @bottom 16-86 ; pour right 10-50
+cloud-x: 1,2 turn 90 0-60 ; 1,2 pop 22 16-74 ; 0 slide -6,0 24-84
+cloud-x@bold: 1,2 turn 90 0-60 ; 1,2 pop 22 16-74 ; 0 slide -6,0 24-84
+network-x: 6,7 turn 90 0-60 ; 6,7 pop 22 16-74 ; 0/1 pop 14 22-86 ; pour down 10-52
+wifi-x: 0,1 turn 90 0-60 ; 0,1 pop 22 16-74 ; line 2/3/5/4 blink 55 10-86 ; pour out @128,204 10-54
+calendar-plus: 1,2 slide 0,-12 0-40 ; 4,5 turn 90 @128,152 10-82 ; 4,5 pop 30 @128,152 10-75 ; pour down on 1
+file-cpp: 0 jab 0,12 0-54 ; 3,4 turn 90 @128,180 12-66 ; 5,6 turn 90 @196,180 32-86 ; 3,4/5,6 pop 16 14-88 ; pour right 8-58
+file-cpp@bold: 0 jab 0,12 0-54 ; 3,4 turn 90 @128,180 12-66 ; 5,6 turn 90 @200,180 32-86 ; 3,4/5,6 pop 16 14-88

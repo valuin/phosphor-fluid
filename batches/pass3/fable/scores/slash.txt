@@ -1,0 +1,40 @@
+# One rule for the 36 slash icons. A slash icon is a thing that is off, so it never does the thing's own action (a bell that is off does not ring) and never loses its slash, not for a moment. A gap runs down the slash from its dot at the top left, as if it were struck again, and the whole drawing gives a little along the cut.
+# Each line keeps the route of its fill; where the fill waited for a clause, it now goes with the slash (on 1). calendar-slash is the exception: its slash is the edge of the cut body, not a stroke, so its two halves part along the cut as they do today. Drawing the slash itself is left to the change from the plain icon (eye > eye-slash), which the player does.
+bell-simple-slash: 0 flow 1 0-62 ; all jab 9,10 38-90 ; pour down on 1
+bell-slash: 0 flow 1 0-62 ; all jab 9,10 38-90 ; pour down on 1
+bluetooth-slash: 1 flow 1 0-62 ; all jab 9,10 38-90 ; pour right on 1
+calendar-slash: 1,4 slide -9,10 12-82 ; 0,2,3 slide 10,-9 12-82 ; pour down on 1
+calendar-slash@bold: all slide 10,-9 12-82 ; 1 slide -19,19 12-82
+camera-slash: 0 flow 1 0-62 ; all jab 9,10 38-90 ; pour out @128,136 on 1
+cell-signal-slash: 2 flow 1 0-62 ; all jab 9,10 38-90 ; pour right on 1
+chat-centered-slash: 0 flow 1 0-62 ; all jab 9,10 38-90 ; pour out @128,224 on 1
+chat-circle-slash: 0 flow 1 0-62 ; all jab 9,10 38-90 ; pour out @32,224 on 1
+chat-slash: 0 flow 1 0-62 ; all jab 9,10 38-90 ; pour out @32,232 on 1
+chat-teardrop-slash: 0 flow 1 0-62 ; all jab 9,10 38-90 ; pour out @40,216 on 1
+cigarette-slash: 3 flow 1 0-62 ; all jab 9,10 38-90 ; pour left 8-58
+cloud-slash: 0 flow 1 0-62 ; all jab 9,10 38-90 ; pour up on 1
+device-mobile-slash: 0 flow 1 0-62 ; all jab 9,10 38-90 ; pour up on 1
+drop-slash: 0 flow 1 0-62 ; all jab 9,10 38-90 ; pour up wet 6-50
+ear-slash: 0 flow 1 0-62 ; all jab 9,10 38-90 ; pour in @128,128 on 1
+eye-slash: 0 flow 1 0-62 ; all jab 9,10 38-90 ; pour out @128,128 on 1
+gps-slash: 4 flow 1 0-62 ; all jab 9,10 38-90 ; pour in @128,128 6-46
+grains-slash: 1 flow 1 0-62 ; all jab 9,10 38-90 ; pour up 6-50
+lightning-slash: 0 flow 1 0-62 ; all jab 9,10 38-90 ; pour down on 1
+microphone-slash: 1 flow 1 0-62 ; all jab 9,10 38-90 ; pour up on 1
+network-slash: 3 flow 1 0-62 ; all jab 9,10 38-90 ; pour down on 1
+pencil-simple-slash: 1 flow 1 0-62 ; all jab 9,10 38-90 ; pour down-left 6-50
+pencil-slash: 2 flow 1 0-62 ; all jab 9,10 38-90 ; pour down-left 6-50
+phone-slash: 0 flow 1 0-62 ; all jab 9,10 38-90 ; pour up on 1
+push-pin-simple-slash: 2 flow 1 0-62 ; all jab 9,10 38-90 ; pour down 18-56
+push-pin-slash: 1 flow 1 0-62 ; all jab 9,10 38-90 ; pour down-left 18-56
+selection-slash: line 6 flow 1 0-62 ; all jab 9,10 38-90 ; pour down-right 4-42
+shield-slash: 0 flow 1 0-62 ; all jab 9,10 38-90 ; pour up on 1
+speaker-simple-slash: 2 flow 1 0-62 ; all jab 9,10 38-90 ; pour right on 1
+speaker-slash: 0 flow 1 0-62 ; all jab 9,10 38-90 ; pour right on 1
+subtitles-slash: 1 flow 1 0-62 ; all jab 9,10 38-90 ; pour right on 1
+text-t-slash: 0 flow 1 0-62 ; all jab 9,10 38-90 ; pour right 0-40
+video-camera-slash: 1 flow 1 0-62 ; all jab 9,10 38-90 ; pour left on 1
+waveform-slash: 1 flow 1 0-62 ; all jab 9,10 38-90 ; pour right on 1
+waveform-slash@bold: 1 flow 1 0-62 ; all jab 9,10 38-90
+webcam-slash: 1 flow 1 0-62 ; all jab 9,10 38-90 ; pour out @128,104 on 1
+wifi-slash: 0 flow 1 0-62 ; all jab 9,10 38-90 ; pour out @128,204 on 1

@@ -1,0 +1,16 @@
+mailbox: line 1 tilt 32 @160,144 0-74 ; fill 1 dip 75 @160,64 0-74 ; all swing -5 @128,224 43-98
+map-pin-line: 1,2 tilt -17 @128,232 0-70 ; line 0 pinch 60 @128,232 0-70 ; 1 pop 23 39-95
+map-pin-simple-line: 0,1 tilt 29 @128,216 0-75 ; line 2 pinch 46 0-72 ; 0,1 swing -8 @128,216 44-100
+medal-military: 0 swing 16 @128,152 0-100
+microsoft-outlook-logo: 5/4 draw 0-95
+microsoft-powerpoint-logo: line 2 tilt -34 @152,128 0-87 ; fill 2 draw 0-90
+mosque: line 0 draw 0-93 ; fill 3 stretch 0,-14 @128,208 0-80
+not-equals: line 2 draw 0-88 ; line 0 slide -22,0 0-64 ; line 1 slide 22,0 0-64 ; fill 0,1,2 shake 18,0 0-90
+not-member-of: line 2 pinch 64 @48,128 0-60 ; line 0 draw 10-95 ; fill 0,1,2 strike 20 @128,128 0-90
+not-subset-of: line 1 slide -14,0 0-65 ; line 0 draw 10-95 ; fill 0,1 slide -22,0 0-80
+not-superset-of: line 0,2 slide 14,0 0-65 ; line 1 draw 10-95 ; fill 0,1,2 slide 22,0 0-80
+network-slash: 3 draw 0-75 ; 4,6 slide 12,8 30-98
+numpad: line 0/4/9/8 pop 51 0-98 ; line 0/4/9/8 blink 81 0-98 ; fill 4 pop 60 0-42 ; fill 7 pop 60 26-70 ; fill 4 pop 60 56-98
+ny-times-logo: line 4 draw 0-94 ; fill 0 jab 0,-28 0-80 ; fill 0 pop 45 10-90
+office-chair: 2,3 pinch 64 @128,168 0-54 ; 2,3 pinch 50 @128,168 44-98
+oven: line 1/2/3 blink 91 0-64 ; fill 1/2/3 pop 70 0-64 ; 4 dip 75 @128,184 17-95

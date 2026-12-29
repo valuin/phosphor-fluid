@@ -1,0 +1,8 @@
+chalkboard: line 2 slide -48,0 0-78 ; fill all swing 12 @128,48 0-96
+cards: line 1 slide 16,-14 5-82 ; line 1 tilt 8 @144,112 5-82 ; line 0 slide -10,8 5-82 ; line 0 tilt -6 @112,144 5-82 ; fill all jab -21,12 0-87 ; fill all strike -9 @112,208 0-87
+record: line 1 pop -31 0-54 ; line 0 pop 11 17-73 ; line 1 blink 78 43-91 ; fill all pop -14 0-46 ; fill 0 blink 90 30-96
+peace: line 1 tilt -22 @128,128 0-78 ; line 2 tilt 22 @128,128 0-78 ; line all swing 8 @128,32 20-100 ; fill all swing 16 @128,32 0-100 ; fill 0 pop 9 @128,128 0-55
+projector-screen: line 0,1 dip -8 @128,72 0-22 ; line 3,4,5 slide 0,9 0-22 ; line 0,1 dip 58 @128,72 20-85 ; line 3,4,5 slide 0,-65 20-85 ; fill all slide 0,14 0-38 ; fill 3,4 swing 26 @128,184 18-100
+pencil-line: line 0 draw 0-78 ; all shake 10,-5 5-75 ; all slide 14,0 0-90
+amazon-logo: line 0,2 tilt -10 @128,184 0-75 ; line 0,2 slide 0,9 0-75 ; fill 2 flow -1 0-88
+barn: line 2,3,4 dip 58 @128,120 0-92 ; fill 3,4 blink 100 0-90 ; fill 5 pinch -40 0-88

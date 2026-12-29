@@ -1,0 +1,101 @@
+# Arrows: the fill trails the movement and is complete as the head stops
+arrow-right: all jab 26,0 0-78 ; line 1 pop 14 @216,128 28-85 ; fill all pop 8 @216,128 28-85 ; pour right flat 10-62
+arrow-left: all jab -26,0 0-78 ; line 1 pop 14 @40,128 28-85 ; fill all pop 8 @40,128 28-85 ; pour left flat 10-62
+arrow-up: all jab 0,-26 0-78 ; line 1 pop 14 @128,40 28-85 ; fill all pop 8 @128,40 28-85 ; pour up flat 10-62
+arrow-down: all jab 0,26 0-78 ; line 1 pop 14 @128,216 28-85 ; fill all pop 8 @128,216 28-85 ; pour down flat 10-62
+arrow-up-right: all jab 20,-20 0-78 ; line 1 pop 14 @192,64 28-85 ; fill all pop 8 @192,64 28-85 ; pour up-right flat 10-62
+arrow-down-left: all jab -20,20 0-78 ; line 1 pop 14 @64,192 28-85 ; fill all pop 8 @64,192 28-85 ; pour down-left flat 10-62
+arrow-fat-right: 0 pinch 8 @40,128 0-35 ; 0 jab 26,0 12-82 ; 0 pop 10 @232,128 35-85 ; pour right flat 15-65
+arrow-fat-left: 0 pinch 8 @216,128 0-35 ; 0 jab -26,0 12-82 ; 0 pop 10 @24,128 35-85 ; pour left flat 15-65
+arrow-circle-right: 1,2 jab 18,0 0-72 ; 0 slide 7,0 22-82 ; 0 pop 5 @128,128 22-82 ; pour right flat 10-62
+arrow-line-right: all jab 22,0 0-70 ; 2 jab -22,0 0-70 ; 2 slide 8,0 35-82 ; 2 pop 8 @216,128 35-82 ; pour right flat 5-52
+arrow-line-left: all jab -22,0 0-70 ; 2 jab 22,0 0-70 ; 2 slide -8,0 35-82 ; 2 pop 8 @40,128 35-82 ; pour left flat 5-52
+caret-right: all jab 24,0 0-75 ; all pop 12 @176,128 20-75 ; pour right flat 10-60
+caret-left: all jab -24,0 0-75 ; all pop 12 @80,128 20-75 ; pour left flat 10-60
+caret-down: all jab 0,24 0-75 ; all pop 12 @128,176 20-75 ; pour down flat 10-60
+caret-double-right: all jab 14,0 0-55 ; all jab 17,0 32-94 ; pour right flat 10-66
+caret-double-left: all jab -14,0 0-55 ; all jab -17,0 32-94 ; pour left flat 10-66
+# Player controls: transport runs along the tape
+play: 0 jab 22,0 0-72 ; 0 pop 10 @128,128 15-75 ; pour right flat 8-60
+fast-forward: 0 jab 14,0 0-70 ; 1 jab 14,0 8-78 ; pour right flat 8-64
+rewind: 0 jab -14,0 0-70 ; 1 jab -14,0 8-78 ; pour left flat 8-64
+skip-forward: 1 slide -20,0 0-55 ; all jab 20,0 18-86 ; pour right flat 12-66
+skip-back: 1 slide 20,0 0-55 ; all jab -20,0 18-86 ; pour left flat 12-66
+pause: 1 slide 12,0 0-55 ; 0 slide -12,0 0-55 ; all pop 6 @128,128 45-90 ; pour down flat 0-45
+record: 1 pop -26 0-56 ; 0 pop 8 24-80 ; pour out @128,128 flat 12-60
+# Levels and charge: the fill enters where the charge enters
+battery-low: line 1 dip 70 @bottom 0-70 ; line 1 blink 60 0-70 ; fill 1 blink 60 40-95 ; pour right flat 10-60
+battery-medium: line 2/1 dip 82 0-84 ; fill 2/1 blink 50 40-95 ; pour right flat 10-62
+battery-full: line 4/3/2/1 dip 90 0-80 ; fill 1,2,3,4 pinch 40 @56,128 35-95 ; 5 slide -10,0 55-98 ; pour right flat 10-68
+battery-charging: 2 jab -8,15 0-65 ; 2 pop 24 30-80 ; 1 slide -12,0 27-79 ; pour right flat 20-75
+battery-vertical-full: line 5/4/3/2 pinch 85 0-80 ; fill 2,3,4,5 dip 40 @128,208 35-95 ; 0 slide 0,10 55-98 ; pour up flat 10-68
+cell-signal-full: line 4/3/2/0/1 dip 60 @bottom 0-80 ; fill all dip 14 @32,208 50-98 ; pour right flat 10-68
+# Sound, radio, light, heat: outward from the source
+wifi-high: 0 pop 40 0-45 ; line 3/2/1 pop 8 @128,204 10-85 ; line 3/2/1 blink 60 5-80 ; pour out @128,204 flat 12-68
+wifi-medium: 0 pop 40 0-45 ; line 2/1 pop 10 @128,204 10-80 ; line 2/1 blink 60 5-78 ; pour out @128,204 flat 12-65
+speaker-high: 0,1 jab 10,0 0-50 ; 2/3 slide 12,0 14-85 ; 2/3 pop 18 14-85 ; pour right flat 6-56
+speaker-low: 0,1 jab 6,0 0-45 ; 2 slide 10,0 14-82 ; 2 pop 18 14-82 ; pour right flat 6-50
+broadcast: 0 pop 25 0-53 ; 1 slide 11,0 12-68 ; 2 slide -11,0 12-68 ; 3 slide 10,0 28-88 ; 4 slide -10,0 28-88 ; pour out @128,128 flat 5-45
+sun: 0,2,3,4,5,6,7,8 turn 90 @128,128 0-100 ; 1 pop 12 @128,128 0-55 ; 0,2,3,4,5,6,7,8 pop 12 @128,128 22-85 ; pour out @128,128 flat 5-50
+sun-horizon: 2 dip 55 @128,160 0-75 ; 4/3/6/5 pop -20 @128,160 5-85 ; 1 pinch 20 @128,200 10-85 ; pour up flat 28-78
+lightbulb: 1,2 pop 10 @128,200 18-75 ; 2 pop 36 @156,76 20-80 ; pour out @128,104 flat 12-52
+lightning: 0 jab 6,20 0-62 ; 0 pop 8 @128,240 28-78 ; pour down flat 8-48
+fire: all lean 10 @128,224 0-52 ; all lean -8 @128,224 44-96 ; all dip -10 @128,224 10-65 ; 0 pop 28 15-78 ; pour up 6-62
+# Time: round the dial with the hand
+timer: 2 jab 0,14 0-28 ; 0 squash 5 @128,224 8-38 ; 1 turn 360 @128,136 15-88 ; 2 jab 0,12 76-100 ; pour sweep @128,136 15-88
+clock: 1 turn 360 @128,128 0-90 ; pour sweep @128,128 0-90
+hourglass-high: 2 slide 0,14 10-82 ; 2 pinch 18 @128,64 10-82 ; all swing 4 @128,224 45-100 ; pour down flat 12-62
+hourglass-simple: all turn 180 @128,128 0-78 ; all slide 0,-10 0-52 ; pour up 35-85
+# Written: the tile arrives while the stroke is away, then the stroke is written on it
+check: 0 draw 0-90 ; 0 pop 10 @96,192 60-100 ; pour right flat 0-36
+checks: 0 draw 0-72 ; 1 draw 24-96 ; pour right flat 0-42
+check-circle: 0 draw 0-90 ; 1 pop 8 @128,128 45-95 ; pour out @128,128 flat 0-36
+check-square: 0 draw 0-90 ; 1 pop 6 @128,128 48-95 ; pour right flat 0-36
+radical: 0 pop 8 @128,144 40-92 ; pour right flat 0-48
+wave-triangle: 0 draw 0-92 ; pour right flat 0-36
+line-vertical: 0 draw 0-90 ; pour down flat 0-36
+chart-line-up: line 1 slide -8,8 0-60 ; 2 jab 14,-14 20-88 ; pour right flat 0-52
+# Impact: solid lands with the hit
+heart: all pop 14 0-50 ; all pop 8 38-90 ; pour out @128,136 flat 0-46
+star: 0 pop 18 @128,128 0-55 ; 0 swing 12 @128,128 10-90 ; pour out @128,132 flat 0-46
+bell: all swing 16 @128,32 ; 0 shake 15,0 8-100 ; pour down 4-52
+lock: 2 tilt 26 @160,88 0-65 ; 2 slide 0,-16 0-65 ; 0,1 squash 7 @128,216 45-95 ; 1 dip 50 45-90 ; pour down flat 24-66
+bookmark: all jab 0,24 0-79 ; line 1 slide 0,-22 23-82 ; pour down flat 8-56
+drop: all jab 0,18 0-62 ; all squash 10 @128,224 45-98 ; pour up 26-74
+trash: 0,4 tilt -24 @56,56 0-85 ; 1,2 slide 0,14 10-72 ; pour up 22-76
+# Containers: liquid level, liquid edge
+flask: all tilt -14 @128,170 0-80 ; line 2 swing 16 @128,164 8-100 ; pour up 10-66
+coffee: 0/1/2 slide 3,-12 0-97 ; 0/1/2 lean 16 @120,56 0-100 ; pour up 6-62
+thermometer-hot: line 0 dip 60 @bottom 0-65 ; line 1 pop 14 @120,184 0-50 ; 4/3 slide 0,-10 20-90 ; pour up flat 5-62
+# Growth, opening, arrivals
+trend-up: all jab 18,-18 0-78 ; 1 pop 14 @240,56 28-85 ; pour up-right flat 14-62
+trend-down: all jab 18,18 0-78 ; 1 pop 14 @240,200 28-85 ; pour down-right flat 14-62
+chart-bar: all dip 40 @128,208 0-80 ; pour up flat 8-60
+chart-bar-horizontal: all pinch 40 @48,128 0-80 ; pour right flat 8-60
+plant: all lean 7 @120,224 0-85 ; 1,2 tilt -12 @120,192 15-85 ; pour up 5-65
+leaf: all lean 12 @40,216 0-75 ; all swing -8 @40,216 35-100 ; pour up-right flat 5-62
+book-open: 0 pinch 40 @128,160 0-77 ; 1 pinch 20 @128,160 20-90 ; pour out @128,128 flat 14-64
+door: 1,2 pinch 34 @56,224 5-90 ; 2 slide 0,8 0-40 ; pour right flat 15-66
+eye: 0,1 dip 86 @128,128 0-62 ; pour out @128,128 flat 4-32
+flag: 1 pinch 20 @48,56 0-62 ; 1 pinch -9 @48,56 38-94 ; pour right flat 6-58
+paper-plane-right: all jab 24,0 0-80 ; all swing -5 @128,128 25-100 ; pour right flat 10-60
+download-simple: 0,2 jab 0,30 0-70 ; 1 slide 0,10 35-92 ; pour down flat 8-52
+upload-simple: 0,2 jab 0,-28 0-80 ; 1 slide 0,6 0-50 ; pour up flat 8-56
+sign-in: 0,1 jab 34,0 0-80 ; 2 slide 8,0 34-84 ; pour right flat 8-54
+sign-out: 1,2 jab 27,0 0-85 ; 0 slide -8,0 20-83 ; pour right flat 8-58
+map-pin: all slide 0,-21 0-58 ; 0 pop 24 40-86 ; all squash 6 @128,232 48-92 ; pour down flat 22-62
+magnifying-glass: all tilt -10 @224,224 0-53 ; all tilt 9 @224,224 36-88 ; pour out @112,112 flat 10-58
+paint-brush: all swing 16 @196,56 0-92 ; 0 tilt -10 @132,124 15-80 ; pour down-left 10-62
+highlighter: all jab 0,8 0-28 ; all slide -22,0 16-84 ; all tilt 6 @48,200 16-78 ; pour left flat 18-66
+microphone: 0 tilt -12 @128,128 0-74 ; 0 pop 6 @128,128 20-80 ; pour up 8-56
+number-square-zero: 0 pinch 40 @128,128 0-65 ; pour out @128,128 flat 6-52
+calendar-blank: all dip 22 @128,40 0-70 ; all swing 4 @128,40 35-100 ; pour down flat 14-58
+# Speech from the tail, switches toward their own side, text along the reading direction
+chat: 0 pop 12 @32,232 0-55 ; 0 swing 8 @32,232 12-90 ; pour out @32,224 flat 4-52
+chat-circle: 0 pop 12 @32,224 0-55 ; 0 swing 8 @32,224 12-90 ; pour out @40,216 flat 4-52
+toggle-right: 1 slide -30,0 0-62 ; 1 pinch -14 0-50 ; pour right flat 10-58
+toggle-left: 1 slide 30,0 0-62 ; 1 pinch -14 0-50 ; pour left flat 10-58
+gauge: 2 tilt -54 @104,184 0-66 ; 2 swing 10 @104,184 45-100 ; pour right flat 18-62
+test-tube: all swing 14 @128,128 0-95 ; line 1 dip 35 @120,136 15-80 ; pour up 8-64
+paint-bucket: 0,1,2 tilt 16 @124,116 0-72 ; 3 slide 0,20 25-95 ; pour up 10-60
+text-b: 0 pop 14 @128,128 0-60 ; 0 squash 6 @128,200 45-90 ; pour right flat 0-44

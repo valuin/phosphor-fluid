@@ -1,0 +1,10 @@
+barcode: 4/7/6/5 dip 50 0-80 ; 0,1,2,3 pop -8 @128,128 30-88 ; pour right on 1
+barcode: 7/6 dip 40 0-70 ; all pop -7 @128,128 20-84 ; pour right on 1
+barcode: line 4/7/6/5 dip 50 0-80 ; fill 4,5,6,7 dip 40 @128,128 0-80 ; line 0,1,2,3 pop -8 @128,128 30-88 ; pour right on 1
+barn: 2,3,4 pinch 45 @72,160 0-88 ; pour right on 1
+barn: line 2,3,4 pinch 45 @72,160 0-88 ; fill 3,4 pinch 45 @72,160 0-88 ; pour right on 1
+garage: 2,3,4 dip 60 @128,136 0-84 ; pour down 34-72
+garage: line 2,3,4 dip 60 @128,136 0-84 ; fill 2,3 dip 60 @128,136 0-84 ; pour down 34-72
+warehouse: 2,3 dip 60 @128,128 0-84 ; pour down 34-72
+warehouse: line 2,3 dip 60 @128,128 0-84 ; fill 2 dip 60 @128,128 0-84 ; pour down 34-72
+storefront: 2/3/4 dip 30 @top 20-88 ; all slide 0,-8 0-48 ; all squash 6 @128,216 38-84

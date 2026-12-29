@@ -1,0 +1,22 @@
+speedometer: line 0 tilt -62 @120,160 0-50 ; line 0 pop -32 @120,160 0-66 ; line 0 tilt 14 @120,160 52-94 ; line all shake 3,0 60-90 ; fill 1 draw 0-75 ; fill all shake 5,0 45-92
+sphere: line 1 pinch 62 @128,128 0-85 ; line 2 dip 40 @128,128 10-85 ; fill all turn 360 @128,128 0-95
+square-half: line 1 draw 0-50 ; line 2/3/4/5 draw 15-95 ; fill 1 stretch -60,0 0-80
+stairs: line 0 draw 0-75 ; line 2/3 draw 20-85 ; line all slide 0,-6 35-85 ; fill 2/3 slide 0,-20 0-90
+standard-definition: line 1,2 draw 0-55 ; line 3/0 pop 14 15-85 ; line 3/0 blink 45 15-75 ; fill all dip 70 @128,128 0-60 ; fill all pop 6 @128,128 50-95
+star-of-david: line 0 slide 0,16 0-75 ; line 1 slide 0,-16 0-75 ; fill all turn 180 @128,128 0-90
+stop: 0 slide 20,0 0-90 ; 0 tilt 10 @208,208 18-66
+tabs: line 0/1/2 dip -24 @bottom 0-90 ; fill 0 dip -28 @bottom 0-75
+tipi: line 1 pinch 50 @128,216 0-60 ; fill 1 pinch -35 @128,216 0-60 ; all lean 9 @128,216 30-98
+star-half: line all pop 12 @128,128 0-55 ; line all tilt -8 @128,128 0-65 ; line 0/1/3 blink 70 15-85 ; line 0/1/3 pop 12 20-85 ; fill all pinch 75 @128,128 0-65 ; fill all pop 12 @128,128 50-95
+synagogue: 2,3,4 dip -10 @56,216 0-60 ; line 6,7,8 dip -14 @128,216 16-76 ; fill 8 dip -40 @bottom 16-76 ; 0,1,5 dip -10 @200,216 32-92
+thermometer-simple: 0 dip -60 @128,176 0-75 ; 1 pop 18 @128,184 0-60
+text-h-three: 0,1,2 pop 10 @40,176 0-65 ; 3 swing 14 @216,160 12-85 ; 0,1,2,3 squash 6 @128,208 50-98
+text-h-two: 0,1,2 pop 12 @40,176 0-65 ; 3 pop 16 @216,160 15-75
+spray-bottle: 0 tilt -7 @116,72 0-40 ; all jab 8,0 6-42 ; 0 tilt -7 @116,72 44-84 ; all jab 8,0 50-86
+squares-four: 0/1/3/2 pop 16 0-85 ; 0 slide -10,-10 0-60 ; 1 slide 10,-10 12-72 ; 3 slide 10,10 24-84 ; 2 slide -10,10 36-96
+stack-overflow-logo: 1/2/3/4 slide 0,-12 0-80 ; 4 tilt 14 @148,88 18-85 ; 3 tilt 10 @115,114 14-80 ; 2 tilt 6 @95,144 10-75
+sunglasses: all slide 0,-20 0-48 ; all tilt -6 @128,136 0-45 ; 4/3 draw 35-95 ; 4/3 pop 16 35-95
+swatches: 3 tilt -22 @76,180 0-75 ; 2 tilt -42 @76,180 0-80 ; 1 tilt -8 @76,180 15-75
+television: 2 pop 32 @188,116 0-38 ; 1 swing 24 @128,72 8-95 ; 0 blink 55 20-58 ; 3 pop 26 @188,164 42-78 ; 0 pop 5 @128,140 55-95
+textbox: 3,4 pop 28 @64,128 0-42 ; 0 slide 12,0 10-60 ; 0 blink 90 18-55 ; 0 blink 90 58-95
+tire: 3,4 slide 0,12 0-65 ; 3,4 blink 65 25-70 ; all slide 14,0 0-70 ; all tilt 6 @128,224 0-65 ; all squash 7 @128,224 45-95

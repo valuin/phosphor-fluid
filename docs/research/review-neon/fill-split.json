@@ -1,0 +1,622 @@
+{
+  "elapsedSec": 3.9,
+  "officialFillStructure": {
+    "totalIcons": 1512,
+    "singleElementFill": 1494,
+    "singleSubpathFill": 210,
+    "multiElementFill": 18,
+    "splitIcons": 680,
+    "wholeBodyIcons": 832,
+    "splitWithSingleElementFill": 672
+  },
+  "neonMetricAudit_allHighOverlap": {
+    "highOverlapCount": 1235,
+    "canvasErrLe5": 997,
+    "fgErrLe5_IoU95": 692,
+    "fgErrLe10_IoU90": 916,
+    "canvasLe5_but_fgErrGt15": 17,
+    "canvasLe5_but_fgErrGt25": 0,
+    "worstFalsePositives": [
+      {
+        "n": "dots-three-outline",
+        "canvasErr": 3.61,
+        "fgErr": 24.24,
+        "cover": 11.3
+      },
+      {
+        "n": "dots-three-outline-vertical",
+        "canvasErr": 3.61,
+        "fgErr": 24.24,
+        "cover": 11.3
+      },
+      {
+        "n": "dot-outline",
+        "canvasErr": 1.15,
+        "fgErr": 23.14,
+        "cover": 3.8
+      },
+      {
+        "n": "asclepius",
+        "canvasErr": 4.74,
+        "fgErr": 19.6,
+        "cover": 23.6
+      },
+      {
+        "n": "flow-arrow",
+        "canvasErr": 2.97,
+        "fgErr": 19.46,
+        "cover": 12.4
+      },
+      {
+        "n": "line-segments",
+        "canvasErr": 4.25,
+        "fgErr": 18.2,
+        "cover": 19.1
+      },
+      {
+        "n": "line-segment",
+        "canvasErr": 2.27,
+        "fgErr": 17.45,
+        "cover": 10.7
+      },
+      {
+        "n": "crane",
+        "canvasErr": 4.85,
+        "fgErr": 15.68,
+        "cover": 26.1
+      }
+    ]
+  },
+  "splitIconsTogetherVerdict": {
+    "splitTotal": 680,
+    "lowOverlapUnder62": 175,
+    "passStrict_IoU95": 313,
+    "passStrictPct": 46,
+    "passStrict_inkOrCutOnly": 103,
+    "passStrict_solidMovers": 208,
+    "passLoose_IoU90": 385,
+    "passLoosePct": 56.6,
+    "passCanvas5Pct": 60.9,
+    "byVerb": {
+      "scan": {
+        "total": 65,
+        "okIoU95": 21,
+        "okIoU90": 28,
+        "lowOv": 28,
+        "inkCutOnlyOk": 2,
+        "solidMoverOk": 19,
+        "failSamples": [
+          "address-book(ov=1.00,fgErr=5.75%,cErr=2.9%)",
+          "address-book-tabs(ov=1.00,fgErr=13.7%,cErr=6.72%)",
+          "barcode(ov=0.32,fgErr=28.93%,cErr=16.15%)",
+          "chart-line(ov=0.26,fgErr=27.12%,cErr=15.12%)"
+        ]
+      },
+      "broadcast": {
+        "total": 55,
+        "okIoU95": 28,
+        "okIoU90": 34,
+        "lowOv": 9,
+        "inkCutOnlyOk": 0,
+        "solidMoverOk": 28,
+        "failSamples": [
+          "airplay(ov=0.35,fgErr=7.15%,cErr=3.85%)",
+          "cell-tower(ov=0.99,fgErr=35.33%,cErr=13.36%)",
+          "circuitry(ov=0.77,fgErr=21.68%,cErr=11.55%)",
+          "dna(ov=0.72,fgErr=27.89%,cErr=7.06%)"
+        ]
+      },
+      "mark": {
+        "total": 79,
+        "okIoU95": 44,
+        "okIoU90": 51,
+        "lowOv": 15,
+        "inkCutOnlyOk": 3,
+        "solidMoverOk": 41,
+        "failSamples": [
+          "amazon-logo(ov=0.38,fgErr=69.96%,cErr=34.45%)",
+          "app-store-logo(ov=0.22,fgErr=82.11%,cErr=40.2%)",
+          "apple-podcasts-logo(ov=0.92,fgErr=7.55%,cErr=2.46%)",
+          "behance-logo(ov=0.55,fgErr=64.01%,cErr=36.02%)"
+        ]
+      },
+      "build": {
+        "total": 45,
+        "okIoU95": 15,
+        "okIoU90": 23,
+        "lowOv": 3,
+        "inkCutOnlyOk": 1,
+        "solidMoverOk": 12,
+        "failSamples": [
+          "armchair(ov=0.82,fgErr=23.45%,cErr=12.03%)",
+          "bank(ov=1.00,fgErr=25.88%,cErr=10.22%)",
+          "barn(ov=1.00,fgErr=17.07%,cErr=8.08%)",
+          "barricade(ov=1.00,fgErr=9.54%,cErr=2.83%)"
+        ]
+      },
+      "aim": {
+        "total": 25,
+        "okIoU95": 25,
+        "okIoU90": 25,
+        "lowOv": 0,
+        "inkCutOnlyOk": 25,
+        "solidMoverOk": 0,
+        "failSamples": []
+      },
+      "spread": {
+        "total": 53,
+        "okIoU95": 11,
+        "okIoU90": 31,
+        "lowOv": 13,
+        "inkCutOnlyOk": 2,
+        "solidMoverOk": 9,
+        "failSamples": [
+          "arrows-down-up(ov=0.90,fgErr=5.61%,cErr=0.78%)",
+          "arrows-horizontal(ov=0.87,fgErr=7.2%,cErr=0.78%)",
+          "arrows-in(ov=0.90,fgErr=6.68%,cErr=1.22%)",
+          "arrows-in-cardinal(ov=0.86,fgErr=8.11%,cErr=1.56%)"
+        ]
+      },
+      "type": {
+        "total": 102,
+        "okIoU95": 27,
+        "okIoU90": 30,
+        "lowOv": 66,
+        "inkCutOnlyOk": 19,
+        "solidMoverOk": 8,
+        "failSamples": [
+          "at(ov=0.36,fgErr=17.96%,cErr=8.24%)",
+          "binary(ov=0.39,fgErr=76.94%,cErr=39.83%)",
+          "calculator(ov=1.00,fgErr=59.98%,cErr=25.24%)",
+          "copyleft(ov=1.00,fgErr=25.71%,cErr=12.04%)"
+        ]
+      },
+      "charge": {
+        "total": 59,
+        "okIoU95": 23,
+        "okIoU90": 26,
+        "lowOv": 9,
+        "inkCutOnlyOk": 3,
+        "solidMoverOk": 20,
+        "failSamples": [
+          "battery-empty(ov=1.00,fgErr=64.57%,cErr=31.4%)",
+          "battery-full(ov=1.00,fgErr=26.51%,cErr=12.89%)",
+          "battery-high(ov=1.00,fgErr=36.55%,cErr=17.77%)",
+          "battery-low(ov=1.00,fgErr=56.63%,cErr=27.54%)"
+        ]
+      },
+      "ring": {
+        "total": 4,
+        "okIoU95": 4,
+        "okIoU90": 4,
+        "lowOv": 0,
+        "inkCutOnlyOk": 4,
+        "solidMoverOk": 0,
+        "failSamples": []
+      },
+      "fold": {
+        "total": 58,
+        "okIoU95": 23,
+        "okIoU90": 31,
+        "lowOv": 18,
+        "inkCutOnlyOk": 13,
+        "solidMoverOk": 10,
+        "failSamples": [
+          "calendar-check(ov=1.00,fgErr=13.09%,cErr=7.07%)",
+          "calendar-dot(ov=1.00,fgErr=12.76%,cErr=7.07%)",
+          "calendar-dots(ov=1.00,fgErr=13.91%,cErr=7.42%)",
+          "calendar-minus(ov=1.00,fgErr=12.83%,cErr=7.07%)"
+        ]
+      },
+      "flash": {
+        "total": 36,
+        "okIoU95": 26,
+        "okIoU90": 29,
+        "lowOv": 2,
+        "inkCutOnlyOk": 1,
+        "solidMoverOk": 25,
+        "failSamples": [
+          "camera(ov=1.00,fgErr=6.53%,cErr=3.08%)",
+          "camera-slash(ov=0.76,fgErr=5.52%,cErr=2.71%)",
+          "confetti(ov=1.00,fgErr=17.04%,cErr=5.36%)",
+          "exclamation-mark(ov=0.07,fgErr=97.71%,cErr=51.93%)"
+        ]
+      },
+      "deal": {
+        "total": 27,
+        "okIoU95": 19,
+        "okIoU90": 20,
+        "lowOv": 0,
+        "inkCutOnlyOk": 1,
+        "solidMoverOk": 18,
+        "failSamples": [
+          "cheese(ov=0.97,fgErr=21.07%,cErr=8.93%)",
+          "coin(ov=1.00,fgErr=14.5%,cErr=6.81%)",
+          "coin-vertical(ov=1.00,fgErr=12.59%,cErr=5.98%)",
+          "coins(ov=1.00,fgErr=15.55%,cErr=7.47%)"
+        ]
+      },
+      "speak": {
+        "total": 40,
+        "okIoU95": 27,
+        "okIoU90": 30,
+        "lowOv": 6,
+        "inkCutOnlyOk": 10,
+        "solidMoverOk": 17,
+        "failSamples": [
+          "cassette-tape(ov=1.00,fgErr=58.1%,cErr=25.03%)",
+          "guitar(ov=1.00,fgErr=6.18%,cErr=2.25%)",
+          "music-notes(ov=0.95,fgErr=23.89%,cErr=6.79%)",
+          "music-notes-minus(ov=0.84,fgErr=15.57%,cErr=3.97%)"
+        ]
+      },
+      "sweep": {
+        "total": 10,
+        "okIoU95": 8,
+        "okIoU90": 8,
+        "lowOv": 2,
+        "inkCutOnlyOk": 8,
+        "solidMoverOk": 0,
+        "failSamples": [
+          "clock-countdown(ov=0.42,fgErr=63.05%,cErr=22.52%)",
+          "speedometer(ov=0.43,fgErr=15.82%,cErr=7.4%)"
+        ]
+      },
+      "turn": {
+        "total": 2,
+        "okIoU95": 0,
+        "okIoU90": 1,
+        "lowOv": 0,
+        "inkCutOnlyOk": 0,
+        "solidMoverOk": 0,
+        "failSamples": [
+          "globe-stand(ov=0.99,fgErr=14.77%,cErr=7.15%)",
+          "windmill(ov=0.94,fgErr=8.45%,cErr=3.4%)"
+        ]
+      },
+      "unlock": {
+        "total": 8,
+        "okIoU95": 4,
+        "okIoU90": 6,
+        "lowOv": 0,
+        "inkCutOnlyOk": 4,
+        "solidMoverOk": 0,
+        "failSamples": [
+          "lock-key(ov=1.00,fgErr=5.68%,cErr=2.57%)",
+          "lock-key-open(ov=1.00,fgErr=5.88%,cErr=2.63%)",
+          "lock-laminated(ov=1.00,fgErr=12.71%,cErr=4.7%)",
+          "lock-laminated-open(ov=1.00,fgErr=13.06%,cErr=4.75%)"
+        ]
+      },
+      "tick": {
+        "total": 1,
+        "okIoU95": 1,
+        "okIoU90": 1,
+        "lowOv": 0,
+        "inkCutOnlyOk": 1,
+        "solidMoverOk": 0,
+        "failSamples": []
+      },
+      "stamp": {
+        "total": 5,
+        "okIoU95": 5,
+        "okIoU90": 5,
+        "lowOv": 0,
+        "inkCutOnlyOk": 4,
+        "solidMoverOk": 1,
+        "failSamples": []
+      },
+      "lid": {
+        "total": 2,
+        "okIoU95": 2,
+        "okIoU90": 2,
+        "lowOv": 0,
+        "inkCutOnlyOk": 2,
+        "solidMoverOk": 0,
+        "failSamples": []
+      },
+      "emit": {
+        "total": 4,
+        "okIoU95": 0,
+        "okIoU90": 0,
+        "lowOv": 4,
+        "inkCutOnlyOk": 0,
+        "solidMoverOk": 0,
+        "failSamples": [
+          "wifi-high(ov=0.31,fgErr=38.92%,cErr=16.42%)",
+          "wifi-low(ov=0.07,fgErr=78.54%,cErr=15.41%)",
+          "wifi-medium(ov=0.17,fgErr=56.88%,cErr=16.23%)",
+          "wifi-none(ov=0.02,fgErr=97.18%,cErr=14.93%)"
+        ]
+      }
+    }
+  },
+  "spot": {
+    "bell": {
+      "v": "ring",
+      "split": true,
+      "ov": 0.998,
+      "fillEl": 1,
+      "fillSub": 2,
+      "canvasErr": 0.09,
+      "fgErr": 0.2,
+      "cover": 42.9,
+      "duoFb": false,
+      "mRoles": [
+        "ink"
+      ]
+    },
+    "trash": {
+      "v": "lid",
+      "split": true,
+      "ov": 1,
+      "fillEl": 1,
+      "fillSub": 4,
+      "canvasErr": 0,
+      "fgErr": 0,
+      "cover": 42.5,
+      "duoFb": false,
+      "mRoles": [
+        "ink",
+        "ink"
+      ]
+    },
+    "lock-simple": {
+      "v": "unlock",
+      "split": true,
+      "ov": 1,
+      "fillEl": 1,
+      "fillSub": 2,
+      "canvasErr": 0.01,
+      "fgErr": 0.02,
+      "cover": 46.2,
+      "duoFb": false,
+      "mRoles": [
+        "ink"
+      ]
+    },
+    "metronome": {
+      "v": "tick",
+      "split": true,
+      "ov": 1,
+      "fillEl": 1,
+      "fillSub": 3,
+      "canvasErr": 0.05,
+      "fgErr": 0.21,
+      "cover": 26,
+      "duoFb": true,
+      "mRoles": [
+        "ink"
+      ]
+    },
+    "wifi-high": {
+      "v": "emit",
+      "split": true,
+      "ov": 0.31,
+      "fillEl": 1,
+      "fillSub": 1,
+      "canvasErr": 16.42,
+      "fgErr": 38.92,
+      "cover": 42.2,
+      "duoFb": false,
+      "mRoles": [
+        "solid",
+        "solid",
+        "solid",
+        "solid"
+      ]
+    },
+    "windmill": {
+      "v": "turn",
+      "split": true,
+      "ov": 0.944,
+      "fillEl": 1,
+      "fillSub": 2,
+      "canvasErr": 3.4,
+      "fgErr": 8.45,
+      "cover": 36.8,
+      "duoFb": false,
+      "mRoles": [
+        "solid",
+        "solid"
+      ]
+    },
+    "eye": {
+      "v": "blink",
+      "split": false,
+      "ov": 0.998,
+      "fillEl": 1,
+      "fillSub": 2,
+      "canvasErr": 3.72,
+      "fgErr": 10.66,
+      "cover": 34.8,
+      "duoFb": false,
+      "mRoles": []
+    },
+    "camera": {
+      "v": "flash",
+      "split": true,
+      "ov": 1,
+      "fillEl": 1,
+      "fillSub": 2,
+      "canvasErr": 3.08,
+      "fgErr": 6.53,
+      "cover": 47.2,
+      "duoFb": false,
+      "mRoles": [
+        "solid",
+        "cut"
+      ]
+    },
+    "gear": {
+      "v": "turn",
+      "split": false,
+      "ov": 0.998,
+      "fillEl": 1,
+      "fillSub": 2,
+      "canvasErr": 3.71,
+      "fgErr": 8.8,
+      "cover": 42,
+      "duoFb": false,
+      "mRoles": []
+    },
+    "file-pdf": {
+      "v": "fold",
+      "split": true,
+      "ov": 0.64,
+      "fillEl": 1,
+      "fillSub": 7,
+      "canvasErr": 1.91,
+      "fgErr": 5.55,
+      "cover": 32.6,
+      "duoFb": false,
+      "mRoles": [
+        "ink",
+        "ink",
+        "ink",
+        "solid"
+      ]
+    },
+    "calendar-check": {
+      "v": "fold",
+      "split": true,
+      "ov": 1,
+      "fillEl": 1,
+      "fillSub": 3,
+      "canvasErr": 7.07,
+      "fgErr": 13.09,
+      "cover": 47,
+      "duoFb": false,
+      "mRoles": [
+        "cut"
+      ]
+    },
+    "folder-plus": {
+      "v": "fold",
+      "split": true,
+      "ov": 1,
+      "fillEl": 1,
+      "fillSub": 3,
+      "canvasErr": 0,
+      "fgErr": 0,
+      "cover": 45.7,
+      "duoFb": false,
+      "mRoles": [
+        "cut",
+        "cut"
+      ]
+    },
+    "battery-medium": {
+      "v": "charge",
+      "split": true,
+      "ov": 1,
+      "fillEl": 1,
+      "fillSub": 4,
+      "canvasErr": 22.66,
+      "fgErr": 46.59,
+      "cover": 26,
+      "duoFb": true,
+      "mRoles": [
+        "ink",
+        "ink",
+        "ink",
+        "ink"
+      ]
+    },
+    "battery-low": {
+      "v": "charge",
+      "split": true,
+      "ov": 1,
+      "fillEl": 1,
+      "fillSub": 4,
+      "canvasErr": 27.54,
+      "fgErr": 56.63,
+      "cover": 21.1,
+      "duoFb": true,
+      "mRoles": [
+        "ink",
+        "ink",
+        "ink"
+      ]
+    },
+    "clock": {
+      "v": "sweep",
+      "split": true,
+      "ov": 0.998,
+      "fillEl": 1,
+      "fillSub": 2,
+      "canvasErr": 0.11,
+      "fgErr": 0.22,
+      "cover": 48.7,
+      "duoFb": false,
+      "mRoles": [
+        "cut"
+      ]
+    },
+    "chart-bar": {
+      "v": "charge",
+      "split": true,
+      "ov": 0.833,
+      "fillEl": 1,
+      "fillSub": 1,
+      "canvasErr": 9.84,
+      "fgErr": 25.62,
+      "cover": 32.5,
+      "duoFb": false,
+      "mRoles": [
+        "solid",
+        "solid",
+        "ink",
+        "solid"
+      ]
+    },
+    "scissors": {
+      "v": "strike",
+      "split": false,
+      "ov": 0.692,
+      "fillEl": 1,
+      "fillSub": 4,
+      "canvasErr": 12.9,
+      "fgErr": 43.68,
+      "cover": 25.6,
+      "duoFb": true,
+      "mRoles": []
+    },
+    "acorn": {
+      "v": "drop",
+      "split": false,
+      "ov": 0.996,
+      "fillEl": 1,
+      "fillSub": 2,
+      "canvasErr": 0.6,
+      "fgErr": 1.97,
+      "cover": 29.8,
+      "duoFb": false,
+      "mRoles": []
+    },
+    "gavel": {
+      "v": "strike",
+      "split": false,
+      "ov": 0.758,
+      "fillEl": 1,
+      "fillSub": 3,
+      "canvasErr": 18.62,
+      "fgErr": 50.04,
+      "cover": 29.4,
+      "duoFb": false,
+      "mRoles": []
+    },
+    "image": {
+      "v": "focus",
+      "split": false,
+      "ov": 1,
+      "fillEl": 1,
+      "fillSub": 3,
+      "canvasErr": 3.68,
+      "fgErr": 9.2,
+      "cover": 40,
+      "duoFb": true,
+      "mRoles": []
+    }
+  }
+}

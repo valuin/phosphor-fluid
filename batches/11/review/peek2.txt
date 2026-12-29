@@ -1,0 +1,16 @@
+table siii  0ink by[0] has[0,1,2,3] lost0 in[] | 1hole by[1,2,0,3] has[] lost0 in[0] | 2hole by[1,2,0,3] has[] lost0 in[0] | 3hole by[0,2,3] has[] lost0 in[0] | 4hole by[0,2,3] has[] lost0 in[0] => siii undefined
+tabs sssi  0ink by[3,0,2,1] has[0,1,2,3] lost0.12 in[] => sssi undefined
+text-h --- BADGE 0ink by[] has[0,1,2] lost1 in[] | 1hole by[0,2,1] has[0,1,2] lost0 in[0] thin => --- 0,1,1 2,1,1 1,1,1
+text-h-two i-i-  0ink by[0,3] has[0,1,2] lost0.69 in[] | 1hole by[0,2] has[1] lost0.69 in[0] | 2hole by[2,3] has[] lost0.66 in[0] => i-i- undefined
+thermometer-hot issss  0ink by[2] has[0,1,2] lost0 in[] | 1hole by[2,0] has[] lost0.39 in[0] | 2ink by[3] has[3] lost0 in[] | 3ink by[4] has[4] lost0 in[] => iss-- 3,0,0 4,0,0
+thermometer-simple iss  0ink by[2] has[0,1,2] lost0 in[] | 1hole by[2,0] has[] lost0.66 in[0] => iss undefined
+three-d --ii  0ink by[1] has[] lost0 in[1,3] | 1ink by[2,3] has[0,1,2,3] lost0.39 in[] | 2hole by[0] has[0] lost0.14 in[1] thin | 3hole by[1] has[] lost0 in[1] => --ii 0,1,0 1,2,0
+tip-jar ssii---  0ink by[0,1] has[0,1,2,3,4,5,6] lost0 in[] | 1hole by[1,2,3,0] has[] lost0 in[0] | 2hole by[1,2,0] has[] lost0 in[0] | 3hole by[4,5,6] has[4,5,6] lost0 in[0] thin | 4hole by[1,0,3] has[] lost0 in[0] => ssii--- 4,1,1 5,1,1 6,1,1
+tipi ss  0ink by[0] has[0,1] lost0 in[] | 1hole by[0,1] has[] lost0 in[0] => ss undefined
+television ssssi  0ink by[0,1] has[0,1,2,3,4] lost0 in[] | 1hole by[0,4] has[2,3] lost0 in[0] | 2ink by[2] has[2] lost0 in[0,1] | 3ink by[3] has[3] lost0 in[0,1] => ss--i 2,2,0 3,2,0
+star-half ss-ss  0ink by[4,0,3] has[0,1,2,3,4] lost0.13 in[] | 1hole by[2,4,1,3,0] has[2] lost0.19 in[0] => ss-ss undefined
+synagogue s-s-iiisi  0ink by[0,2,6,7,8,4,5] has[0,1,2,3,4,5,6,7,8] lost0 in[] | 1hole by[2,3] has[] lost0 in[0] | 2hole by[0,1] has[] lost0 in[0] => s-s-iiisi undefined
+split-horizontal iiiiss  0ink by[0,5,3] has[0,3,5] lost0.04 in[] | 1ink by[1,4,2] has[1,2,4] lost0.03 in[] => iiiiss undefined
+strategy siiiisi  0ink by[0] has[0] lost0 in[] | 1ink by[1,2] has[1,2] lost0 in[] | 2ink by[3,4] has[3,4] lost0 in[] | 3ink by[6,5] has[5,6] lost0 in[] => -iiiisi 0,0,0
+test-tube ss  0ink by[0] has[0,1] lost0 in[] | 1hole by[0,1] has[] lost0 in[0] => ss undefined
+spray-bottle is  0ink by[1,0] has[0,1] lost0 in[] | 1hole by[0] has[] lost0 in[0] => is undefined

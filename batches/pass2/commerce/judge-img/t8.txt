@@ -1,0 +1,4 @@
+storefront: 2/3/4 dip 24 @top 20-88 ; all slide 0,-8 0-48 ; all squash 6 @128,216 38-84
+storefront: 2,3,4 dip 24 @top 10-80 ; all slide 0,-8 0-48 ; all squash 6 @128,216 38-84
+storefront: line 2/3/4 dip 30 @top 20-88 ; fill 2,3,4 dip 16 @top 20-88 ; all slide 0,-8 0-48 ; all squash 6 @128,216 38-84
+windmill: 0,1 turn 180 @128,96 0-88 ; pour sweep @128,96 on 1

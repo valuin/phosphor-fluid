@@ -1,0 +1,122 @@
+address-book: all tilt -7 @56,128 0-70 ; 0,4 slide 0,-8 12-78 ; 0,4 pop 12 @136,144 12-78
+address-book-tabs: 1/0 slide 0,16 0-70 ; 3,4 slide 0,-10 30-92 ; 3,4 pop 14 @112,144 30-92
+air-traffic-control: 1 pinch 88 @128,24 0-48 ; 1 pinch -50 @128,24 24-72 ; 1 pinch 88 @128,24 50-98
+airplane: 0 jab 0,-28 0-85 ; 0 pop 8 @128,128 15-70
+airplane-in-flight: 1 slide 18,-6 0-80 ; 1 swing 5 @128,112 10-95 ; 0 slide -16,0 5-85
+airplane-landing: 1 slide 12,30 0-82 ; 1 tilt -14 @128,136 0-82
+airplane-takeoff: 1 jab 24,-24 0-85 ; 1 tilt -10 @96,152 15-80
+airplane-taxiing: all slide 26,0 0-82 ; 0 slide 0,4 15-48 ; 0 slide 0,-4 48-80 ; 1,2 squash 8 @bottom 15-50
+airplane-tilt: 0 jab 22,-22 0-85 ; 0 tilt 10 @128,128 15-75
+airplay: line 0 jab 0,-18 0-65 ; line 0 pop 14 @128,188 10-60 ; line 1 pop 8 @128,120 30-90 ; fill 0 jab 0,-16 0-65 ; fill 1 slide 0,-16 17-75 ; 1 blink 45 30-75
+alarm: all slide 0,-12 0-75 ; all swing 14 @128,136 5-95 ; 1 shake -6,-6 5-85 ; 2 shake 6,-6 5-85 ; all squash 6 @128,224 62-100
+alien: all slide 0,-10 0-80 ; all tilt -8 @128,200 10-80 ; 1,2 dip 80 25-70
+align-bottom: 1 slide 0,-24 0-65 ; 2 slide 0,-12 8-70 ; 1,2 squash 6 @128,184 58-95
+align-bottom-simple: 1 slide 0,-22 0-65 ; 1 squash 6 @128,200 55-95
+align-center-horizontal: line 3 slide -22,0 0-70 ; line 4 slide 22,0 8-78 ; line 3,4 pop 6 @128,128 62-100 ; fill 0,1,2 slide 32,0 0-76 ; fill all slide -16,0 0-76
+align-center-horizontal@bold: line 3 slide -22,0 0-70 ; line 4 slide 22,0 8-78 ; line 3,4 pop 6 @128,128 62-100 ; fill 4 pinch 25 0-80
+align-center-horizontal-simple: line 0 slide -22,0 0-48 ; line 0 slide 20,0 38-82 ; fill 1,2 slide 26,0 0-48 ; fill 1,2 slide -24,0 38-82 ; fill all slide -22,0 0-48 ; fill all slide 20,0 38-82
+align-center-vertical: line 4 slide 0,-20 0-70 ; line 3 slide 0,20 8-78 ; line 3,4 pop 6 @128,128 62-100 ; fill 0,1,2 slide 0,-32 0-76 ; fill all slide 0,16 0-76
+align-center-vertical@bold: line 4 slide 0,-20 0-70 ; line 3 slide 0,20 8-78 ; line 3,4 pop 6 @128,128 62-100 ; fill 4 dip 25 0-80
+align-center-vertical-simple: line 0 slide 0,-20 0-48 ; line 0 slide 0,18 38-82 ; fill 1,2 slide 0,26 0-48 ; fill 1,2 slide 0,-24 38-82 ; fill all slide 0,-20 0-48 ; fill all slide 0,18 38-82
+align-left: 1 slide 24,0 0-68 ; 2 slide 12,0 8-74 ; 1,2 pinch 6 @72,128 60-98
+align-left-simple: 1 slide 22,0 0-68 ; 1 pinch 6 @64,128 58-96
+align-right: 1 slide -24,0 0-68 ; 2 slide -12,0 8-74 ; 1,2 pinch 6 @184,128 60-98
+align-right-simple: 1 slide -22,0 0-68 ; 1 pinch 6 @192,128 58-96
+align-top: 1 slide 0,24 0-68 ; 2 slide 0,12 8-74 ; 1,2 squash 6 @128,72 60-98
+align-top-simple: 1 slide 0,22 0-68 ; 1 squash 6 @128,64 58-96
+amazon-logo: line 2 flow -1 0-80 ; line 0 jab 9,-4 45-98 ; fill 2 flow -1 0-88
+ambulance: all jab 22,0 0-80 ; all tilt -4 @192,216 10-60 ; 4,5 blink 70 0-40 ; 4,5 blink 70 45-85
+anchor: all jab 0,18 0-60 ; all swing 12 @128,56 28-100
+anchor-simple: all slide 0,20 0-58 ; all swing 14 @128,64 26-100
+android-logo: 3 swing -14 @63,79 0-80 ; 4 swing 14 @193,79 8-88 ; 0,1 dip 80 25-65
+angle: 0 draw 0-72 ; 0 pop 10 @72,200 58-95
+angular-logo: 1,2 slide 0,-14 0-72 ; 1,2 pop 9 @128,128 20-80
+aperture: line 1,2,3,4,5,6 tilt 36 @128,128 0-75 ; line all pop 6 @128,128 45-90 ; fill all tilt 45 @128,128 0-75 ; fill all pop -8 @128,128 0-55 ; fill all pop 6 @128,128 50-95
+app-store-logo: 3,2/1,0/5,4 blink 74 0-96
+app-window: all pop 10 @128,128 0-55 ; all slide 0,-8 0-55 ; 1/2 pop 45 25-95 ; 1/2 blink 70 25-90
+app-window@bold: line all pop 10 @128,128 0-55 ; line all slide 0,-8 0-55 ; line 1/2 pop 45 25-95 ; line 1/2 blink 70 25-90 ; fill all pop -32 @128,208 0-72 ; fill all slide 0,-14 28-92
+apple-logo: 1 swing 26 @136,40 0-100
+apple-logo@bold: line 1 tilt 27 @138,24 0-78 ; line 1 slide -12,6 0-78 ; fill all slide -16,0 0-78 ; fill 0 slide 16,0 0-78 ; 0 pop 6 @128,136 15-75
+apple-podcasts-logo: 0 pop 14 @128,120 0-45 ; 2/3 pop 10 @128,120 12-95 ; 2/3 blink 65 12-90
+apple-podcasts-logo@bold: 1 pop 14 @128,108 0-45 ; 2 pop 10 @128,108 18-92 ; 2 blink 65 18-88
+approximate-equals: 1 slide 14,-4 0-68 ; 0 slide -14,4 0-68 ; 1,0 swing 6 @128,128 20-95
+archive: line 0 slide 0,-20 0-60 ; line 0 tilt -8 @128,76 8-62 ; fill 2 slide 0,28 0-76 ; fill all slide 0,10 20-92
+armchair: all squash 12 @128,208 0-82 ; line 0 slide 0,16 5-68
+arrow-arc-left: all tilt -22 @128,184 0-72 ; line 0 pop 16 @48,136 25-80
+arrow-arc-right: all tilt 22 @128,184 0-72 ; line 0 pop 16 @208,136 25-80
+arrow-bend-double-up-left: all jab -18,0 0-72 ; all tilt -8 @224,200 0-65 ; line 1 pop 14 @96,104 20-65 ; 0 jab -14,0 28-85 ; 0 pop 18 @48,104 30-85
+arrow-bend-double-up-right: all jab 18,0 0-72 ; all tilt 8 @32,200 0-65 ; line 1 pop 14 @160,104 20-65 ; 0 jab 14,0 28-85 ; 0 pop 18 @208,104 30-85
+arrow-bend-down-left: all jab -20,0 0-78 ; all tilt 9 @224,56 0-68 ; line 0 pop 16 @32,152 30-85
+arrow-bend-down-right: all jab 20,0 0-78 ; all tilt -9 @32,56 0-68 ; line 0 pop 16 @224,152 30-85
+arrow-bend-left-down: all jab 0,20 0-78 ; all tilt -9 @200,32 0-68 ; line 0 pop 16 @104,224 30-85
+arrow-bend-left-up: all jab 0,-20 0-78 ; all tilt 9 @200,224 0-68 ; line 0 pop 16 @104,32 30-85
+arrow-bend-right-down: all jab 0,20 0-78 ; all tilt 9 @56,32 0-68 ; line 0 pop 16 @152,224 30-85
+arrow-bend-right-up: all jab 0,-20 0-78 ; all tilt -9 @56,224 0-68 ; line 0 pop 16 @152,32 30-85
+arrow-bend-up-left: all jab -20,0 0-78 ; all tilt -9 @224,200 0-68 ; line 0 pop 16 @32,104 30-85
+arrow-bend-up-right: all jab 20,0 0-78 ; all tilt 9 @32,200 0-68 ; line 0 pop 16 @224,104 30-85
+arrow-circle-down: 1,2 jab 0,18 0-72 ; 0 slide 0,7 22-82 ; 0 pop 5 @128,128 22-82
+arrow-circle-down-left: 1,2 jab -14,14 0-72 ; 0 slide -5,5 22-82 ; 0 pop 5 @128,128 22-82
+arrow-circle-down-right: 1,2 jab 14,14 0-72 ; 0 slide 5,5 22-82 ; 0 pop 5 @128,128 22-82
+arrow-circle-left: 1,2 jab -18,0 0-72 ; 0 slide -7,0 22-82 ; 0 pop 5 @128,128 22-82
+arrow-circle-right: 1,2 jab 18,0 0-72 ; 0 slide 7,0 22-82 ; 0 pop 5 @128,128 22-82
+arrow-circle-up: 1,2 jab 0,-18 0-72 ; 0 slide 0,-7 22-82 ; 0 pop 5 @128,128 22-82
+arrow-circle-up-left: 1,2 jab -14,-14 0-72 ; 0 slide -5,-5 22-82 ; 0 pop 5 @128,128 22-82
+arrow-circle-up-right: 1,2 jab 14,-14 0-72 ; 0 slide 5,-5 22-82 ; 0 pop 5 @128,128 22-82
+arrow-clockwise: all turn 360 @128,128 0-88 ; line 0 pop 14 @216,88 65-100
+arrow-counter-clockwise: all turn -360 @128,128 0-88 ; line 0 pop 14 @40,88 65-100
+arrow-down: all jab 0,26 0-78 ; line 1 pop 14 @128,216 28-85 ; fill all pop 8 @128,216 28-85
+arrow-down-left: all jab -20,20 0-78 ; line 1 pop 14 @64,192 28-85 ; fill all pop 8 @64,192 28-85
+arrow-down-right: all jab 20,20 0-78 ; line 1 pop 14 @192,192 28-85 ; fill all pop 8 @192,192 28-85
+arrow-elbow-down-left: all slide 0,12 0-42 ; all jab -22,0 26-88 ; line 0 pop 16 @48,176 48-95
+arrow-elbow-down-right: all slide 0,12 0-42 ; all jab 22,0 26-88 ; line 0 pop 16 @216,176 48-95
+arrow-elbow-left: all slide 0,14 0-38 ; all squash 8 @128,192 15-50 ; all jab -16,-16 32-92 ; line 0 pop 18 @24,80 50-98
+arrow-elbow-left-down: all slide -12,0 0-42 ; all jab 0,22 26-88 ; line 0 pop 16 @88,216 48-95
+arrow-elbow-left-up: all slide -12,0 0-42 ; all jab 0,-22 26-88 ; line 0 pop 16 @88,48 48-95
+arrow-elbow-right: all slide 0,14 0-38 ; all squash 8 @128,192 15-50 ; all jab 16,-16 32-92 ; line 0 pop 18 @232,80 50-98
+arrow-elbow-right-down: all slide 12,0 0-42 ; all jab 0,22 26-88 ; line 0 pop 16 @176,208 48-95
+arrow-elbow-right-up: all slide 12,0 0-42 ; all jab 0,-22 26-88 ; line 0 pop 16 @168,48 48-95
+arrow-elbow-up-left: all slide 0,-12 0-42 ; all jab -22,0 26-88 ; line 1 pop 16 @48,80 48-95
+arrow-elbow-up-right: all slide 0,-12 0-42 ; all jab 22,0 26-88 ; line 0 pop 16 @216,80 48-95
+arrow-fat-down: 0 squash 8 @128,40 0-35 ; 0 jab 0,26 12-82 ; 0 pop 10 @128,232 35-85
+arrow-fat-left: 0 pinch 8 @216,128 0-35 ; 0 jab -26,0 12-82 ; 0 pop 10 @24,128 35-85
+arrow-fat-line-down: 0 jab 0,22 0-76 ; 1 slide 0,10 18-80 ; 1 blink 55 15-65
+arrow-fat-line-left: 0 jab -22,0 0-76 ; 1 slide -10,0 18-80 ; 1 blink 55 15-65
+arrow-fat-line-right: 0 jab 22,0 0-76 ; 1 slide 10,0 18-80 ; 1 blink 55 15-65
+arrow-fat-line-up: 0 jab 0,-22 0-76 ; 1 slide 0,-10 18-80 ; 1 blink 55 15-65
+arrow-fat-lines-down: 1/2 blink 75 0-60 ; 1/2 slide 0,6 40-87 ; 0 jab 0,24 18-88
+arrow-fat-lines-left: 1/2 blink 75 0-60 ; 1/2 slide -6,0 40-87 ; 0 jab -24,0 18-88
+arrow-fat-lines-left@bold: line 1/2 blink 75 0-60 ; line 1/2 slide -6,0 40-87 ; fill 1 blink 75 0-60 ; fill 1 slide -6,0 40-87 ; 0 jab -24,0 18-88
+arrow-fat-lines-right: 1/2 blink 75 0-60 ; 1/2 slide 6,0 40-87 ; 0 jab 24,0 18-88
+arrow-fat-lines-up: 1/2 blink 75 0-60 ; 1/2 slide 0,-6 40-87 ; 0 jab 0,-24 18-88
+arrow-fat-lines-up@bold: line 1/2 blink 75 0-60 ; line 1/2 slide 0,-6 40-87 ; fill 1 blink 75 0-60 ; fill 1 slide 0,-6 40-87 ; 0 jab 0,-24 18-88
+arrow-fat-right: 0 pinch 8 @40,128 0-35 ; 0 jab 26,0 12-82 ; 0 pop 10 @232,128 35-85
+arrow-fat-up: 0 squash 8 @128,216 0-35 ; 0 jab 0,-26 12-82 ; 0 pop 10 @128,24 35-85
+arrow-left: all jab -26,0 0-78 ; line 1 pop 14 @40,128 28-85 ; fill all pop 8 @40,128 28-85
+arrow-line-down: all jab 0,22 0-70 ; 2 jab 0,-22 0-70 ; 2 slide 0,8 35-82 ; 2 pop 8 @128,216 35-82
+arrow-line-down-left: 1,2 jab -18,18 0-75 ; 0 slide 0,-6 10-65
+arrow-line-down-right: 1,2 jab 18,18 0-75 ; 0 slide 0,-6 10-65
+arrow-line-left: all jab -22,0 0-70 ; 2 jab 22,0 0-70 ; 2 slide -8,0 35-82 ; 2 pop 8 @40,128 35-82
+arrow-line-right: all jab 22,0 0-70 ; 2 jab -22,0 0-70 ; 2 slide 8,0 35-82 ; 2 pop 8 @216,128 35-82
+arrow-line-up: all jab 0,-22 0-70 ; 2 jab 0,22 0-70 ; 2 slide 0,-8 35-82 ; 2 pop 8 @128,40 35-82
+arrow-line-up-left: 1,2 jab -18,-18 0-75 ; 0 slide 0,6 10-65
+arrow-line-up-right: 1,2 jab 18,-18 0-75 ; 0 slide 0,6 10-65
+arrow-right: all jab 26,0 0-78 ; line 1 pop 14 @216,128 28-85 ; fill all pop 8 @216,128 28-85
+arrow-square-down: 1,2 jab 0,22 0-72 ; 0 slide 0,8 28-86
+arrow-square-down-left: 1,2 jab -14,14 0-72 ; 0 slide -6,6 22-82 ; 0 pop -5 @40,216 22-82
+arrow-square-down-right: 1,2 jab 14,14 0-72 ; 0 slide 6,6 22-82 ; 0 pop -5 @216,216 22-82
+arrow-square-in: 0,1 jab 20,-20 0-72 ; 2 pop 8 @144,112 28-85
+arrow-square-left: 1,2 jab -22,0 0-72 ; 0 slide -8,0 28-86
+arrow-square-out: line 0,1 jab 22,-22 0-76 ; line 0 pop 14 @216,40 25-80 ; line 2 slide -5,5 20-75 ; fill 0,1 jab 20,-20 0-76 ; fill 2 slide -5,5 20-75
+arrow-square-right: 1,2 jab 22,0 0-72 ; 0 slide 8,0 28-86
+arrow-square-up: 1,2 jab 0,-22 0-72 ; 0 slide 0,-8 28-86
+arrow-square-up-left: 1,2 jab -14,-14 0-72 ; 0 slide -6,-6 22-82 ; 0 pop -5 @40,40 22-82
+arrow-square-up-right: 1,2 jab 14,-14 0-72 ; 0 slide 6,-6 22-82 ; 0 pop -5 @216,40 22-82
+arrow-u-down-right: all tilt -9 @32,112 0-58 ; all jab 22,0 10-82 ; line 0 pop 14 @224,168 35-85
+arrow-u-left-up: all tilt 9 @144,224 0-58 ; all jab 0,-22 10-82 ; line 0 pop 16 @88,32 35-85
+arrow-u-right-down: all tilt 9 @112,32 0-52 ; all slide 0,20 12-68 ; line 0 pop 16 @168,224 28-72 ; all squash 8 @168,224 48-96
+arrow-u-right-up: all tilt -9 @112,224 0-58 ; all jab 0,-22 10-82 ; line 0 pop 16 @168,32 35-85
+arrow-u-up-left: all tilt -9 @224,144 0-58 ; all jab -22,0 10-82 ; line 0 pop 14 @32,88 35-85
+arrow-u-up-right: all tilt 9 @32,144 0-58 ; all jab 22,0 10-82 ; line 0 pop 14 @224,88 35-85
+arrow-up: all jab 0,-26 0-78 ; line 1 pop 14 @128,40 28-85 ; fill all pop 8 @128,40 28-85
+arrow-up-left: all jab -20,-20 0-78 ; line 1 pop 14 @64,64 28-85 ; fill all pop 8 @64,64 28-85
+arrow-up-right: all jab 20,-20 0-78 ; line 1 pop 14 @192,64 28-85 ; fill all pop 8 @192,64 28-85

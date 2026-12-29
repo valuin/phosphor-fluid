@@ -1,0 +1,16 @@
+speedometer iss  0ink by[2,0] has[0,1,2] lost0.19 in[] | 1hole by[1] has[1] lost0.56 in[0] => i-s 1,1,0
+sphere sss  0ink by[0] has[0,1,2] lost0 in[] | 1hole by[0,1,2] has[] lost0 in[0] | 2hole by[0,2,1] has[] lost0 in[0] => sss undefined
+square-half siiiii  0ink by[0] has[0,1,2,3,4,5] lost0 in[] | 1hole by[0,1] has[1] lost0 in[0] => siiiii undefined
+square-half-bottom siiiii  0ink by[0] has[0,1,2,3,4,5] lost0 in[] | 1hole by[0,1] has[1] lost0 in[0] => siiiii undefined
+stairs ssii  0ink by[1] has[0,1,2,3] lost0 in[] | 1hole by[0,3,1] has[] lost0 in[0] | 2hole by[2,0,3,1] has[] lost0 in[0] | 3hole by[1,2,0] has[] lost0 in[0] => ssii undefined
+standard-definition -ii-  0ink by[0] has[] lost0 in[1,3] | 1ink by[1,2] has[0,1,2,3] lost0.39 in[] | 2hole by[3] has[3] lost0.22 in[1] thin | 3hole by[0] has[] lost0 in[1] => -ii- 3,1,0 0,2,0
+star-of-david ss  0ink by[0,1] has[0,1] lost0 in[] | 1hole by[1,0] has[] lost0 in[0] => ss undefined
+steam-logo s-----  0ink by[0,1,5,2,4] has[0] lost0 in[] | 1ink by[2,1,3,4] has[] lost0 in[] | 2ink by[1] has[] lost0 in[] => s----- 1,0,0
+steps s  0ink by[0] has[0] lost0.59 in[] => s undefined
+sticker s-  0ink by[0] has[0,1] lost0 in[] | 1hole by[1,0] has[1] lost0 in[0] => -- 0,0,0
+student iisi  0ink by[1,2,3,0] has[0,1,2,3] lost0 in[] | 1hole by[3,2] has[] lost0 in[0] => iisi undefined
+subtract isiii  0ink by[0,1] has[0,1,2,3,4] lost0 in[] | 1hole by[0] has[] lost0 in[0] => isiii undefined
+subtract-square isiii  0ink by[0,1] has[0,1,2,3,4] lost0 in[] | 1hole by[0] has[] lost0 in[0] => isiii undefined
+subway s-i----  0ink by[1,2,5] has[] lost0 in[] | 1ink by[2,5,6,1] has[] lost0 in[] | 2ink by[1] has[] lost0.24 in[] | 3ink by[1] has[0] lost0 in[] | 4ink by[4] has[] lost0 in[] | 5ink by[1,2,6] has[] lost0 in[] => s-i---- 1,0,0 4,0,0
+swap isis  0ink by[0,1] has[0,1] lost0.01 in[] | 1ink by[2,3] has[2,3] lost0 in[] => isis undefined
+swatches -ssi  0ink by[1,2,3] has[0,1,2,3] lost0 in[] | 1hole by[0] has[0] lost0 in[0] thin | 2hole by[3,1] has[] lost0 in[0] | 3hole by[2,3] has[] lost0 in[0] => -ssi 0,1,0

@@ -1,0 +1,74 @@
+amazon-logo  0 1 2 3  
+android-logo  0 1 2 3 4  
+angular-logo  0 1 2  
+app-store-logo  0 1 2 3 4 5  
+apple-logo  0 1  
+apple-podcasts-logo  0 1 2 3  
+behance-logo  0 1 2  
+coda-logo  0  
+codepen-logo  0 1 2 3 4 5  
+codesandbox-logo  0 1 2 3 4 5  
+dev-to-logo  0 1 2 3 4  
+discord-logo  0 1 2 3 4 5  
+dribbble-logo  0 1 2 3  
+dropbox-logo  0 1 2 3 4  
+facebook-logo  0 1 2  
+fediverse-logo  0 1 2 3 4 5 6 7 8 9 10 11 12 13 14  
+figma-logo  0 1 2 3 4  
+framer-logo  0  
+github-logo  0 1 2  
+gitlab-logo  0 1 2  
+gitlab-logo-simple  0  
+goodreads-logo  0 1  
+google-chrome-logo  0 1 2 3 4  
+google-drive-logo  0 1 2 3  
+google-logo  0  
+google-photos-logo  0 1 2 3  
+google-play-logo  0 1 2  
+google-podcasts-logo  0 1 2 3 4 5 6 7 8  
+instagram-logo  0 1 2  
+lastfm-logo  0  
+linkedin-logo  0 1 2 3 4  
+linktree-logo  0 1 2 3 4  
+linux-logo  0 1 2 3 4  
+mastodon-logo  0 1 2  
+medium-logo  0 1 2  
+messenger-logo  0 1  
+meta-logo  0  
+microsoft-excel-logo  0 1 2 3 4 5 6 7  
+microsoft-outlook-logo  0 1 2 3 4 5  
+microsoft-powerpoint-logo  0 1 2 3 4 5  
+microsoft-teams-logo  0 1 2 3 4 5 6  
+microsoft-word-logo  0 1 2 3 4  
+notion-logo  0 1 2 3  
+ny-times-logo  0 1 2 3 4  
+open-ai-logo  0 1 2 3 4 5  
+patreon-logo  0  
+paypal-logo  0 1  
+phosphor-logo  0 1 2 3  
+pinterest-logo  0 1  
+read-cv-logo  0 1 2 3  
+reddit-logo  0 1 2 3 4 5  
+replit-logo  0  
+sketch-logo  0 1 2  
+skype-logo  0 1  
+slack-logo  0 1 2 3 4 5 6 7  
+snapchat-logo  0 1 2  
+soundcloud-logo  0 1 2 3 4  
+spotify-logo  0 1 2 3  
+square-logo  0 1  
+stack-overflow-logo  0 1 2 3 4  
+steam-logo  0 1 2 3 4 5  
+stripe-logo  0 1  
+telegram-logo  0 1 2  
+threads-logo  0  
+tidal-logo  0 1 2 3  
+tiktok-logo  0  
+tumblr-logo  0  
+twitch-logo  0 1 2  
+twitter-logo  0  
+wechat-logo  0 1 2 3  
+whatsapp-logo  0 1  
+windows-logo  0 1 2 3  
+x-logo  0 1 2  
+youtube-logo  0 1  

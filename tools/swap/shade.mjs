@@ -1,0 +1,7 @@
+// node tools/swap/shade.mjs out.png old-defs.json names… : duotone playing, old data above new
+import { browser, defs } from './lib.mjs'; import { page } from './page.mjs'; import { readFileSync } from 'node:fs';
+const [out, was, ...names] = process.argv.slice(2), old = JSON.parse(readFileSync(was)), T = [0, 120, 240, 360, 480, 600];
+await browser(async (_, b) => { const p = await b.newPage({ viewport: { width: 1180, height: 10 } }); p.on('pageerror', e => console.log(e.message)); await p.setContent('<style>body{margin:4px;font:9px system-ui;display:grid;grid-template-columns:repeat(3,1fr);gap:4px 10px}div{display:flex;gap:4px;align-items:center;break-inside:avoid;margin-bottom:3px}i{width:56px;overflow-wrap:anywhere}svg{width:46px;height:46px;overflow:visible;flex:none}p{margin:0;break-inside:avoid;border-bottom:1px solid #ccc}</style>');
+  await page(p, names.flatMap(n => ['+' + n, n]), Object.fromEntries(names.map(n => ['+' + n, { score: old[n].score, toneOf: old[n].toneOf }])));
+  await p.evaluate(([names, T]) => { for (const n of names) { const box = document.createElement('p'); document.body.append(box); for (const k of ['+' + n, n]) { const r = document.createElement('div'); r.innerHTML = `<i>${k[0] === '+' ? 'old ' + n : 'new'}</i>`; box.append(r); const x = make(k, 'duotone'); r.append(x.svg); x.player.play(); for (let c = 0; c <= 600; c += 20) { if (c) frame(20); if (T.includes(c)) r.append(shot(x)); } x.svg.remove(); } } }, [names, T]);
+  await p.screenshot({ path: out, fullPage: true }); });
