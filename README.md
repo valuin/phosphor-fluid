@@ -4,11 +4,23 @@
 
 **Phosphor icons, in motion.** A community project, not made by [Phosphor](https://phosphoricons.com).
 
- Each icon has its own short action, written as one line of text; one small player performs all of them, in outline, duotone and filled, and through the change from one to another. When nothing moves, the page holds the official Phosphor SVG and nothing else.
+Each icon has its own short action, written as one line of text; one small player performs all of them, in outline, duotone and filled, and through the change from one to another. When nothing moves, the page holds the official Phosphor SVG and nothing else.
+
+See them all, and take one apart, at [phosphorfluid.valtrizt.com](https://phosphorfluid.valtrizt.com).
 
 ## Use
 
-A drop-in for `@phosphor-icons/react`: the same 1,512 icons, names, types, props, context, paths and pixels. Change the import, or no code at all (once it is published):
+```sh
+npm install phosphor-fluid
+```
+
+A drop-in for `@phosphor-icons/react`: the same 1,512 icons, names, types, props, context, paths and pixels. Change the import:
+
+```jsx
+import { HeartIcon } from "phosphor-fluid";
+```
+
+or no code at all, with one line in `package.json`:
 
 ```json
 "@phosphor-icons/react": "npm:phosphor-fluid"
@@ -45,9 +57,7 @@ const moves = { hop: move([0, 1, -0.2, 0], (v, { amount }) => `translate(0 ${-am
 await play(ref.current, { weight: "fill" });              // ref is the <svg>
 ```
 
-`score` as text also works from a server component, since it is only a string. Why it has this shape: [docs/sdk.md](docs/sdk.md). The gallery's panel (`site/`) pulls an icon apart and gives you the line to copy.
-
-Without React there is a page element, `<fluid-icon name="bell" look="fill" label="Alerts">`, in `src/element.js`.
+`score` as text also works from a server component, since it is only a string. The gallery's panel pulls an icon apart and gives you the line to copy.
 
 ## Character
 
@@ -62,6 +72,8 @@ Without React there is a page element, `<fluid-icon name="bell" look="fill" labe
 
 ## Work on it
 
+Why the package has this shape: [docs/sdk.md](docs/sdk.md). Without React there is a page element, `<fluid-icon name="bell" look="fill" label="Alerts">`, in `src/element.js`; it is not in the package.
+
 Phosphor's drawings are not in this repo. Get them first, at the version the scores were written for:
 
 ```sh
@@ -73,7 +85,7 @@ node tools/sdk.mjs && bun install --cwd site && node tools/site.mjs
 - `src/scores/*.txt`: the actions. How to write one: [docs/writing-scores.md](docs/writing-scores.md).
 - `src/player.js` performs one icon, `src/become.js` turns one into another. `src/react/` is the package, `src/element.js` the page element, `src/listen.js` the pointer and keyboard for both. `src/compile/` turns scores and official drawings into icon data.
 - `bun install --cwd site`, then `node tools/site.mjs`, writes the gallery and its sandbox to `dist/site.html`, one file that opens anywhere. The sandbox shows an icon turning into another, or an outline filling in, inside twelve working samples (a music player, a copy button, a tab bar and so on) with your own icons in them. Its Benchmark page draws `docs/bench/results.json`, our measurements next to six other icon sets ([docs/bench](docs/bench/README.md)). It is built with the package itself, and with [Base UI](https://base-ui.com) for its menus, sliders and buttons; the package has no such dependency. `dist/site-frame.html` is the same page for showing inside another one. `bunx wrangler deploy` puts `dist/web` online at [phosphorfluid.valtrizt.com](https://phosphorfluid.valtrizt.com) (`wrangler.jsonc`).
-- `node tools/sdk.mjs` writes the package to `dist/package` (`--pack` skips measuring). `node tools/build.mjs` writes data for the element.
+- `node tools/sdk.mjs` writes the package to `dist/package` (`--pack` skips measuring), ready for `npm publish` from there. Its version is the one in `package.json`; its README is this one, up to "Work on it". `node tools/build.mjs` writes data for the element.
 
 | Check | What it proves |
 |---|---|
@@ -86,4 +98,6 @@ node tools/sdk.mjs && bun install --cwd site && node tools/site.mjs
 | `notation-check.mjs` | text and data of a score say the same |
 | `sdk-check.mjs <app>` | the package in a real page, in three browser engines |
 
-Drawings are by Phosphor Icons, MIT licensed: [LICENSE-PHOSPHOR](LICENSE-PHOSPHOR).
+## License
+
+MIT. The drawings are by [Phosphor Icons](https://phosphoricons.com), also MIT: see LICENSE and LICENSE-PHOSPHOR.

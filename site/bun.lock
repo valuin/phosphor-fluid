@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "afterglow-gallery",
+      "name": "phosphor-fluid-gallery",
       "dependencies": {
         "@base-ui/react": "1.10.0",
         "react": "19.3.1",
