@@ -59,7 +59,7 @@ file-zip: 2 slide 12,0 0-74 ; 0 slide -12,0 0-74 ; 1 dip -16 @128,180 8-80 ; pou
 files: line 1 jab 11,-11 0-78 ; line 1 strike 6 @80,192 0-78 ; line 0,2,3 jab -11,11 0-78 ; fill all jab -11,11 0-78 ; pour down-left 0-40
 floppy-disk: all slide 0,-20 0-81 ; 1 dip 38 @128,216 16-77 ; pour up 14-54
 floppy-disk-back: line 2 slide 22,0 0-80 ; 1 pop -40 12-76 ; fill all jab 0,14 0-80 ; pour right 0-56
-folder: 0 dip 18 @128,208 0-88 ; 1 dip -72 @80,48 0-88 ; pour up on 1
+folder: all dip 15 @128,208 0-58 ; all slide 0,-14 36-92 ; pour up 8-50
 folder-dashed: 4/3/2/1/0/5 pop 26 0-90 ; pour sweep 0-40
 folder-lock: line 3 tilt 28 @208,168 0-62 ; 1,3 slide 0,-12 0-56 ; all jab 0,8 30-84 ; pour down on 3
 folder-minus: 2 pinch 38 0-68 ; all slide 0,8 16-80 ; pour in @128,144 on 1

@@ -17,14 +17,14 @@ basket: 1 dip -24 @128,88 0-60 ; all slide 0,-12 8-80 ; all swing 7 @128,24 20-9
 bathtub: 4 swing 12 @56,104 0-70 ; all squash 5 @128,216 24-86 ; pour up wet 16-62
 beanie: 4,5 lean 14 @128,168 0-90 ; 5 swing 24 @128,56 6-90 ; 0,1,2,3 dip -16 @128,168 24-84
 beer-bottle: all slide -2,-10 8-80 ; all tilt 18 @128,128 0-84 ; pour up wet on 2
-beer-stein: all slide -8,-12 0-75 ; all tilt -9 @155,136 3-76 ; 2 dip -39 @128,72 25-88 ; pour up wet on 1
+beer-stein: all slide -8,-12 0-75 ; all tilt -9 @155,136 3-76 ; 2 slide 6,-7 25-88 ; pour up wet on 1
 belt: 0 tilt 40 @184,128 0-56 ; line 6 slide 24,0 12-86 ; fill all jab 0,14 0-80 ; 0 swing -12 @184,128 46-90 ; pour right on 2
 binoculars: all tilt -9 @128,168 0-73 ; all pop 10 @128,168 14-79
 boot: all tilt -12 @52,207 0-60 ; all jab 0,14 22-82 ; all shake 0,5 52-90 ; pour down on 2
 bowl-food: 0,1,2 dip -26 @128,112 0-75 ; all slide 0,7 31-84 ; pour up on 1
 bowl-steam: 1,2,3 slide 0,-16 0-80 ; 3/2/1 lean 18 @128,88 0-88 ; pour up wet on 1
 brandy: all tilt 11 @128,209 0-84 ; 3 tilt -11 @128,88 0-84 ; 3 swing 7 @128,88 44-90 ; pour up wet on 1
-bread: line 0,1 dip -52 @128,112 0-84 ; fill all dip -21 @128,208 0-84 ; pour up on 1
+bread: all jab 0,-26 0-78 ; all tilt 7 @128,208 28-92 ; pour up on 1
 bridge: line 4/3 dip 50 @128,168 0-80 ; all jab 0,8 14-80 ; pour right 8-56
 broom: all slide -22,0 0-80 ; all lean 12 @128,224 0-86 ; 0 tilt -17 @83,176 10-74 ; pour left on 1
 building: 7/8/5/6/3/4 blink 95 0-90 ; 7/8/5/6/3/4 pop 42 0-90 ; all dip -7 @128,232 0-62
@@ -41,8 +41,8 @@ car-battery: 2 pop 40 0-50 ; 0,1 pop 40 20-70 ; all shake 9,0 26-84 ; pour right
 cardholder: line 2 slide 0,-16 8-76 ; fill all slide 0,-16 8-76 ; all tilt -6 @128,200 8-78 ; pour up on 1
 cardholder@bold: 1 slide 0,-12 8-76 ; all tilt -6 @128,200 8-78
 carrot: all jab 12,-12 0-78 ; 0,2,3 swing 12 @184,72 10-88 ; pour up-right on 1
-cash-register: 2/6/7 pop 45 0-56 ; 8 dip -50 @100,64 28-84 ; all shake 4,0 38-80
-cash-register@bold: 2/3/4 pop 45 0-56 ; 5 dip -50 @100,68 28-84 ; all shake 4,0 38-80
+cash-register: 2/6/7 pop 45 0-56 ; 8 slide 0,-8 28-84 ; all shake 8,0 38-80
+cash-register@bold: 2/3/4 pop 45 0-56 ; 5 slide 0,-12 28-84 ; all shake 8,0 38-80
 chair: all tilt -14 @64,224 0-72 ; all swing 4 @192,224 54-90
 champagne: 0,1,2,6 tilt -10 @120,240 0-74 ; 5/3/4 slide 0,-16 10-88 ; 5/3/4 pop 30 10-88 ; pour up wet on 1
 cheers: line 3,4,5,7 tilt -8 @64,204 0-56 ; line 0,1,2,6 tilt 8 @192,228 0-56 ; fill 0,1,2,3,4,5,6,7 slide 0,-12 0-62 ; 8,9,10,11 pop 30 38-88 ; pour up wet 40-78

@@ -26,7 +26,7 @@ circles-four: 1/3/2/0 pop 26 0-88 ; pour sweep @128,128 6-76
 circles-three: 0/1/2 pop 26 0-88 ; pour sweep @128,128 6-76
 circles-three-plus: 0/1,2 pop 18 0-62 ; 3,4 pop 34 @176,176 30-88 ; pour down-right 4-46
 circles-three-plus@bold: 0/1,2 pop 18 0-62 ; 3,4 pop 34 @178,178 30-88
-columns: 0 pinch -38 @left 0-79 ; 1 pinch 37 @right 0-79 ; pour right on 1
+columns: 0 slide 0,-20 0-72 ; 1 slide 0,20 10-84 ; pour right on 1
 columns-plus-left: 2,3 pop 32 @40,128 0-66 ; 0 slide 12,0 6-78 ; 1 slide 16,0 14-86 ; pour right on 2
 columns-plus-left@bold: 2,3 pop 32 @36,128 0-66 ; 0 slide 12,0 6-78 ; 1 slide 16,0 14-86
 columns-plus-right: 2,3 pop 32 @216,128 0-66 ; 1 slide -12,0 6-78 ; 0 slide -16,0 14-86 ; pour left on 2
@@ -103,7 +103,7 @@ polygon: 0/3/2/1 pop 34 0-90 ; pour sweep @128,128 6-76
 rectangle: all pinch 26 @32,208 0-66 ; all dip 26 @32,208 18-90 ; pour up-right 32-70
 rectangle-dashed: line 7/6/5/4/3/2/1/0 pop 46 0-90 ; fill 7/6/5/4/3/2/1/0 pop 60 0-90 ; pour sweep 0-40
 resize: 0 pop 29 @48,208 0-84 ; 3 jab 13,-13 22-88 ; pour up-right on 1
-rows: 1 dip -38 @top 0-79 ; 0 dip 37 @bottom 0-79 ; pour down on 1
+rows: 1 slide 20,0 0-72 ; 0 slide -20,0 10-84 ; pour down on 1
 rows-plus-bottom: 2,3 pop 32 @128,216 0-66 ; 0 slide 0,-12 6-78 ; 1 slide 0,-16 14-86 ; pour up on 2
 rows-plus-top: 2,3 pop 32 @128,40 0-66 ; 1 slide 0,12 6-78 ; 0 slide 0,16 14-86 ; pour down on 2
 ruler: all slide 15,-15 0-80 ; line 3/2/1 draw 8-88 ; pour up-right on 1

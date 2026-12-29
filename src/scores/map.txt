@@ -100,7 +100,7 @@ traffic-cone: all tilt -10 @24,216 0-54 ; all tilt 6 @232,216 40-90
 traffic-sign: 0,2 jab 18,0 0-78 ; 0,2 pop 12 @128,128 16-72 ; pour right through on 1
 traffic-signal: 1 pop 22 0-45 ; 2 blink 95 0-48 ; 1 blink 95 34-90 ; 2 pop 29 36-90 ; pour down 10-54
 train: 6,7 pop 50 0-52 ; all pop 12 @128,216 6-88 ; all shake 3,0 20-80 ; pour up on 2
-train-regional: 3 pinch -34 @128,88 0-52 ; all pop 13 @128,216 6-88 ; pour up on 2
+train-regional: 3 draw 0-62 ; all pop 13 @128,216 6-88 ; pour up on 2
 train-simple: 4,5 pop 50 0-52 ; all pop 12 @128,216 6-88 ; pour up on 2
 tram: 4,7 slide 0,10 0-52 ; all swing 6 @128,240 8-92 ; pour up 8-46
 trolley: all squash 7 @128,240 16-64 ; all jab 14,0 38-90 ; pour down on 1
