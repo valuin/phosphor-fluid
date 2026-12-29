@@ -47,7 +47,7 @@ It does not see every torn frame in the middle of a filled action. Those are fou
 ## Measured
 - 1,512 icons, 0 remarks in regular, bold, light and thin (Chromium), and regular in WebKit and Firefox.
 - Every part loose at once, all icons: the first filled frame differs from the art by a median of 0.4% of ink, 8.9% at worst (`tools/seams.mjs`).
-- Minified and gzipped: player 4.1 KB, with the web component 5.2 KB. One icon's data: median 0.7 KB, largest 1.4 KB.
+- Minified and gzipped: player 13.6 KB with the turning of one icon into another, with the web component 14.8 KB. One icon's data: median 0.7 KB, largest 1.4 KB.
 - Speed, `bench/cost-library.mjs 4 5`, 4x slowed Chromium, 32 icons, two runs. Control artifact: UNRESOLVED (uncommitted `prototype3`), machine load 12 to 15, so directional only. Main thread per frame against `prototype3`: 1 icon 11.7 and 12.9 ms (was 13.3 and 16.3), 5 icons 11.8 and 17.5 (12.2 and 16.0), 24 icons 16.5 and 19.4 (20.7 and 22.9).
 
 ## Open

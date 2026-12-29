@@ -8,7 +8,7 @@ export { glyphOf };
 export function markup(icon, look = 'outline') { return look === 'fill' ? icon.fill : look === 'duotone' ? icon.tone : icon.line; }
 
 /** Attach a player to any element. Existing server-rendered art is kept. */
-export function attach(host, icon, look = 'outline') { const has = host.firstElementChild?.localName === 'svg', g = new Glyph(host, icon, look, has); glyphs.set(host, g); host.dataset.fluid = ''; listen(); if (waits(host)) g.busy(true); return g; }
+export function attach(host, icon, look = 'outline') { const has = host.firstElementChild?.localName === 'svg', g = new Glyph(host, icon, look, has); if (has) host.drawn ??= g.art(); glyphs.set(host, g); host.dataset.fluid = ''; listen(); if (waits(host)) g.busy(true); return g; }
 export function detach(host) { glyphs.get(host)?.destroy(); glyphs.delete(host); delete host.dataset.fluid; }
 
 const Base = typeof HTMLElement === 'undefined' ? class {} : HTMLElement;

@@ -65,20 +65,20 @@ Text and data are the same thing: `parse(text)` and `format(clauses)` are exact 
 | Same names and types | every export; our types put where theirs stood, two TypeScript resolution modes | all 3,000+ names, 0 type errors |
 | Same markup around the drawing | 17,010 combinations of props and context, server-rendered | 0 differences |
 | Same drawing | 1,512 icons in six weights, 48 px, against Phosphor's files | 9,072 of 9,072 within 2% |
-| Same behaviour in a page | 50 interactions in Chromium, WebKit and Firefox | all pass |
+| Same behaviour in a page | 51 interactions in Chromium, WebKit and Firefox | all pass |
 | Text equals data | 1,639 lines through `parse` and `format` | 0 differences |
 
 Download for an app's icons, KB gzipped, React left out (`bench/package-size.mjs`; control `@phosphor-icons/react` 2.1.10):
 
 | Icons in the app | Phosphor, still | First load | With the player |
 |---|---|---|---|
-| 10 | 7.9 | 6.4 | 14.7 |
-| 20 | 14.2 | 8.6 | 16.8 |
-| 52 | 32.4 | 15.3 | 23.6 |
-| 90 | 52.8 | 23.5 | 31.7 |
-| 292 | 172.8 | 69.1 | 77.3 |
+| 10 | 7.9 | 7.1 | 24.1 |
+| 20 | 14.2 | 9.3 | 26.2 |
+| 52 | 32.4 | 16.1 | 33.0 |
+| 90 | 52.8 | 24.2 | 41.2 |
+| 292 | 172.8 | 69.9 | 86.8 |
 
-Measured before icons could turn into each other. That added 0.4 KB to the first load and 6.9 KB to the player (`react/base.js` bundled, before and after), so the last column is now about 7.3 KB higher. The first load is smaller from about six icons, everything together from about 50. Of what is left, about three quarters is the drawings themselves and an eighth the scores.
+The first load is smaller from about eight icons, everything together from about 55. Of the first load, most is the drawings themselves. How it compares with other sets, in download, memory and work: `docs/bench/`.
 
 Opening the whole package in Node, as a development server does: 2.4 s of processor time against 4.9 s (three runs each, busy machine). 4,557 files against 9,089.
 

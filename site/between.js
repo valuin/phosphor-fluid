@@ -13,9 +13,9 @@ export class Between {
   /** a, b: the <svg> of an icon on the page, for its drawing. a may also be a Between that is on its way: this one takes over from there. */
   constructor(a, b, weight, motion) {
     const [svg, g] = place(); this.svg = svg;
-    const player = s => { const p = new Player({ g, d: glyphOf(s).d, weight, ink: 'currentColor', p: { motion } }); p.dress(weight === 'fill' || weight === 'duotone' ? 'regular' : weight); return p; }, caught = a instanceof Between, from = caught ? a.player : player(a); if (!caught) { from.rest(); this.start = g.innerHTML; } this.player = player(b); this.player.become(this.player.icon, from); cancelAnimationFrame(this.player.raf); this.g = g; this.swap = this.player.swap;
+    const player = s => { const p = new Player({ g, d: glyphOf(s).d, weight, ink: 'currentColor', p: { motion } }); p.dress(weight === 'fill' || weight === 'duotone' ? 'regular' : weight); return p; }, caught = a instanceof Between, from = caught ? a.player : player(a); if (!caught) { from.rest(); this.start = g.innerHTML; } this.player = player(b); this.player.become(this.player.icon, from); this.player.stop(); this.g = g; this.swap = this.player.swap;
   }
   /** The drawing at a moment, 0 to 1, as markup with names of its own. */
-  at(s) { if (s <= 0 && this.start) return this.start; if (s >= 1 || !this.swap) { const h = document.createElementNS(NS, 'g'); this.player.host = h; this.player.still(); this.player.host = this.g; return h.innerHTML; } this.swap.paint(s); return named(this.g.innerHTML); }
-  end() { cancelAnimationFrame(this.player.raf); this.svg.remove(); }
+  at(s) { if (s <= 0 && this.start) return this.start; if (s >= 1 || !this.swap) return this.player.art(); this.swap.paint(s); return named(this.g.innerHTML); }
+  end() { this.player.stop(); this.svg.remove(); }
 }

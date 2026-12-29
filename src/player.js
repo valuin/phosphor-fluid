@@ -21,6 +21,7 @@ export const CLOCK = {
 const LAPS = { draw: 2, turn: 1, flow: 1 }, LIMIT = { pop: 60, dip: 95, squash: 40, pinch: 85 }, WIND = { swing: -.3, tilt: -.16, strike: -.2, lean: -.4, slide: -.16, jab: -.2, stretch: -.16, turn: -.04 };
 
 function matrix([, m, a, b, x, y, , , , own], v) {
+  if (!v) return '';
   if (own) return own(v, { amount: a, across: b, at: [x, y] });
   const k = LIMIT[m] ? clamp(a * v, -LIMIT[m], LIMIT[m]) / 100 : 0, at = s => `translate(${x} ${y})${s}translate(${-x} ${-y})`;
   switch (m) {
@@ -55,21 +56,49 @@ export function edge([kind, x, y, , , wet], [x0, y0, x1, y1], [q, h], phase, dry
 
 export const SHAPE = 'path,line,circle,rect,polyline,polygon,ellipse', bare = s => s.replace(/<svg[^>]*>|<\/svg>|<rect width="256" height="256" fill="none"\/>/g, '');
 const dashes = (m, a, v) => { if (m === 'draw') { const w = ((v % 2) + 2) % 2, [p, q] = w < 1 ? [w, 1] : [0, w - 1]; return [a < 0 ? [1 - q, 1 - p] : [p, q]]; } const w = ((v % 1) + 1) % 1, p = a > 0 ? w : 1 - w, g = .42 * Math.sin(Math.PI * w); return [[0, clamp(p * 1.42 - .42)], [clamp(p * 1.42 - .42 + g), 1]]; };
+/** How a line is dashed at one moment of a draw or flow: pattern, offset, visibility, and how many pieces show (-1: all of it). */
+const dash = ([, m, a], v) => { if (!v) return [null, 0, '', -1]; const D = dashes(m, a, v).filter(([a, b]) => b - a > .012), [p, q] = D; return p ? [q ? [p[1] - p[0], q[0] - p[1], q[1] - q[0], 2] : [p[1] - p[0], 2, 0, 2], -p[0], '', D.length] : [null, 0, 'hidden', 0]; };
+const ink = (list, [d, off, seen]) => list.forEach(({ style }) => { style.strokeDasharray = d?.join(' ') ?? ''; style.strokeDashoffset = d ? off : ''; style.visibility = seen; });
 const LIFT = 26, PIECE = 30, SHARE = 48, KEEP = 17, SPARE = 17.5; // mask widths in icon units: ink lifted out of the fill, ink that moves, hole a line claims (wide, because a symbol in a tile is smaller and rarely sits exactly on the outline)
 let uid = 0;
-export const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+const less = globalThis.matchMedia?.('(prefers-reduced-motion: reduce)');
+export const calm = () => !!less?.matches;
+const traced = c => c[1] === 'draw' || c[1] === 'flow', PRESS = [null, 'pop', -7, 0, 128, 128];
+// Icons at work take their steps in one frame. Styles are read when an icon is asked to move and the page is written here, so starting many costs one restyle.
+const work = new Set(); let raf;
+const frame = n => { raf = 0; for (const g of [...work]) try { g.step(n); } catch (e) { g.rest(); reportError(e); } if (work.size) raf ||= requestAnimationFrame(frame); };
+/** Write an attribute only when it changes. */
+const put = (e, k, v) => { const was = e.was ??= { transform: '', opacity: 1 }; if (was[k] !== v) e.setAttribute(k, was[k] = v); };
 
 export class Glyph {
   constructor(host, icon, look = 'outline', adopt = false) { this.host = host; this.icon = icon; this.look = LOOKS[look] || 0; this.level = settled(this.look); this.held = false; if (!adopt) this.rest(); }
   rest() { this.destroy(); this.back = this.swap = this.loop = this.held = false; this.level = settled(this.look); this.still(); }
   // Where the drawing lives. A subclass may keep it somewhere other than in an <svg> of its own.
-  still() { this.host.innerHTML = this.look === 1 ? this.icon.fill : this.look ? this.icon.tone : this.icon.line; }
-  open(art) { this.host.innerHTML = `<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" style="overflow:visible">${art}</svg>`; return this.host.firstElementChild; }
-  destroy() { cancelAnimationFrame(this.raf); this.stage = null; }
+  art() { return this.look === 1 ? this.icon.fill : this.look ? this.icon.tone : this.icon.line; }
+  still() { const { host } = this, art = this.art(); if (host.drawn !== art) { host.innerHTML = host.drawn = art; return; } const svg = host.firstElementChild, all = svg?.lastElementChild; if (all?.all) { all.replaceWith(...all.children); svg.removeAttribute('style'); } }
+  open(art) { const { host } = this; host.drawn = ''; host.innerHTML = `<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" style="overflow:visible">${art}</svg>`; return host.firstElementChild; }
+  destroy() { work.delete(this); this.halt(); this.stage = null; this.playing = false; }
+  /** Leave the drawing as it is; someone else says which moment it shows. */
+  stop() { work.delete(this); this.fresh = false; }
+  halt() {
+    if (!this.slid) return; for (const e of this.slid.touched) { if (e.own === undefined) e.removeAttribute('opacity'); else e.setAttribute('opacity', e.own); e.removeAttribute('transform'); if (e.hasAttribute('pathLength')) { e.removeAttribute('pathLength'); e.removeAttribute('style'); } e.was = e.own = undefined; } this.slid = null;
+  }
 
+  /** Take the drawing apart, but only the layers this action shows: 1 the filled drawing, 2 the shade, 4 the line. */
   mount() {
-    const id = 'ag' + ++uid, { score, cut, toneOf } = this.icon, box = document.createElementNS(NS, 'svg'); box.innerHTML = bare(this.icon.under || this.icon.line); // the outline the filled art was drawn over; it only differs for other weights
-    const shapes = [...box.children], ix = shapes.map((_, i) => i), on = (layer, list = ix) => list.map(i => score.some(c => c[0]?.includes(i) && c[8] !== 3 - layer)), inFill = on(2), traced = i => score.some(c => LAPS[c[1]] && c[1] !== 'turn' && c[8] !== 1 && (!c[0] || c[0].includes(i)));
+    const id = 'ag' + ++uid, has = this.need, { score, toneOf, duo } = this.icon, on = (layer, list) => list.map(i => score.some(c => c[0]?.includes(i) && c[8] !== 3 - layer)), [filled, masks, inFill] = has & 1 ? this.ink(id, on) : ['', '', []];
+    const back = !(has & 4) ? '' : `<g data-c="k">${has & 1 ? `<g data-c="l"><use href="#${id}f" opacity=".2"/></g>` : ''}${has & 2 ? `<g data-c="t"><g data-line data-tone>${bare(this.icon.tone)}</g></g>` : ''}<g data-c="o"><g data-line data-out>${bare(this.icon.line)}</g></g></g>`;
+    const svg = this.open(`<defs>${[...'kltso'].map(k => `<clipPath id="${id}${k}"><path clip-rule="evenodd"/></clipPath>`).join('')}${masks}</defs>${back}${has & 1 ? `<g data-c="s"><g data-fill id="${id}f">${filled}</g></g>` : ''}`), all = s => [...svg.querySelectorAll(s)];
+    const strokes = [...svg.querySelector('[data-out]')?.children || []], inLine = on(1, strokes.map((_, i) => i)), wrap = (e, i) => { const g = document.createElementNS(NS, 'g'); g.dataset.ml = i; e.replaceWith(g); g.append(e); }; strokes.forEach((e, i) => { e.dataset.l = i; if (inLine[i]) wrap(e, i); });
+    let k = 0, j = 0; all('[data-tone] *').forEach(e => { if (!e.matches(SHAPE)) return; const line = !e.hasAttribute('opacity') && !e.parentElement.hasAttribute('opacity'); if (line && !duo) return e.remove(); const o = line ? duo[j++] : toneOf[k++]; if (line && o >= 0) e.dataset.l = o; if (o >= 0 && inLine[o] && (line || !this.shaded(o))) wrap(e, o); });
+    // the outline already draws the duotone's strokes
+    const part = (l, live) => live.map((m, i) => m ? all(`[data-m${l}="${i}"]`) : []), traces = score.map(c => traced(c) ? all([c[8] !== 2 && '[data-l', c[8] !== 1 && 'mask:not([id$="r"]) [data-f'].filter(Boolean).flatMap(s => c[0] ? c[0].map(i => `${s}="${i}"]`) : s + ']').join()) : []); traces.flat().forEach(e => e.setAttribute('pathLength', 1));
+    this.stage = { has, clip: [...(duo ? 'kltso' : 'klts')].map(c => [svg.querySelector(`[data-c="${c}"]`), svg.querySelector(`#${id}${c} path`), `url(#${id}${c})`]), layer: [null, all('[data-line]'), all('[data-fill]')], part: [null, part('l', inLine), part('f', inFill)], own: this.strays() && svg.querySelector('[data-tone]'), traces, outer: traces.flat().length ? all('mask').filter(m => m.querySelector('[mask]')) : [] };
+  }
+  /** The filled drawing in parts that can move, the masks they are cut with, and which parts those are. */
+  ink(id, on) {
+    const { score, cut } = this.icon, box = document.createElementNS(NS, 'svg'); box.innerHTML = bare(this.icon.under || this.icon.line); // the outline the filled art was drawn over; it only differs for other weights
+    const shapes = [...box.children], ix = shapes.map((_, i) => i), inFill = on(2, ix), trace = i => score.some(c => LAPS[c[1]] && c[1] !== 'turn' && c[8] !== 1 && (!c[0] || c[0].includes(i)));
     const look = (i, color, solid, width) => { const e = shapes[i].cloneNode(), dot = !e.hasAttribute('stroke'); e.removeAttribute('opacity'); for (const [k, v] of Object.entries({ fill: solid || dot ? color : 'none', stroke: color, 'stroke-width': dot ? width - 16 : width, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' })) e.setAttribute(k, v); e.dataset.f = i; return e.outerHTML; };
     const area = 'x="-256" y="-256" width="768" height="768"', white = `<rect ${area} fill="#fff"/>`; let masks = ''; const mask = (k, s) => { masks += `<mask id="${id}${k}" maskUnits="userSpaceOnUse" ${area}>${s}</mask>`; return `mask="url(#${id}${k})"`; };
     // Filled art: what stays, welded ink that moves (lifted out with masks), then loops that move exactly.
@@ -77,19 +106,12 @@ export class Glyph {
     const way = i => JSON.stringify(score.filter(c => c[8] !== 1 && (!c[0] || c[0].includes(i))).map(c => c.slice(1))), ways = ix.map(way), inked = ix.filter(i => !'-b'.includes(cut.look[i]));
     const still = inked.filter(i => !inFill[i]), sheet = (list, color, width, full = true) => list.map(i => look(i, color, full && solid(i), width)).join('');
     if (welded.length) fill = `<g ${mask('r', white + sheet(welded, '#000', LIFT) + sheet(still, '#fff', KEEP) + (cut.open ? `<path d="${cut.open}" fill="none" stroke="#000" stroke-width="17.5" stroke-linejoin="round"/>` + sheet(still, '#fff', KEEP, false) : ''))}>${art}</g>` + welded.map(i => { const near = inked.filter(j => ways[j] !== ways[i]); return `<g data-mf="${i}"><g ${mask('p' + i, sheet([i], '#fff', PIECE) + (near.length ? sheet(near, '#000', SPARE, cut.look[i] !== 'e') + (cut.look[i] === 'h' ? look(i, '#fff', true, 0) + sheet(near, '#000', SPARE - .5, false) + look(i, '#fff', false, 17) : look(i, '#fff', solid(i) || cut.look[i] === 'f', 17)) : ''))}>${art}</g></g>`; }).join('');
-    const loop = ([d, i, depth, shared], k) => { const hole = depth % 2, w = 16.5 / (sx || 1), near = shared ? cut.own.filter(o => o[0] === d && ways[o[1]] !== ways[i]).map(o => o[1]) : []; let s = `<path d="${d}"${hole ? ' fill="#000"' : ''}/>`; if (cut.badge) s = `<g transform="scale(${1 / sx} ${1 / sy})translate(${-tx} ${-ty})">${s}</g>`; if (shared || traced(i)) s = `<g ${mask('l' + k, look(i, '#fff', !hole, near.length && sx ? w * 2.2 : SHARE) + (near.length ? near.map(j => look(j, '#000', false, sx ? w * 1.1 : w)).join('') + look(i, '#fff', false, w) : ''))}>${s}</g>`; s = `<g data-mf="${i}">${s}</g>`; return cut.badge ? `<g transform="translate(${tx} ${ty})scale(${sx} ${sy})">${s}</g>` : s; };
+    const loop = ([d, i, depth, shared], k) => { const hole = depth % 2, w = 16.5 / (sx || 1), near = shared ? cut.own.filter(o => o[0] === d && ways[o[1]] !== ways[i]).map(o => o[1]) : []; let s = `<path d="${d}"${hole ? ' fill="#000"' : ''}/>`; if (cut.badge) s = `<g transform="scale(${1 / sx} ${1 / sy})translate(${-tx} ${-ty})">${s}</g>`; if (shared || trace(i)) s = `<g ${mask('l' + k, look(i, '#fff', !hole, near.length && sx ? w * 2.2 : SHARE) + (near.length ? near.map(j => look(j, '#000', false, sx ? w * 1.1 : w)).join('') + look(i, '#fff', false, w) : ''))}>${s}</g>`; s = `<g data-mf="${i}">${s}</g>`; return cut.badge ? `<g transform="translate(${tx} ${ty})scale(${sx} ${sy})">${s}</g>` : s; };
     const own = (cut.own || []).map((o, k) => [o[2], loop(o, k)]), at = d => own.filter(o => o[0] === d).map(o => o[1]).join('');
     for (let d = 0, deep = Math.max(-1, ...own.map(o => o[0])); d <= deep; d++) { const s = at(d); if (s) fill = d % 2 ? `<g ${mask('h' + d, white + s)}>${fill}</g>` : fill + s; } // even depths are ink, odd depths cut everything under them
     if (cut.gap) fill = `<g ${mask('g', white + cut.gap.map(([i]) => `<g data-mf="${i}">${look(i, '#000', false, 16)}</g>`).join(''))}>${fill}${cut.gap.map(([i, j]) => `<g data-mf="${j}"><g ${mask('b' + i, look(j, '#fff', true, 16))}>${look(i, this.icon.ink || 'currentColor', false, 24)}</g></g>`).join('')}</g>`; // a gap in a solid part: fill it in, cut it where the part is now
     fill = fill.replace(/<g mask="[^"]*">/g, '$&<path d="M-9,-9H265V265H-9Z" fill-opacity="0"/>'); // Firefox also cuts masked ink to its own box and thins the outer edge; a clear, larger box keeps it whole
-    const svg = this.open(`<defs>${[...'kltso'].map(k => `<clipPath id="${id}${k}"><path clip-rule="evenodd"/></clipPath>`).join('')}${masks}</defs><g data-c="k"><g data-c="l"><use href="#${id}f" opacity=".2"/></g><g data-c="t"><g data-line data-tone>${bare(this.icon.tone)}</g></g><g data-c="o"><g data-line data-out>${bare(this.icon.line)}</g></g></g><g data-c="s"><g data-fill id="${id}f">${fill}</g></g>`);
-    const all = s => [...svg.querySelectorAll(s)], wrap = (e, i) => { const g = document.createElementNS(NS, 'g'); g.dataset.ml = i; e.replaceWith(g); g.append(e); };
-    const strokes = [...svg.querySelector('[data-out]').children], il = strokes.map((_, i) => i), inLine = on(1, il); strokes.forEach((e, i) => { e.dataset.l = i; if (inLine[i]) wrap(e, i); });
-    let k = 0, j = 0; const { duo } = this.icon; all('[data-tone] *').forEach(e => { if (!e.matches(SHAPE)) return; const line = !e.hasAttribute('opacity') && !e.parentElement.hasAttribute('opacity'); if (line && !duo) return e.remove(); const o = line ? duo[j++] : toneOf[k++]; if (line && o >= 0) e.dataset.l = o; if (o >= 0 && inLine[o] && (line || !score.some(c => c[1] === 'turn' && c[2] % 360 && c[0]?.includes(o)))) wrap(e, o); }); // after half a turn a line looks as before, its shade may not
-    // the outline already draws the duotone's strokes
-    const part = (l, live) => live.map((m, i) => m ? all(`[data-m${l}="${i}"]`) : []);
-    const traces = score.map(([g, m, , , , , , , layer]) => m === 'draw' || m === 'flow' ? (g || (il.length > ix.length ? il : ix)).flatMap(i => [layer !== 2 && `[data-l="${i}"]`, layer !== 1 && `mask:not([id$="r"]) [data-f="${i}"]`].filter(Boolean).flatMap(all)) : []); traces.flat().forEach(e => e.setAttribute('pathLength', 1));
-    this.stage = { clip: [...(duo ? 'kltso' : 'klts')].map(c => [svg.querySelector(`[data-c="${c}"]`), svg.querySelector(`#${id}${c} path`), `url(#${id}${c})`]), layer: [null, all('[data-line]'), all('[data-fill]')], part: [null, part('l', inLine), part('f', inFill)], own: duo?.includes(-1) && !score.some(c => !c[0] && c[8] !== 2) && svg.querySelector('[data-tone]'), traces };
+    return [fill, masks, inFill];
   }
 
   character() { const s = getComputedStyle(this.host), n = (k, v) => { const x = parseFloat(s.getPropertyValue(k)); return Number.isFinite(x) ? x : v; }; return { ms: MS / clamp(n('--fluid-tempo', 1), .25, 4), force: clamp(n('--fluid-force', 1), 0, 2), bounce: clamp(n('--fluid-bounce', .5)) }; }
@@ -105,30 +127,56 @@ export class Glyph {
   }
   begin(mode) {
     const n = this.icon.score.length + 1, h = .05; let now = Array.from({ length: n }, () => [0, 0]), drift = settled(0);
-    if (this.stage && this.c) { const a = this.values(this.t), b = this.values(this.t + h); now = a.map((v, i) => { const lap = LAPS[this.icon.score[i]?.[1]]; return [lap ? v - lap * Math.round(v / lap) : v, (b[i] - v) * 1000 / h]; }); const p = this.levelAt(this.t), q = this.levelAt(this.t + h); drift = q.map((band, k) => band.map((v, i) => (v - p[k][i]) * 1000 / h)); }
+    if (this.playing) { const a = this.values(this.t), b = this.values(this.t + h); now = a.map((v, i) => { const lap = LAPS[this.icon.score[i]?.[1]]; return [lap ? v - lap * Math.round(v / lap) : v, (b[i] - v) * 1000 / h]; }); const p = this.levelAt(this.t), q = this.levelAt(this.t + h); drift = q.map((band, k) => band.map((v, i) => (v - p[k][i]) * 1000 / h)); }
     this.mode = mode; this.loop = this.wait; const now3 = this.level.map(v => shows(v) ? v : OFF), [lip, duo, solid] = now3, { look } = this, through = this.icon.pour?.[6], off = ([q, h]) => through ? [h, h] : [q, q];
     if (look === .5 && whole(solid)) now3[1] = ON; // already there, under the solid
     this.from = now3; this.to = look === 1 ? [ON, duo, ON] : [off(lip), look ? ON : off(duo), off(solid)]; this.drift = drift; this.led = +(shows(lip) || look === 1); this.moving = '' + this.from !== '' + this.to;
-    this.back = mode === 'play' && look < (shows(solid) || shows(lip) ? 1 : shows(duo) ? .5 : 0); this.c = this.character(); if (!this.stage) this.mount();
+    this.back = mode === 'play' && look < (shows(solid) || shows(lip) ? 1 : shows(duo) ? .5 : 0); this.c = this.character(); this.playing = this.fresh = true;
+    const any = i => shows(this.from[i]) || shows(this.to[i]) || drift[i].some(Boolean); this.steady = !this.moving && !drift.flat().some(Boolean); this.need = (any(0) || any(2)) | any(1) << 1 | !(this.steady && look === 1) << 2;
     if (mode === 'play' && (this.back || this.soft)) { this.c.force *= this.back ? .5 : .7; this.c.ms *= this.back ? .75 : .8; } // leaving a look and passing over are quieter than choosing
     this.left = Array.from({ length: n }, () => [0, 0]); const start = this.values(0), next = this.values(h); this.left = now.map(([x, v], i) => [x - start[i], v - (next[i] - start[i]) * 1000 / h]); this.t = 0;
   }
+  /** Where everything in one layer stands: the whole and how much of it shows, then the same for each part. */
+  pose(V, l, n) {
+    let all = matrix(PRESS, V[V.length - 1]), fade = 1; const T = Array(n).fill(''), F = Array(n).fill(1);
+    this.icon.score.forEach((c, i) => { if (c[8] === 3 - l || traced(c)) return; if (c[1] === 'blink') { const f = 1 - clamp(c[2] * V[i] / 100); c[0] ? c[0].forEach(p => { F[p] *= f; }) : fade *= f; return; } const x = matrix(c, V[i]); c[0] ? c[0].forEach(p => { T[p] += x; }) : all += x; });
+    return [all, fade, T, F];
+  }
   paint(t, clock = t) {
+    if (!this.stage || this.need & ~this.stage.has) this.mount(); this.halt();
     const S = this.stage, V = this.values(t), [lip, duo, solid] = this.level = this.levelAt(t), ph = clock / 130, over = whole(solid), bands = [solid, lip, duo, solid, duo]; this.t = t;
     // Clip only while a wave is crossing: Firefox places rectangles differently under a clip, and it costs time everywhere.
-    S.clip.forEach(([g, path, url], i) => { const band = bands[i], dry = !(i % 4), on = dry ? !whole(band) : shows(band), // the outline gives way to the solid, and to a duotone with a line of its own
-      part = on && (dry ? shows(band) : !whole(band)); g.style.display = on ? '' : 'none'; if (part) path.setAttribute('d', edge(this.icon.pour || UP, this.icon.box, band, ph + (i !== 1), dry)); part ? g.setAttribute('clip-path', url) : g.removeAttribute('clip-path'); });
-   
-    const press = matrix([0, 'pop', -7, 0, 128, 128], V[V.length - 1]);
+    S.clip.forEach(([g, path, url], i) => { if (!g) return; const band = bands[i], dry = !(i % 4), on = dry ? !whole(band) : shows(band), // the outline gives way to the solid, and to a duotone with a line of its own
+      part = on && (dry ? shows(band) : !whole(band)); if (g.on !== on) g.style.display = (g.on = on) ? '' : 'none'; if (part) path.setAttribute('d', edge(this.icon.pour || UP, this.icon.box, band, ph + (i !== 1), dry)); if (!g.cut !== !part) (g.cut = part) ? g.setAttribute('clip-path', url) : g.removeAttribute('clip-path'); });
     for (const l of [1, 2]) {
       if (l === 2 ? !shows(solid) && !shows(lip) : over) continue;
-      let all = press, fade = 1; const T = S.part[l].map(() => ''), F = S.part[l].map(() => 1);
-      this.icon.score.forEach((c, i) => { if (c[8] === 3 - l || c[1] === 'draw' || c[1] === 'flow') return; if (c[1] === 'blink') { const f = 1 - clamp(c[2] * V[i] / 100); c[0] ? c[0].forEach(p => { F[p] *= f; }) : fade *= f; return; } const x = matrix(c, V[i]); c[0] ? c[0].forEach(p => { T[p] += x; }) : all += x; });
-      S.layer[l].forEach(g => { g.setAttribute('transform', all); g.setAttribute('opacity', fade); });
-      if (l === 1 && S.own) { this.icon.score.forEach((c, i) => { if (c[0] || c[8] !== 2 || c[1] === 'draw' || c[1] === 'flow') return; if (c[1] === 'blink') fade *= 1 - clamp(c[2] * V[i] / 100); else all += matrix(c, V[i]); }); S.own.setAttribute('transform', all); S.own.setAttribute('opacity', fade); } // a duotone with a stroke the outline does not have, and no word on the whole outline: it goes the way the filled drawing goes
-      S.part[l].forEach((g, i) => g.forEach(e => { e.setAttribute('transform', T[i]); e.setAttribute('opacity', F[i]); }));
+      let [all, fade, T, F] = this.pose(V, l, S.part[l].length); S.layer[l].forEach(g => { put(g, 'transform', all); put(g, 'opacity', fade); });
+      if (l === 1 && S.own) { this.icon.score.forEach((c, i) => { if (c[0] || c[8] !== 2 || traced(c)) return; if (c[1] === 'blink') fade *= 1 - clamp(c[2] * V[i] / 100); else all += matrix(c, V[i]); }); put(S.own, 'transform', all); put(S.own, 'opacity', fade); } // a duotone with a stroke the outline does not have, and no word on the whole outline: it goes the way the filled drawing goes
+      S.part[l].forEach((g, i) => g.forEach(e => { put(e, 'transform', T[i]); put(e, 'opacity', F[i]); }));
     }
-    S.traces.forEach((list, i) => { if (!list.length) return; const v = V[i], whole = !v, D = dashes(this.icon.score[i][1], this.icon.score[i][2], v).filter(([a, b]) => b - a > .012); const off = D[0]?.[0] || 0, s = D.map(([a, b], k) => `${b - a} ${D[k + 1] ? D[k + 1][0] - b : 2}`).join(' '); list.forEach(e => { e.style.strokeDasharray = whole ? '' : s; e.style.strokeDashoffset = whole ? '' : -off; e.style.visibility = whole || D.length ? '' : 'hidden'; }); });
+    S.traces.forEach((list, i) => { if (list.length) ink(list, dash(this.icon.score[i], V[i])); });
+    S.outer.forEach(m => m.setAttribute('x', (S.odd = !S.odd) ? -257 : -256)); // Chrome does not redraw a mask when a line in a mask inside it changes, so the outer one has to change too
+  }
+  /** A duotone with a stroke the outline does not have, and no word on the whole outline. */
+  strays() { return this.icon.duo?.includes(-1) && !this.icon.score.some(c => !c[0] && c[8] !== 2); }
+  /** After half a turn a line looks as before, its shade may not. */
+  shaded(o) { return this.icon.score.some(c => c[1] === 'turn' && c[2] % 360 && c[0]?.includes(o)); }
+
+  /** While the look stays as it is, the drawing at rest can do the whole action: nothing is taken apart and nothing has to be put together again. */
+  glide() {
+    const { icon, look } = this, l = look === 1 ? 2 : 1; this.halt(); if (!this.steady || look === .5 && this.strays() || l === 2 && icon.score.some(c => c[8] !== 1 && (c[0] || traced(c)))) return;
+    this.stage = null; this.still(); const { all, parts, lines } = this.cast(l); if (!parts.flat().some(e => e.hasAttribute('transform'))) this.slid = { l, all, parts, lines, touched: new Set() };
+  }
+  slide(t) {
+    const { l, all, parts, lines, touched } = this.slid, V = this.values(t), [T, F, P, Q] = this.pose(V, l, parts.length); this.t = t;
+    const set = (e, x, f) => { if (!touched.has(e)) { touched.add(e); if (e.hasAttribute('opacity')) e.own = +e.getAttribute('opacity'); } put(e, 'transform', x); put(e, 'opacity', f * (e.own ?? 1)); };
+    set(all, T, F); parts.forEach((p, i) => { if (P[i] || Q[i] !== 1 || p[0]?.was) p.forEach(e => set(e, P[i], Q[i])); });
+    this.icon.score.forEach((c, i) => { if (traced(c) && c[8] !== 3 - l) (c[0] || lines.keys()).forEach(k => { if (!lines[k]) return; for (const e of lines[k]) if (!touched.has(e) || !e.hasAttribute('pathLength')) { touched.add(e); e.setAttribute('pathLength', 1); } ink(lines[k], dash(c, V[i])); }); });
+  }
+  /** The whole and the parts of the drawing at rest. */
+  cast(l) {
+    const svg = this.host.firstElementChild; let all = svg.lastElementChild; if (!all.all) { all = document.createElementNS(NS, 'g'); all.all = true; all.append(...svg.children); svg.append(all); svg.setAttribute('style', 'overflow:visible'); }
+    const lines = l === 2 || this.look ? [] : [...all.children].filter(e => !e.matches('rect[width="256"]')).map(e => [e]); return { all, lines, parts: lines };
   }
 
   /** Perform the action. Pass a look ('outline' | 'duotone' | 'fill') to change into it on the way. soft: smaller and quicker, for a pointer passing by. */
@@ -140,13 +188,20 @@ export class Glyph {
   /** Finger left without choosing: relax. */
   drop() { if (this.held) { this.held = false; this.run('drop'); } }
   run(mode) {
-    if (this.swap) return mode === 'play' && this.swap.look !== this.look && this.become(this.icon); cancelAnimationFrame(this.raf); if (calm()) return this.rest();
-    if (mode === 'play') this.held = false; this.begin(mode); const s = performance.now(), end = mode === 'play' ? this.c.ms : Math.max(500, this.moving ? this.c.ms : 0);
-    const tick = n => { const t = Math.max(0, n - s); this.paint(t, n); if (t < end) this.raf = requestAnimationFrame(tick); else if (this.loop) this.run(this.wait ? 'play' : 'drop'); else if (mode !== 'hold') this.rest(); }; this.paint(0, s); this.raf = requestAnimationFrame(tick);
+    if (this.swap) return mode === 'play' && this.swap.look !== this.look && this.become(this.icon); if (calm()) return this.rest();
+    if (mode === 'play') this.held = false; this.begin(mode); this.go(mode === 'play' ? this.c.ms : Math.max(500, this.moving ? this.c.ms : 0));
   }
+  go(ms) { this.start = performance.now(); this.end = ms; work.add(this); raf ||= requestAnimationFrame(frame); }
+  step(n) {
+    const t = Math.max(0, n - this.start); if (this.swap) { if (t < this.end) return this.swap.paint(t / this.end); this.rest(); return this.wait && this.run('play'); }
+    if (this.fresh && !(this.fresh = false)) this.glide();
+    this.slid ? this.slide(t) : this.paint(t, n); if (t >= this.end) this.settle();
+  }
+  settle() { if (this.loop) this.run(this.wait ? 'play' : 'drop'); else if (this.mode === 'hold') work.delete(this); else this.rest(); }
   /** Another icon takes this place. from: the player that held it, at rest or in the middle of anything. */
   become(icon, from = this) {
+    if (from.playing && !from.swap && !from.stage) from.paint(from.t); // hand over a drawing taken apart
     const was = shown(from); this.icon = icon; this.rest(); if (calm() || !this.host.getClientRects().length) return;
-    this.c = this.character(); const swap = this.swap = new Swap(this, was), s0 = performance.now(), ms = this.c.ms * LENGTH, tick = t => { const s = (t - s0) / ms; if (s >= 1) return this.rest(), this.wait && this.run('play'); swap.paint(Math.max(0, s)); this.raf = requestAnimationFrame(tick); }; tick(s0);
+    this.c = this.character(); this.swap = new Swap(this, was); this.swap.paint(0); this.go(this.c.ms * LENGTH);
   }
 }
