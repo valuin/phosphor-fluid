@@ -2,7 +2,7 @@
 import { memo, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { glyphOf } from 'phosphor-fluid/dist/lib/listen.js';
 import { ArrowRightIcon, ArrowsLeftRightIcon, PauseIcon, PlayIcon, PlusIcon, ShuffleIcon, XIcon } from 'phosphor-fluid';
-import { Between, Filling } from './between.js'; import { BY_NAME, ICONS, PAIRS, partner } from './icons.js'; import { Scenes } from './scenes.jsx'; import { Button, Copy, FILLS, One, OneOf, Picker, Range, Seg, Slider, TAP, Toggle, WEIGHTS } from './ui.jsx';
+import { Between, Filling } from './between.js'; import { BY_NAME, ICONS, PAIRS, partner } from './icons.js'; import { Scenes } from './scenes.jsx'; import { Button, Copy, FILLS, One, OneOf, Picker, Playback, Range, Seg, Slider, TAP, Toggle, WEIGHTS } from './ui.jsx';
 const MOST = 6, SINGLES = ['heart', 'star', 'bookmark-simple', 'bell', 'house', 'thumbs-up', 'push-pin', 'flag', 'lightbulb', 'fire', 'moon', 'camera', 'envelope-simple', 'shopping-cart', 'user', 'lock'];
 export const START = { swap: ['play', 'pause'], fill: ['heart'] };
 /** The two changes: how many legs a list has, how long a leg takes, and which moments the strip holds. A filling icon has two legs, in and out. */
@@ -15,12 +15,12 @@ const Shot = memo(({ size, shots }) => <svg ref={e => { shots.add(e); return () 
 function Scrub({ move, ms, label, onChange }) { const [u, set] = useState(0); useLayoutEffect(() => { move.current = set; }, [move]); return <><Range label={label} min={0} max={1} step={.005} largeStep={.1} value={u} onValueChange={onChange} /><output>{(u * ms / 1000).toFixed(2)} s</output></>; }
 
 /** open(list, weight) puts another choice in the address. */
-export function Sandbox({ list, open, fill, weight, color }) {
+export function Sandbox({ list, open, fill, weight, color, rate, onRate }) {
   const way = fill ? FILL : SWAP, FRAMES = way.frames;
   const [leg, setLeg] = useState(0), [begun, setBegun] = useState(false), [auto, setAuto] = useState(() => !matchMedia('(prefers-reduced-motion: reduce)').matches), [own, setOwn] = useState(() => list.join() === START[fill ? 'fill' : 'swap'].join()), [tempo, setTempo] = useState(1), [bounce, setBounce] = useState(.5), [frames, setFrames] = useState([]), [mark, setMark] = useState(-1), [pair, setPair] = useState(0);
   const slots = useRef([]), shots = useRef(null), scrub = useRef(null), turn = useRef(null), scenes = useRef(null), mine = useRef(null), n = list.length, legs = way.legs(n), ms = way.ms(leg) / tempo; shots.current ??= new Set();
   // One clock for the picture, the slider and the pointer that presses the samples. leg: which change; u: how far it is, 0 to 1; wait: rest before the next; held: a visitor is at the samples, so nothing starts by itself.
-  const clock = useRef({ leg: 0, u: 0, wait: 1300, held: false }).current, now = useRef(null); now.current = { n, legs, tempo, auto, weight, bounce };
+  const clock = useRef({ leg: 0, u: 0, wait: 1300, held: false }).current, now = useRef(null); now.current = { n, legs, tempo: tempo * rate, auto, weight, bounce };
   const paint = () => { if (!turn.current) return; const html = turn.current.at(clock.u); shots.current.forEach(s => { s.innerHTML = html; }); scrub.current(clock.u); setBegun(clock.u > 0); };
   const make = (leg, from) => { const { n, weight, bounce } = now.current, A = slots.current[way.icon(leg)], B = slots.current[(leg + 1) % n]; return fill ? A && new Filling(glyphOf(A).d, { motion: { bounce } }, leg % 2 === 1) : A && B && new Between(from || A, B, weight, { bounce }); };
   const load = from => { const was = turn.current; turn.current = make(clock.leg %= now.current.legs, from); was?.end(); setLeg(clock.leg); paint(); };
@@ -47,13 +47,14 @@ export function Sandbox({ list, open, fill, weight, color }) {
       <div className="path-tools"><Seg label="Icons in the samples" value={own} onChange={v => { setOwn(v); if (!v) show(mine.current || list); }} options={[[true, 'Suggested icons'], [false, 'My icons']]} />{!fill && <Button className="button" onClick={() => choose([...list].reverse())}><ArrowsLeftRightIcon size={16} />Reverse</Button>}<Button className="button" onClick={surprise}><ShuffleIcon size={16} />Surprise me</Button></div>
     </div>
     <div className="bench">
-      <Scenes ref={scenes} fill={fill} own={own} list={list} weight={weight} motion={tempo !== 1 || bounce !== .5 ? { tempo, bounce } : undefined} color={color} follow={follow} onHold={onHold} />
+      <Scenes ref={scenes} fill={fill} own={own} list={list} weight={weight} motion={tempo * rate !== 1 || bounce !== .5 ? { tempo: tempo * rate, bounce } : undefined} color={color} follow={follow} onHold={onHold} />
       <div className="right">
         <section className="close-up"><h3>Close up</h3>
           <Button className="stage" onClick={go} aria-label={fill ? `${full ? 'Empty' : 'Fill'} ${list[here]}` : `Turn into ${list[next]}`} style={color ? { color } : undefined}>
             <Shot size={136} shots={shots.current} />
             <small>{fill ? `${TAP} to ${full ? 'empty' : 'fill'}` : `${TAP} for ${list[next]}`}</small></Button>
           <div className="transport"><Button className="icon-button solid" aria-label={auto ? 'Pause' : 'Play'} onClick={auto ? stop : start}>{auto ? <PauseIcon size={18} weight="fill" /> : <PlayIcon size={18} weight="fill" />}</Button><Scrub move={scrub} ms={ms} label={fill ? `Moment of ${list[here]} ${leg % 2 ? 'emptying' : 'filling'}` : `Moment between ${list[leg % n]} and ${list[(leg + 1) % n]}`} onChange={u => { setMark(-1); hold(clock.leg, u); }} /></div>
+          <div className="transport"><Playback rate={rate} onRate={r => { onRate(r); if (!auto) start(); }} /></div>
           <ol className="strip" aria-label={`${fill ? `${list[a]} filling` : `${list[a]} to ${list[b]}`}, moment by moment`}>{frames.map((f, i) => <li key={i}><Toggle aria-label={`${Math.round(FRAMES[i] * 100)}%`} pressed={mark === i} onPressedChange={() => { hold(fill ? 2 * a : a, FRAMES[i]); setMark(i); }}><svg viewBox="0 0 256 256" fill="currentColor" style={color ? { color } : undefined} dangerouslySetInnerHTML={{ __html: f }} /></Toggle></li>)}</ol></section>
         {!fill && <section><h3>Weight</h3><OneOf className="states" label="Weight" value={weight} onChange={w => open(list, w)}>{WEIGHTS.map(([v, text]) => <One key={v} value={v}><Here size={24} weight={v} trigger={false} /><span>{text}</span></One>)}</OneOf></section>}
         <section><h3>Feel</h3><Slider label="Speed" min={.25} max={2.5} step={.05} value={tempo} show={v => v + '×'} reset={() => setTempo(1)} onChange={setTempo} /><Slider label="Bounce" min={0} max={1} step={.05} value={bounce} show={v => Math.round(v * 100) + '%'} reset={() => setBounce(.5)} onChange={setBounce} /></section>

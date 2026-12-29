@@ -22,6 +22,8 @@ export const OneOf = ({ label, ...rest }) => <TabRow role="radiogroup" aria-labe
 export const One = props => <Tab render={(p, { active }) => <button {...p} role="radio" aria-checked={active} aria-selected={undefined} />} {...props} />;
 /** One of a few words, side by side. options: [value, text, icon]; a value may be anything. */
 export const Seg = ({ label, options, value, onChange, className = '' }) => <OneOf label={label} className={'seg ' + className} value={String(value)} onChange={v => onChange(options.find(o => String(o[0]) === v)[0])}>{options.map(([v, text, icon]) => <One key={String(v)} value={String(v)} aria-label={text}>{icon}<span>{text}</span></One>)}</OneOf>;
+/** How fast the picture plays here, for a closer look. The icon itself stays as it is. */
+export const Playback = ({ rate, onRate }) => <Seg label="Playback speed" className="rates" value={rate} onChange={onRate} options={[.25, .5, 1, 1.25].map(r => [r, r + '×'])} />;
 export const WeightSeg = ({ value, onChange }) => <Seg label="Weight" className="weights" value={value} onChange={onChange} options={[...WEIGHTS.map(([w, text]) => [w, text, <HeartIcon key="i" size={18} weight={w} trigger="hover" />]), [BOTH, 'Regular to filled', <Half key="i" />]]} />;
 export const Chips = ({ label, options, value, onChange }) => <ToggleGroup multiple className="chips" aria-label={label} value={value} onValueChange={onChange}>{options.map(([v, text]) => <Toggle key={v} value={v}>{text}</Toggle>)}</ToggleGroup>;
 
