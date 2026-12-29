@@ -80,7 +80,7 @@ Run `npm run build`, then the checks for the part you changed:
 | You changed | Run | It passes when |
 | --- | --- | --- |
 | a score | `npm run check -- <scores file>` | it ends with `0 remarks` |
-| | `node tools/scan.mjs '' <scores file>` | all four lines say `0 of` |
+| | `node tools/scan.mjs '' <scores file>` | every line says `0 of` |
 | `src/player.js` or `src/compile/` | `node tools/moves-check.mjs` | each weight says `still: none` and `wrong end 0` |
 | | `node tools/interrupt-check.mjs` | it says `over 2%: 0` |
 | | `node tools/duotone-check.mjs` | it says `over 4%: 0` |
@@ -90,7 +90,7 @@ Run `npm run build`, then the checks for the part you changed:
 | | `node tools/sdk-check.mjs chromium` | it says `0 failed` |
 | `src/listen.js` or `src/element.js` | `node tools/build.mjs && node tools/bindings-check.mjs` | no line says `FAIL`; it needs all three engines, see below |
 
-There are no automatic checks for `site/`, so try your change in `dist/site.html`.
+GitHub runs the two checks for scores on every push and pull request. There are no automatic checks for `site/`, so try your change in `dist/site.html`.
 
 Browsers differ in how they draw, so a change to the player or the React package is worth testing in Safari's and Firefox's engines too. `npm run setup -- webkit firefox` installs them, and `node tools/sdk-check.mjs` without `chromium` then tests all three.
 

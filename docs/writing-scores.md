@@ -20,11 +20,11 @@ A clause is `[line|fill] <parts> <move> [amount] [@pivot] [from-to]`.
 | slide | dx,dy | moves, holds, returns |
 | jab | dx,dy | winds up, darts, returns |
 | shake | dx,dy | rattles |
-| stretch | dx,dy | grows along that direction |
+| stretch | dx,dy | grows along that direction; [thickens lines](#lines-keep-their-weight) |
 | pop | percent | swells (negative shrinks) |
-| dip | percent | flattens vertically toward the pivot (negative grows taller) |
+| dip | percent | flattens vertically toward the pivot (negative grows taller and [thickens lines](#lines-keep-their-weight)) |
 | squash | percent | lands; weight goes down |
-| pinch | percent | narrows sideways (negative widens) |
+| pinch | percent | narrows sideways (negative widens and [thickens lines](#lines-keep-their-weight)) |
 | blink | percent | dims |
 | draw | none, or -1 | the line erases, then redraws from the dot (-1: from the far end) |
 | flow | 1 or -1 | a gap travels along the line, away from the dot (1) or toward it (-1): current, wind, water, data |
@@ -51,7 +51,15 @@ Parts left detached or tipped; letters or digits bumping into the page around th
 
 - **Under 18 pixels** the eye sees nothing: the icon feels dead beside its neighbours. Common causes: only a small cut-out inside a solid shape moves, or one dot. Let the body answer the small part (a page lifts a little as its letters act), or give the part more travel. Do not add a generic wiggle.
 - **Over 150 pixels** it lurches when the pointer merely passes: whole-icon turns, big jumps. Smaller, or turn one part.
-- Both limits hold in outline and in filled. Exceptions need a reason in the notes: `dot`, `minus`, warnings and logos may stay under; `fan`, `windmill`, `recycle` may turn.
+- Both limits hold in outline and in filled. Exceptions need a reason and a place in `KNOWN` in `tools/scan.mjs`: `dot` and the weakest signals may stay under; `fan`, `windmill`, `recycle` may turn.
+
+## Lines keep their weight
+
+Stretching a part one way also stretches its lines. `dip`, `pinch` and `stretch` thicken every line that lies across the stretch: `dip -72` on a folder's tab made its top line 1.7 times as thick, and the tab read as a black wedge.
+
+- **To make a part arrive, open or react**, use `slide`, `jab`, `tilt`, `draw` or `pop`. `pop` grows every way at once, so the drawing stays in proportion.
+- **To show weight or a landing**, flatten the whole icon a little: `all dip 15` or `squash 5` to `9`.
+- The scan fails when a line of the outline gets more than 1.25 times as thick. The icons it lets through are named in `KNOWN` in `tools/scan.mjs`, such as the rocket, whose flame is meant to swell.
 
 ## The way the fill travels
 

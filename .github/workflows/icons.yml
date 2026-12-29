@@ -1,0 +1,27 @@
+# Plays all the icons and judges each movement: the two checks for scores in CONTRIBUTING.md.
+name: icons
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: icons-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - uses: oven-sh/setup-bun@v2
+      - run: npm run setup
+      - name: Every icon moves, stays in its frame and ends on the official drawing
+        run: npm run check
+      - name: Every movement can be seen at 24 px, and lines keep their weight
+        if: success() || failure()
+        run: node tools/scan.mjs

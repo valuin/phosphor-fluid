@@ -1,7 +1,14 @@
 // node tools/scan.mjs [out.json | ''] [scores.txt] : plays every icon the way a pointer passing by does, at 24 px, in outline and filled, and measures
 // peak = most pixels that differ from rest (of 576; below 18 the eye misses it), seen = share of the time more than 6 pixels differ, start = when that begins, spill = ink outside the icon's box, faint = least ink on the way.
+// thick = how many times thicker than drawn a line of the outline gets, over at least 24 units of its length. Growing evenly (pop) doesn't count; stretching one way (dip, pinch, stretch, squash) does. Exit 1 if an icon breaks a limit and isn't in KNOWN.
 import { writeFileSync } from 'node:fs'; import { pooled, player } from './browser.mjs'; import { compileAll } from './compile.mjs'; import { load, split } from './scores.mjs';
 const [out, file] = process.argv.slice(2), all = load(file ? [file] : []), names = Object.keys(all).filter(n => !n.includes('@')), N = 16;
+// Looked at and kept. A new icon belongs here only for a reason: a wheel that turns, a drawing of one dot, a flame or a mouth that is meant to swell.
+const KNOWN = {
+  small: 'markdown-logo exclamation-mark cell-signal-high cell-signal-low cell-signal-medium cell-signal-none dot dots-three dots-three-vertical wifi-low wifi-none prescription lighthouse waveform-slash dot-outline network tree-view',
+  large: 'recycle windmill pinwheel hourglass hourglass-simple fan yin-yang',
+  thick: 'rocket smiley equalizer piano-keys cake mask-happy mask-sad suitcase-rolling tilde backpack envelope-open bowl-food',
+};
 const rows = await pooled(names, async (page, part) => {
   const { icons } = await compileAll(page, split(all, new Set(part))); await page.setContent('<p>'); await page.addScriptTag({ content: player() + ';window.Glyph=Glyph' });
   return page.evaluate(async ([icons, N]) => { const S = 40, P = 8, names = Object.keys(icons), res = [];
@@ -12,6 +19,13 @@ const rows = await pooled(names, async (page, part) => {
       set.forEach((n, r) => ['outline', 'filled'].forEach((look, l) => { const y0 = (r * 2 + l) * S, v = (k, x, y) => px[((y0 + y) * W + k * S + x) * 4 + 3] / 255; let ink = 0; for (let y = 0; y < S; y++) for (let x = 0; x < S; x++) ink += v(0, x, y); let peak = 0, seen = 0, start = 1, spill = 0, faint = 1;
         for (let k = 1; k <= N; k++) { let d = 0, o = 0, s = 0; for (let y = 0; y < S; y++) for (let x = 0; x < S; x++) { const a = v(k, x, y); d += Math.abs(a - v(0, x, y)); s += a; if (x < P || y < P || x >= P + 24 || y >= P + 24) o += a; } if (d > 6) { seen += 1 / N; start = Math.min(start, k / (N + 1)); } peak = Math.max(peak, d); spill = Math.max(spill, o / ink); faint = Math.min(faint, s / ink); }
         res.push([n, look, ...[peak, seen, start, spill, faint].map(v => +v.toFixed(3))]); })); }
-    return res; }, [icons, N]); });
-if (out) writeFileSync(out, JSON.stringify(rows)); const say = (t, f) => { for (const l of ['outline', 'filled']) { const v = rows.filter(r => r[1] === l && f(r)); console.log(`${t}, ${l}: ${v.length} of ${rows.length / 2}${v.length ? ' | ' + v.map(r => r[0] + ' ' + Math.round(r[2])).join(', ') : ''}`); } };
-say('too small to see at 24 px (under 18)', r => r[2] < 18); say('too much for a passing pointer (over 150)', r => r[2] > 150);
+    // A piece of line is as thick as the area it covers divided by its length, so a transform's own numbers give its new thickness. s = how much the shape grew in the direction it grew least.
+    const thick = d => { const h = document.createElement('div'); document.body.replaceChildren(h); const g = new Glyph(h, d, 'outline'); g.begin('play'); g.paint(0, 0); const svg = h.firstElementChild, place = e => svg.getCTM().inverse().multiply(e.getCTM()); svg.setAttribute('width', 256); svg.setAttribute('height', 256);
+      const lines = [...svg.querySelectorAll('[data-l]')].filter(e => !e.closest('defs,mask')).map(e => { const M = place(e), L = e.getTotalLength(), n = Math.max(2, Math.round(L / 4)), at = i => e.getPointAtLength(L * i / n).matrixTransform(M); return { e, back: M.inverse(), bits: Array.from({ length: n }, (_, i) => { const a = at(i), b = at(i + 1); return [b.x - a.x, b.y - a.y]; }) }; }); let worst = 1;
+      for (let k = 1; k < 24; k++) { g.paint(g.c.ms * k / 24, 0); for (const { e, back, bits } of lines) { const { a, b, c, d } = place(e).multiply(back), area = Math.abs(a * d - b * c), q = a * a + b * b + c * c + d * d, s = Math.sqrt(Math.max(0, q - Math.sqrt(Math.max(0, q * q - 4 * area * area))) / 2); let length = 0;
+        for (const [t, l] of bits.map(([x, y]) => { const l = Math.hypot(x, y); return [l && area * l / Math.hypot(a * x + c * y, b * x + d * y) / Math.max(1, s), l]; }).sort((p, q) => q[0] - p[0])) if ((length += l) >= 24) { worst = Math.max(worst, t); break; } } }
+      return +worst.toFixed(3); };
+    res.forEach(r => r[1] === 'outline' && r.push(thick(icons[r[0]]))); return res; }, [icons, N]); });
+if (out) writeFileSync(out, JSON.stringify(rows));
+const say = (title, known, looks, column, digits, broken) => looks.forEach(look => { const found = rows.filter(r => r[1] === look && broken(r[column]) && !known.split(' ').includes(r[0])); console.log(`${title}, ${look}: ${found.length} of ${names.length}${found.length ? ' | ' + found.map(r => `${r[0]} ${r[column].toFixed(digits)}`).join(', ') : ''}`); if (found.length) process.exitCode = 1; });
+say('too small to see at 24 px (under 18)', KNOWN.small, ['outline', 'filled'], 2, 0, v => v < 18); say('too much for a passing pointer (over 150)', KNOWN.large, ['outline', 'filled'], 2, 0, v => v > 150); say('a line gets thicker (over 1.25 times)', KNOWN.thick, ['outline'], 7, 2, v => v > 1.25);
