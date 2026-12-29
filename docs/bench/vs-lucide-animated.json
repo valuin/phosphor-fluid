@@ -1,0 +1,55 @@
+{
+ "title": "Animated icons in *half the time*",
+ "lede": "The same 25 icons from Lucide Animated, the lightest animated set we tested, and from phosphor-fluid. Ours download less, appear sooner and use a fifth of the memory. Playing many at once is about level.",
+ "labels": {
+  "before": "Lucide Animated",
+  "after": "phosphor-fluid"
+ },
+ "layout": "columns",
+ "metrics": [
+  {
+   "label": "Download",
+   "context": "25 icons, compressed",
+   "before": 45.4,
+   "after": 26.7,
+   "unit": "KB",
+   "verb": "less"
+  },
+  {
+   "label": "Time to appear",
+   "context": "500 icons, slowed 4×",
+   "before": 118.2,
+   "after": 56.6,
+   "before_text": "118 ms",
+   "after_text": "57 ms",
+   "unit": "ms",
+   "verb": "faster"
+  },
+  {
+   "label": "Memory",
+   "context": "500 icons on the page",
+   "before": 6.4,
+   "after": 1.3,
+   "unit": "MB",
+   "verb": "less"
+  },
+  {
+   "label": "Work to play",
+   "context": "100 at once",
+   "before": 290,
+   "after": 260,
+   "unit": "ms",
+   "verb": "less",
+   "delta_text": "about level"
+  },
+  {
+   "label": "Work under a pointer",
+   "context": "crossing 25",
+   "before": 258,
+   "after": 262,
+   "unit": "ms",
+   "delta_text": "about level"
+  }
+ ],
+ "footer": "25 same icons per library, 500 on the page · Chrome 161 slowed 4× · medians of 5–7 runs · lab test, not real phones"
+}

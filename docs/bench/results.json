@@ -1,0 +1,135 @@
+{
+ "sets": {
+  "phosphor": {
+   "name": "Phosphor",
+   "mark": "phosphor.png"
+  },
+  "lucide": {
+   "name": "Lucide",
+   "mark": "lucide.svg",
+   "dark": "lucide-dark.svg"
+  },
+  "heroicons": {
+   "name": "Heroicons",
+   "mark": "heroicons.png"
+  },
+  "fluid": {
+   "name": "phosphor-fluid",
+   "moves": true
+  },
+  "lucide-animated": {
+   "name": "Lucide Animated",
+   "mark": "lucide-animated.svg",
+   "moves": true
+  },
+  "heroicons-animated": {
+   "name": "Heroicons Animated",
+   "mark": "heroicons-animated.svg",
+   "moves": true
+  },
+  "lordicon": {
+   "name": "Lordicon",
+   "mark": "lordicon.svg",
+   "moves": true
+  }
+ },
+ "panels": [
+  {
+   "name": "Time to appear",
+   "about": "500 icons at once",
+   "unit": "ms",
+   "end": 160,
+   "words": [
+    "faster",
+    "slower"
+   ],
+   "values": {
+    "phosphor": [34.4, 32.8, 38.4],
+    "lucide": [46.9, 45.8, 53.1],
+    "heroicons": [36.7, 33.2, 41.2],
+    "fluid": [56.6, 53.4, 62.1],
+    "lucide-animated": [118.2, 107.2, 125.8],
+    "heroicons-animated": [125.6, 123.4, 139.5],
+    "lordicon": [1208, 1000, 1312]
+   }
+  },
+  {
+   "name": "Memory",
+   "about": "500 icons on the page",
+   "unit": "MB",
+   "digits": 1,
+   "end": 10,
+   "words": [
+    "less",
+    "more"
+   ],
+   "values": {
+    "phosphor": [0.9268, 0.9268, 0.9268],
+    "lucide": [1.173, 1.173, 1.174],
+    "heroicons": [0.8513, 0.8511, 0.8521],
+    "fluid": [1.275, 1.275, 1.278],
+    "lucide-animated": [6.378, 6.376, 6.379],
+    "heroicons-animated": [8.251, 8.248, 8.255],
+    "lordicon": [127.1, 127.1, 127.1]
+   }
+  },
+  {
+   "name": "Download",
+   "about": "25 icons, compressed, without React",
+   "unit": "KB",
+   "end": 134.1,
+   "words": [
+    "smaller",
+    "larger"
+   ],
+   "values": {
+    "phosphor": [17.24, 17.24, 17.24],
+    "lucide": [3.997, 3.997, 3.997],
+    "heroicons": [3.2, 3.2, 3.2],
+    "fluid": [26.67, 26.67, 26.67],
+    "lucide-animated": [45.37, 45.37, 45.37],
+    "heroicons-animated": [56.63, 56.63, 56.63],
+    "lordicon": [134.1, 134.1, 134.1]
+   },
+   "first": 9.796
+  },
+  {
+   "name": "Work to play",
+   "about": "100 icons moving at once, first 0.8 s",
+   "unit": "ms",
+   "end": 771.5,
+   "words": [
+    "less",
+    "more"
+   ],
+   "values": {
+    "phosphor": null,
+    "lucide": null,
+    "heroicons": null,
+    "fluid": [260.4, 220, 324.2],
+    "lucide-animated": [290.1, 209.5, 315.6],
+    "heroicons-animated": [304.3, 269.4, 338.4],
+    "lordicon": [771.5, 688.5, 798.8]
+   }
+  },
+  {
+   "name": "Work under a pointer",
+   "about": "Crossing 25 icons",
+   "unit": "ms",
+   "end": 448.6,
+   "words": [
+    "less",
+    "more"
+   ],
+   "values": {
+    "phosphor": [23.12, 17.65, 28.34],
+    "lucide": [22.77, 20.42, 28.46],
+    "heroicons": [21.67, 16.09, 27.65],
+    "fluid": [262.2, 210.1, 296.7],
+    "lucide-animated": [257.6, 152, 346.7],
+    "heroicons-animated": [230.5, 150.3, 403.6],
+    "lordicon": [448.6, 257.1, 522.6]
+   }
+  }
+ ]
+}

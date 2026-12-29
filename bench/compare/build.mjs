@@ -1,0 +1,29 @@
+// Builds one page per library with the same 25 icons, and weighs what each sends to the browser.
+import { build } from 'esbuild'; import { mkdirSync, writeFileSync, readFileSync, readdirSync, rmSync } from 'node:fs'; import { gzipSync, brotliCompressSync } from 'node:zlib';
+const FLUID = new URL('../../dist/package/dist/index.js', import.meta.url).pathname, w = s => s.trim().split(/\s+/);
+const N = {
+  phosphor: ['@phosphor-icons/react', w('Link Folder Phone ArrowLeft ShoppingCart Trash Microphone MagnifyingGlass Bell Heart DownloadSimple UploadSimple User Users BookmarkSimple CreditCard Eye FileText Wrench Rocket Lock Plus X CheckCircle Question').map(x => x + 'Icon')],
+  lucide: ['lucide-react', w('Link Folder Phone ArrowLeft ShoppingCart Trash Mic Search Bell Heart Download Upload User Users Bookmark CreditCard Eye FileText Wrench Rocket Lock Plus X CircleCheck CircleQuestionMark')],
+  heroicons: ['@heroicons/react/24/outline', w('Link Folder Phone ArrowLeft ShoppingCart Trash Microphone MagnifyingGlass Bell Heart ArrowDownTray ArrowUpTray User Users Bookmark CreditCard Eye DocumentText Wrench RocketLaunch LockClosed Plus XMark CheckCircle QuestionMarkCircle').map(x => x + 'Icon')],
+  'lucide-animated': ['lucide-animated', w('Link FolderOpen Phone ArrowLeft Cart Delete Mic Search Bell Heart Download Upload User Users Bookmark CreditCard Eye FileText Wrench Rocket Lock Plus X CircleCheck CircleHelp').map(x => x + 'Icon')],
+  'heroicons-animated': ['@heroicons-animated/react', w('Link Folder Phone ArrowLeft ShoppingCart Trash Microphone MagnifyingGlass Bell Heart ArrowDownTray ArrowUpTray User Users Bookmark CreditCard Eye DocumentText Wrench RocketLaunch LockClosed Plus XMark CheckCircle QuestionMarkCircle').map(x => x + 'Icon')],
+  lordicon: ['@lordicon/react', w('link folder phone arrow-left cart trash-bin microphone magnifier bell heart download upload avatar avatars-two bookmark credit-card-back eye file-text wrench rocket lock plus cross check-circle question-circle')],
+}; const LA = w('link folder-open phone arrow-left cart delete mic search bell heart download upload user users bookmark credit-card eye file-text wrench rocket lock plus x circle-check circle-help'); N.fluid = [FLUID, N.phosphor[1]];
+const imp = (k, n, whole) => { const [from, names] = N[k], l = names.slice(0, n);
+  if (k === 'lordicon') return `import { LordIcon } from '${from}'; ${l.map((x, i) => `import d${i} from './lord/${x}.json';`).join('')} const ICONS = [${l.map((_, i) => 'd' + i)}].map(d => p => h(LordIcon, { icon: d, trigger: 'hover', style: { width: p.size, height: p.size } }));`;
+  if (k === 'lucide-animated' && !whole) return l.map((x, i) => `import { ${x} as I${i} } from './la/${LA[i]}.tsx';`).join('') + `const ICONS = [${l.map((_, i) => 'I' + i)}];`;
+  return `import { ${l.map((x, i) => `${x} as I${i}`).join(', ')} } from '${from}'; const ICONS = [${l.map((_, i) => 'I' + i)}];`; };
+const props = k => k === 'heroicons' ? '{ width: 24, height: 24 }' : '{ size: 24 }';
+const opts = k => ({ bundle: true, splitting: true, minify: true, format: 'esm', write: false, outdir: 'x', define: { 'process.env.NODE_ENV': '"production"' }, nodePaths: [process.cwd() + '/node_modules'], logLevel: 'error', alias: { '@/lib/utils': process.cwd() + '/la/cn.ts' }, jsx: 'automatic' });
+// what a page downloads: React and its renderer left out, because every app here already has them
+const size = async (k, n, whole) => { const r = await build({ ...opts(k), stdin: { contents: `import { createElement as h } from 'react'; ${imp(k, n, whole)} window.x = ICONS;`, resolveDir: process.cwd() }, external: ['react', 'react-dom', 'react/jsx-runtime'], metafile: true });
+  const first = new Set(), add = f => { if (first.has(f)) return; first.add(f); r.metafile.outputs[f].imports.filter(i => i.kind === 'import-statement' && !i.external).forEach(i => add(i.path)); }; const files = Object.keys(r.metafile.outputs), entry = files.find(f => r.metafile.outputs[f].entryPoint); add(entry);
+  const z = r.outputFiles.map(f => [first.has(files.find(x => f.path.endsWith(x))), gzipSync(f.contents, { level: 9 }).length, f.contents.length]); const sum = (l, i) => l.reduce((a, x) => a + x[i], 0); return { first: sum(z.filter(x => x[0]), 1), all: sum(z, 1), raw: sum(z, 2) }; };
+const sizes = {}; for (const k in N) { sizes[k] = {}; for (const n of [1, 5, 10, 25]) sizes[k][n] = await size(k, n); }
+sizes['lucide-animated (as installed)'] = { 1: await size('lucide-animated', 1, true), 25: await size('lucide-animated', 25, true) };
+writeFileSync('sizes.json', JSON.stringify(sizes, null, 1)); for (const k in sizes) console.log(k.padEnd(32), Object.entries(sizes[k]).map(([n, s]) => `${n}: ${(s.first / 1024).toFixed(1)} / ${(s.all / 1024).toFixed(1)}`).join('   '));
+const names = Object.keys(N); mkdirSync('pages', { recursive: true });
+for (const k of names) { mkdirSync('pages/' + k, { recursive: true }); await build({ ...opts(k), write: true, outdir: 'pages/' + k, entryNames: 'main', stdin: { resolveDir: process.cwd(), contents: `import { createElement as h } from 'react'; import { createRoot } from 'react-dom/client'; import { flushSync } from 'react-dom'; ${imp(k, 25)}
+  const App = ({ n }) => Array.from({ length: n }, (_, i) => h('span', { key: i, className: 'c' }, h(ICONS[i % 25], ${props(k)})));
+  window.mount = n => new Promise(f => { const t = performance.now(); flushSync(() => createRoot(document.getElementById('r')).render(h(App, { n }))); const js = performance.now() - t; requestAnimationFrame(() => setTimeout(() => f({ js, paint: performance.now() - t }), 0)); }); window.up = 1;` } });
+  writeFileSync(`pages/${k}/index.html`, `<!doctype html><meta charset=utf-8><style>body{margin:0}#r{display:grid;grid-template-columns:repeat(25,40px);grid-auto-rows:32px}.c{display:grid;place-items:center;width:40px;height:32px}</style><div id=r></div><script type=module src=main.js></script>`); }

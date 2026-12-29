@@ -1,0 +1,8 @@
+node_modules/
+la/
+lord/
+pages/
+look-*.png
+res-*.json
+sizes.json
+bun.lock

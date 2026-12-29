@@ -1,0 +1,43 @@
+{
+ "title": "What motion adds to *plain Phosphor*",
+ "lede": "The same 25 icons from Phosphor and from phosphor-fluid. The page starts with less to download. The part that moves icons arrives just after, and the total is a little more.",
+ "labels": {
+  "before": "Phosphor",
+  "after": "phosphor-fluid"
+ },
+ "layout": "columns",
+ "metrics": [
+  {
+   "label": "First download",
+   "context": "25 icons, compressed",
+   "before": 17.2,
+   "after": 9.8,
+   "unit": "KB",
+   "verb": "less"
+  },
+  {
+   "label": "Total download",
+   "context": "with motion · the cost",
+   "before": 17.2,
+   "after": 26.7,
+   "unit": "KB"
+  },
+  {
+   "label": "Time to appear",
+   "context": "500 icons · the cost",
+   "before": 34.4,
+   "after": 56.6,
+   "before_text": "34 ms",
+   "after_text": "57 ms",
+   "unit": "ms"
+  },
+  {
+   "label": "Memory",
+   "context": "500 icons · the cost",
+   "before": 0.9,
+   "after": 1.3,
+   "unit": "MB"
+  }
+ ],
+ "footer": "25 same icons per library, 500 on the page · Chrome 161 slowed 4× · medians of 5–7 runs · lab test, not real phones"
+}
