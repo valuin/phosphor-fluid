@@ -132,6 +132,8 @@ The triggers are:
 - `view`: the icon scrolls into sight.
 - `always`: the icon repeats its movement for as long as it is on the page.
 
+Pointing and pressing never start a movement over: a click while the icon is still moving lets it carry on, and a new `weight` pours in from there.
+
 Without `trigger`, all are on except `view` and `always`. A `trigger` that leaves out `change` or `busy` turns that one off.
 
 Three CSS variables set `tempo`, `force` and `bounce` from a stylesheet, for every icon inside an element:
