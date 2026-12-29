@@ -1,5 +1,5 @@
 // phosphor-fluid next to six other icon sets, measured. The numbers are docs/bench/results.json; bench/compare makes them.
-import { useMemo } from 'react'; import { logo } from './logo.js'; import { OneOf, Toggle } from './ui.jsx'; import results from '../docs/bench/results.json';
+import { useMemo } from 'react'; import { logo } from './logo.js'; import { One, OneOf } from './ui.jsx'; import results from '../docs/bench/results.json';
 import { MARKS } from './marks.local.js';
 
 const { sets, panels } = results;
@@ -24,8 +24,8 @@ function Panel({ panel, rival, n }) {
 }
 
 export const Benchmark = ({ rival, onRival }) => <main className="benchmark">
-  <header className="lead"><h1><b>Half the time</b> and <b>a fifth of the memory</b> of Lucide Animated</h1><p>That is the lightest animated set we tested. Pick any of the six to compare.</p></header>
-  <div className="against"><OneOf label="Compare with" className="rivals" value={rival} onChange={onRival}>{RIVALS.map(k => <Toggle key={k} value={k}><Mark set={k} />{sets[k].name}</Toggle>)}</OneOf><p className="key"><span><i />Animated</span><span><i className="hollow" />Still</span><span>Shorter is better</span></p></div>
+  <h1 className="sr">Benchmark</h1>
+  <div className="against"><OneOf label="Compare with" className="rivals" value={rival} onChange={onRival}>{RIVALS.map(k => <One key={k} value={k}><Mark set={k} />{sets[k].name}</One>)}</OneOf><p className="key"><span><i />Animated</span><span><i className="hollow" />Still</span><span>Shorter is better</span></p></div>
   <div className="measures">{panels.map((p, n) => <Panel key={p.name} panel={p} rival={rival} n={n} />)}
     <section className="measure how"><h2>How we measured</h2><ul><li>We ran this ourselves on 29 December 2026: the same 25 icons from every set, the middle result of 5 to 7 runs.</li><li>Chrome 161 on a laptop, slowed 4× to stand in for a weaker one. Not compared on phones, in Safari or in Firefox.</li><li>“About level” means the runs overlap. Every set moves its icons in its own way, so the two work tests compare what each does, not equal movement.</li><li>Phosphor 2.1.10, Lucide 1.96.0, Heroicons 2.2.0, Lucide Animated from its site, Heroicons Animated 1.4.0, Lordicon 2.0.0 with its example icons. Logos belong to their projects.</li></ul></section></div>
 </main>;

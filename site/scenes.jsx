@@ -2,7 +2,7 @@
 // While nobody points at them a pointer goes round and presses one at a time; the clock that sends it is the sandbox's.
 import { createContext, useContext, useEffect, useImperativeHandle, useRef, useState } from 'react';
 import { CursorIcon, SkipBackIcon, SkipForwardIcon } from 'phosphor-fluid';
-import { BY_NAME } from './icons.js'; import { Button, OneOf, Steady, Toggle } from './ui.jsx';
+import { BY_NAME } from './icons.js'; import { Button, One, OneOf, Steady, Toggle } from './ui.jsx';
 
 /** own: show the icons that suit each sample, not the visitor's. follow(names, leg): the visitor pressed this change, so the close-up plays it. */
 const Choice = createContext(null);
@@ -62,14 +62,14 @@ function Post() {
 }
 /** A row of places where one is chosen, and its icon is the filled one. */
 function Places({ own, className, label: name, orientation, at, set }) {
-  const f = useFill(own); return <OneOf className={className} label={name} orientation={orientation} value={String(at)} onChange={v => { f.tell(f.names[v], true); set(+v); }}>{f.names.map((n, i) => <Toggle key={i} value={String(i)} data-hand={i === (at + 1) % own.length ? '' : undefined}>{f.icon(n, i === at, 24)}<span>{label(n)}</span></Toggle>)}</OneOf>;
+  const f = useFill(own); return <OneOf className={className} label={name} orientation={orientation} value={String(at)} onChange={v => { f.tell(f.names[v], true); set(+v); }}>{f.names.map((n, i) => <One key={i} value={String(i)} data-hand={i === (at + 1) % own.length ? '' : undefined}>{f.icon(n, i === at, 24)}<span>{label(n)}</span></One>)}</OneOf>;
 }
 function Tabs() { const [at, set] = useState(0); return <div className="phone"><div className="feed" key={at}><View n={(at + 3) % 5} /><View n={(at + 1) % 5} /></div><Places own={['house', 'magnifying-glass', 'bell', 'user']} className="tab-bar" label="Tabs" at={at} set={set} /></div>; }
 const WORDS = ['Poor', 'Fair', 'Good', 'Great', 'Perfect'];
 function Rate() {
   const f = useFill(['star']), [at, set] = useState(3), [lit, setLit] = useState(3), next = { 3: 5, 5: 2, 2: 4, 4: 1, 1: 3 }[at];
   useEffect(() => { if (lit === at) return; const t = setTimeout(() => setLit(lit + Math.sign(at - lit)), 55); return () => clearTimeout(t); }, [lit, at]);
-  return <div className="surface rate"><b>How was your stay?</b><OneOf className="stars" label="Rating" value={String(at)} onChange={v => { f.tell(f.names[0], +v > at); set(+v); }}>{WORDS.map((w, i) => <Toggle key={w} value={String(i + 1)} aria-label={`${i + 1} of 5, ${w}`} data-lit={i < lit || undefined} data-hand={i + 1 === next ? '' : undefined}>{f.icon(f.names[0], i < lit, 32)}</Toggle>)}</OneOf><Steady texts={WORDS} now={at - 1} /></div>;
+  return <div className="surface rate"><b>How was your stay?</b><OneOf className="stars" label="Rating" value={String(at)} onChange={v => { f.tell(f.names[0], +v > at); set(+v); }}>{WORDS.map((w, i) => <One key={w} value={String(i + 1)} aria-label={`${i + 1} of 5, ${w}`} data-lit={i < lit || undefined} data-hand={i + 1 === next ? '' : undefined}>{f.icon(f.names[0], i < lit, 32)}</One>)}</OneOf><Steady texts={WORDS} now={at - 1} /></div>;
 }
 const MAIL = [['Theo Moss', 'Tickets for Friday'], ['Ines Dao', 'The harbour photos'], ['Nara Ito', 'New song, first mix']], HUES = { T: 150, I: 255, N: 28 };
 function Mail() {

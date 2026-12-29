@@ -2,7 +2,7 @@
 import { memo, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { glyphOf } from 'phosphor-fluid/dist/lib/listen.js';
 import { ArrowRightIcon, ArrowsLeftRightIcon, PauseIcon, PlayIcon, PlusIcon, ShuffleIcon, XIcon } from 'phosphor-fluid';
-import { Between, Filling } from './between.js'; import { BY_NAME, ICONS, PAIRS, partner } from './icons.js'; import { Scenes } from './scenes.jsx'; import { Button, Copy, FILLS, OneOf, Picker, Range, Seg, Slider, TAP, Toggle, WEIGHTS } from './ui.jsx';
+import { Between, Filling } from './between.js'; import { BY_NAME, ICONS, PAIRS, partner } from './icons.js'; import { Scenes } from './scenes.jsx'; import { Button, Copy, FILLS, One, OneOf, Picker, Range, Seg, Slider, TAP, Toggle, WEIGHTS } from './ui.jsx';
 const MOST = 6, SINGLES = ['heart', 'star', 'bookmark-simple', 'bell', 'house', 'thumbs-up', 'push-pin', 'flag', 'lightbulb', 'fire', 'moon', 'camera', 'envelope-simple', 'shopping-cart', 'user', 'lock'];
 export const START = { swap: ['play', 'pause'], fill: ['heart'] };
 /** The two changes: how many legs a list has, how long a leg takes, and which moments the strip holds. A filling icon has two legs, in and out. */
@@ -55,7 +55,7 @@ export function Sandbox({ list, open, fill, weight, color }) {
             <small>{fill ? `${TAP} to ${full ? 'empty' : 'fill'}` : `${TAP} for ${list[next]}`}</small></Button>
           <div className="transport"><Button className="icon-button solid" aria-label={auto ? 'Pause' : 'Play'} onClick={auto ? stop : start}>{auto ? <PauseIcon size={18} weight="fill" /> : <PlayIcon size={18} weight="fill" />}</Button><Scrub move={scrub} ms={ms} label={fill ? `Moment of ${list[here]} ${leg % 2 ? 'emptying' : 'filling'}` : `Moment between ${list[leg % n]} and ${list[(leg + 1) % n]}`} onChange={u => { setMark(-1); hold(clock.leg, u); }} /></div>
           <ol className="strip" aria-label={`${fill ? `${list[a]} filling` : `${list[a]} to ${list[b]}`}, moment by moment`}>{frames.map((f, i) => <li key={i}><Toggle aria-label={`${Math.round(FRAMES[i] * 100)}%`} pressed={mark === i} onPressedChange={() => { hold(fill ? 2 * a : a, FRAMES[i]); setMark(i); }}><svg viewBox="0 0 256 256" fill="currentColor" style={color ? { color } : undefined} dangerouslySetInnerHTML={{ __html: f }} /></Toggle></li>)}</ol></section>
-        {!fill && <section><h3>Weight</h3><OneOf className="states" label="Weight" value={weight} onChange={w => open(list, w)}>{WEIGHTS.map(([v, text]) => <Toggle key={v} value={v}><Here size={24} weight={v} trigger={false} /><span>{text}</span></Toggle>)}</OneOf></section>}
+        {!fill && <section><h3>Weight</h3><OneOf className="states" label="Weight" value={weight} onChange={w => open(list, w)}>{WEIGHTS.map(([v, text]) => <One key={v} value={v}><Here size={24} weight={v} trigger={false} /><span>{text}</span></One>)}</OneOf></section>}
         <section><h3>Feel</h3><Slider label="Speed" min={.25} max={2.5} step={.05} value={tempo} show={v => v + '×'} reset={() => setTempo(1)} onChange={setTempo} /><Slider label="Bounce" min={0} max={1} step={.05} value={bounce} show={v => Math.round(v * 100) + '%'} reset={() => setBounce(.5)} onChange={setBounce} /></section>
         <section className="code"><h3>Code</h3><pre tabIndex={0}><code>{code}</code></pre><div className="take"><Copy text={code} className="button solid">Copy code</Copy></div></section>
       </div>

@@ -1,7 +1,7 @@
 // Everything about one icon: play it, step through it, change when, how and what it plays, and take it along.
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowRightIcon, ArrowCounterClockwiseIcon, DownloadSimpleIcon, PauseIcon, PlayIcon, RepeatIcon, XIcon } from 'phosphor-fluid'; import { format, parse } from 'phosphor-fluid/motion'; import { glyphOf } from 'phosphor-fluid/dist/lib/listen.js';
-import { BY_NAME, CATEGORIES, partner } from './icons.js'; import { Filling } from './between.js'; import { Moves } from './moves.jsx'; import { BOTH, Button, Chips, Copy, FILLS, OneOf, Range, Seg, Slider, TAP, Toggle, WEIGHTS } from './ui.jsx';
+import { BY_NAME, CATEGORIES, partner } from './icons.js'; import { Filling } from './between.js'; import { Moves } from './moves.jsx'; import { BOTH, Button, Chips, Copy, FILLS, One, OneOf, Range, Seg, Slider, TAP, Toggle, WEIGHTS } from './ui.jsx';
 
 const FEEL = { normal: { tempo: 1, force: 1, bounce: .5 }, calm: { tempo: .85, force: .6, bounce: 0 }, lively: { tempo: 1.1, force: 1.3, bounce: 1 } }, WHEN = [['hover', 'Hover'], ['press', 'Press'], ['focus', 'Focus'], ['change', 'Change'], ['busy', 'Busy'], ['view', 'In view'], ['always', 'Always']], USUAL = ['hover', 'press', 'focus', 'change', 'busy'];
 const same = (a, b) => Object.keys(a).every(k => a[k] === b[k]);
@@ -39,7 +39,7 @@ export function Inspector({ name, weight, size, color, onClose, onTurn }) {
     <div className="transport"><Button className="icon-button solid" aria-label={playing ? 'Pause' : 'Play'} onClick={() => playing ? setPlaying(false) : at === null ? go() : setPlaying(true)}>{playing ? <PauseIcon size={18} weight="fill" /> : <PlayIcon size={18} weight="fill" />}</Button>
       <Range label="Moment" min={0} max={1} step={.005} largeStep={.1} value={at ?? 0} onValueChange={v => { setPlaying(false); if (both) { setBack(false); setW('fill'); } clock.wait = 0; setAt(clock.u = v); }} />
       <output>{((at ?? 1) * span / 1000).toFixed(2)} s</output><Toggle className="icon-button" aria-label="Repeat" pressed={loop} onPressedChange={on => { setLoop(on); if (on && !playing) at === null ? go() : setPlaying(true); }}><RepeatIcon size={18} /></Toggle></div>
-    <OneOf className="states" label="Weight" value={both ? BOTH : w} onChange={v => { if (v !== BOTH) return only(v); setBoth(true); turn('regular'); }}>{WEIGHTS.map(([v, text]) => <Toggle key={v} value={v}><Icon size={26} weight={v} /><span>{text}</span></Toggle>)}<Toggle value={BOTH} className="both"><Icon size={26} /><ArrowRightIcon size={14} trigger={false} /><Icon size={26} weight="fill" /><span>Regular to filled</span></Toggle></OneOf>
+    <OneOf className="states" label="Weight" value={both ? BOTH : w} onChange={v => { if (v !== BOTH) return only(v); setBoth(true); turn('regular'); }}>{WEIGHTS.map(([v, text]) => <One key={v} value={v}><Icon size={26} weight={v} /><span>{text}</span></One>)}<One value={BOTH} className="both"><Icon size={26} /><ArrowRightIcon size={14} trigger={false} /><Icon size={26} weight="fill" /><span>Regular to filled</span></One></OneOf>
 
     <section><h3>Moves{changed && <Button className="link" onClick={() => { setActs(own); setPick(-1); }}><ArrowCounterClockwiseIcon size={14} />Reset</Button>}</h3>
       <Moves Icon={Icon} acts={acts} own={own} strokes={strokes} chosen={pick} onChoose={setPick} onChange={a => { halt(); setActs(a); }} at={at} /></section>

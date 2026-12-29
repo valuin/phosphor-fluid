@@ -1,9 +1,10 @@
 // The controls of the gallery, on Base UI: it owns keys, focus and what a screen reader hears; site.css owns the looks. A plain button is Base UI's Button with a class.
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Button } from '@base-ui/react/button'; import { Checkbox } from '@base-ui/react/checkbox'; import { Combobox } from '@base-ui/react/combobox'; import { Select } from '@base-ui/react/select'; import { Slider as Base } from '@base-ui/react/slider'; import { Toggle } from '@base-ui/react/toggle'; import { ToggleGroup } from '@base-ui/react/toggle-group';
+import { Button } from '@base-ui/react/button'; import { Checkbox } from '@base-ui/react/checkbox'; import { Combobox } from '@base-ui/react/combobox'; import { Select } from '@base-ui/react/select'; import { Slider as Base } from '@base-ui/react/slider'; import { Tabs } from '@base-ui/react/tabs'; import { Toggle } from '@base-ui/react/toggle'; import { ToggleGroup } from '@base-ui/react/toggle-group';
 import { CaretDownIcon, CheckIcon, CopyIcon, HeartIcon, MagnifyingGlassIcon } from 'phosphor-fluid';
 import { BY_NAME, ICONS, search } from './icons.js';
 export { Button, Toggle };
+export const { Tab } = Tabs;
 
 /** The word for it on this device. */
 export const TAP = matchMedia('(hover:none)').matches ? 'Tap' : 'Click';
@@ -14,10 +15,13 @@ const Half = () => <i className="half"><HeartIcon size={18} trigger={false} /><H
 
 export function useMedia(query) { const q = useMemo(() => matchMedia(query), [query]), [yes, set] = useState(q.matches); useEffect(() => { const f = () => set(q.matches); q.addEventListener('change', f); return () => q.removeEventListener('change', f); }, [q]); return yes; }
 
-/** Toggles of which exactly one is on. Pressing it again leaves it on. */
-export const OneOf = ({ label, value, onChange, ...rest }) => <ToggleGroup aria-label={label} value={[value]} onValueChange={([v]) => v !== undefined && onChange(v)} {...rest} />;
+/** Tabs with a mark behind the chosen one that travels to the next (.glide). Root and list are one element. */
+export const TabRow = ({ value, onChange, orientation, children, ...list }) => <Tabs.Root value={value} onValueChange={onChange} orientation={orientation} render={<Tabs.List {...list} />}>{children}<Tabs.Indicator className="glide" /></Tabs.Root>;
+/** A choice of which exactly one is on. It moves like tabs, but nothing opens, so a screen reader hears radio buttons and the arrow keys choose. */
+export const OneOf = ({ label, ...rest }) => <TabRow role="radiogroup" aria-label={label} activateOnFocus {...rest} />;
+export const One = props => <Tab render={(p, { active }) => <button {...p} role="radio" aria-checked={active} aria-selected={undefined} />} {...props} />;
 /** One of a few words, side by side. options: [value, text, icon]; a value may be anything. */
-export const Seg = ({ label, options, value, onChange, className = '' }) => <OneOf label={label} className={'seg ' + className} value={String(value)} onChange={v => onChange(options.find(o => String(o[0]) === v)[0])}>{options.map(([v, text, icon]) => <Toggle key={String(v)} value={String(v)} aria-label={text}>{icon}{text}</Toggle>)}</OneOf>;
+export const Seg = ({ label, options, value, onChange, className = '' }) => <OneOf label={label} className={'seg ' + className} value={String(value)} onChange={v => onChange(options.find(o => String(o[0]) === v)[0])}>{options.map(([v, text, icon]) => <One key={String(v)} value={String(v)} aria-label={text}>{icon}<span>{text}</span></One>)}</OneOf>;
 export const WeightSeg = ({ value, onChange }) => <Seg label="Weight" className="weights" value={value} onChange={onChange} options={[...WEIGHTS.map(([w, text]) => [w, text, <HeartIcon key="i" size={18} weight={w} trigger="hover" />]), [BOTH, 'Regular to filled', <Half key="i" />]]} />;
 export const Chips = ({ label, options, value, onChange }) => <ToggleGroup multiple className="chips" aria-label={label} value={value} onValueChange={onChange}>{options.map(([v, text]) => <Toggle key={v} value={v}>{text}</Toggle>)}</ToggleGroup>;
 
