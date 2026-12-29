@@ -42,5 +42,5 @@ export class Player extends Glyph {
     this.key = key; this.was = p.score; this.moves = p.moves; this.destroy();
   }
   /** Stand at one moment of the action, 0 to 1. */
-  seek(at) { if (!(at > 0 && at < 1) || calm()) return this.rest(); if (!this.playing || !this.seeking) { this.soft = false; this.begin('play'); this.stop(); this.seeking = true; } this.paint(at * this.c.ms, 0); }
+  seek(at) { if (!(at > 0 && at < 1) || calm()) return this.rest(); if (!this.playing || !this.seeking) { this.soft = false; this.begin('play', true); this.stop(); this.seeking = true; } this.paint(at * this.c.ms, 0); }
 }

@@ -72,7 +72,7 @@ const put = (e, k, v) => { const was = e.was ??= { transform: '', opacity: 1 }; 
 
 export class Glyph {
   constructor(host, icon, look = 'outline', adopt = false) { this.host = host; this.icon = icon; this.look = LOOKS[look] || 0; this.level = settled(this.look); this.held = false; if (!adopt) this.rest(); }
-  rest() { this.destroy(); this.back = this.swap = this.loop = this.held = false; this.level = settled(this.look); this.still(); }
+  rest() { this.destroy(); this.swap = this.loop = this.held = false; this.level = settled(this.look); this.still(); }
   // Where the drawing lives. A subclass may keep it somewhere other than in an <svg> of its own.
   art() { return this.look === 1 ? this.icon.fill : this.look ? this.icon.tone : this.icon.line; }
   still() { const { host } = this, art = this.art(); if (host.drawn !== art) { host.innerHTML = host.drawn = art; return; } const svg = host.firstElementChild, all = svg?.lastElementChild; if (all?.all) { all.replaceWith(...all.children); svg.removeAttribute('style'); } }
@@ -117,24 +117,27 @@ export class Glyph {
   character() { const s = getComputedStyle(this.host), n = (k, v) => { const x = parseFloat(s.getPropertyValue(k)); return Number.isFinite(x) ? x : v; }; return { ms: MS / clamp(n('--fluid-tempo', 1), .25, 4), force: clamp(n('--fluid-force', 1), 0, 2), bounce: clamp(n('--fluid-bounce', .5)) }; }
   // One number per clause, plus one for the press. An interruption keeps the old value and speed as a leftover that dies away.
   values(t) {
-    const { ms, force, bounce } = this.c, p = t / ms, target = i => { const [, m, , , , , a, b, , , clock] = this.icon.score[i] || []; if (!m) return this.mode === 'hold' ? 1 : 0; const g = LAPS[m] ? +(force > 0) : force; return this.mode === 'play' ? (this.back && (m === 'draw' || m === 'flow') ? 0 : this.loop && m === 'turn' && b - a > .8 ? p : (clock || CLOCK[m])(clamp((p - a) / (b - a)), bounce) * g) : this.mode === 'hold' ? (WIND[m] || 0) * g : 0; };
+    const { act } = this, { ms, force, bounce } = act?.c || this.c, p = act && (act.at + t) / ms, target = i => { const [, m, , , , , a, b, , , clock] = this.icon.score[i] || []; if (!m) return this.mode === 'hold' ? 1 : 0; const g = LAPS[m] ? +(force > 0) : force; return act ? (act.back && (m === 'draw' || m === 'flow') ? 0 : this.loop && m === 'turn' && b - a > .8 ? p : (clock || CLOCK[m])(clamp((p - a) / (b - a)), bounce) * g) : this.mode === 'hold' ? (WIND[m] || 0) * g : 0; };
     return this.left.map(([x, v], i) => target(i) + (x + (v + 16 * x) * t / 1000) * Math.exp(-16 * t / 1000));
   }
   // Lip, duotone and solid, each on its own way from where it was to where it belongs.
   levelAt(t) {
-    const e = t / 1000, route = this.icon.pour || UP, [, , , a, b] = this.mode === 'play' ? route : UP, lead = (b - a) * LEAD * this.led, ease = route[0].endsWith('sweep') ? u => step(u, 0) : smooth;
-    return this.from.map((band, k) => { const late = (k === 2) === !this.back ? lead : 0, m = ease(clamp((t / this.c.ms * 100 - a - late) / (b - a - lead))), [q, h] = band.map((v, i) => clamp(v + (this.to[k][i] - v) * m + this.drift[k][i] * e * Math.exp(-14 * e))); return [Math.min(q, h), h]; });
+    const { from, to, drift, led, back, ms, skip, at } = this.flow, e = (at + t) / 1000, route = this.icon.pour || UP, [, , , a, b] = route, lead = (b - a) * LEAD * led, ease = route[0].endsWith('sweep') ? u => step(u, 0) : smooth;
+    return from.map((band, k) => { const late = (k === 2) === !back ? lead : 0, m = ease(clamp(((skip + at + t) / ms * 100 - a - late) / (b - a - lead))), [q, h] = band.map((v, i) => clamp(v + (to[k][i] - v) * m + drift[k][i] * e * Math.exp(-14 * e))); return [Math.min(q, h), h]; });
   }
-  begin(mode) {
-    const n = this.icon.score.length + 1, h = .05; let now = Array.from({ length: n }, () => [0, 0]), drift = settled(0);
-    if (this.playing) { const a = this.values(this.t), b = this.values(this.t + h); now = a.map((v, i) => { const lap = LAPS[this.icon.score[i]?.[1]]; return [lap ? v - lap * Math.round(v / lap) : v, (b[i] - v) * 1000 / h]; }); const p = this.levelAt(this.t), q = this.levelAt(this.t + h); drift = q.map((band, k) => band.map((v, i) => (v - p[k][i]) * 1000 / h)); }
+  // The movement (act) and the change of look (flow) each keep their own clock; at = how long it had been under way when this mode began, end = how long it takes. What is under way goes on: a press or another pointer passing by does not start it over. anew: start both over.
+  begin(mode, anew) {
+    const n = this.icon.score.length + 1, h = .05, gone = this.t, goes = o => !anew && this.playing && o && o.at + gone < o.end, act = goes(this.act) && this.act, flow = this.moving && goes(this.flow) && this.flow.look === this.look && this.flow; let now = Array.from({ length: n }, () => [0, 0]), drift = settled(0);
+    if (this.playing) { const a = this.values(this.t), b = this.values(this.t + h); now = a.map((v, i) => [v, (b[i] - v) * 1000 / h]); const p = this.levelAt(this.t), q = this.levelAt(this.t + h); drift = q.map((band, k) => band.map((v, i) => (v - p[k][i]) * 1000 / h)); }
     this.mode = mode; this.loop = this.wait; const now3 = this.level.map(v => shows(v) ? v : OFF), [lip, duo, solid] = now3, { look } = this, through = this.icon.pour?.[6], off = ([q, h]) => through ? [h, h] : [q, q];
     if (look === .5 && whole(solid)) now3[1] = ON; // already there, under the solid
-    this.from = now3; this.to = look === 1 ? [ON, duo, ON] : [off(lip), look ? ON : off(duo), off(solid)]; this.drift = drift; this.led = +(shows(lip) || look === 1); this.moving = '' + this.from !== '' + this.to;
-    this.back = mode === 'play' && look < (shows(solid) || shows(lip) ? 1 : shows(duo) ? .5 : 0); this.c = this.character(); this.playing = this.fresh = true;
-    const any = i => shows(this.from[i]) || shows(this.to[i]) || drift[i].some(Boolean); this.steady = !this.moving && !drift.flat().some(Boolean); this.need = (any(0) || any(2)) | any(1) << 1 | !(this.steady && look === 1) << 2;
-    if (mode === 'play' && (this.back || this.soft)) { this.c.force *= this.back ? .5 : .7; this.c.ms *= this.back ? .75 : .8; } // leaving a look and passing over are quieter than choosing
-    this.left = Array.from({ length: n }, () => [0, 0]); const start = this.values(0), next = this.values(h); this.left = now.map(([x, v], i) => [x - start[i], v - (next[i] - start[i]) * 1000 / h]); this.t = 0;
+    const back = mode === 'play' && look < (shows(solid) || shows(lip) ? 1 : shows(duo) ? .5 : 0), to = look === 1 ? [ON, duo, ON] : [off(lip), look ? ON : off(duo), off(solid)]; this.c = this.character(); this.playing = this.fresh = true;
+    if (mode === 'play' && (back || this.soft)) { this.c.force *= back ? .5 : .7; this.c.ms *= back ? .75 : .8; } // leaving a look and passing over are quieter than choosing
+    const skip = act ? Math.min((act.at + gone) / act.end, (this.icon.pour || UP)[3] / 100) * this.c.ms : 0; // a fill joins a movement where it is, and does not wait for a moment that has gone by
+    this.flow = flow ? { ...flow, at: flow.at + gone } : { from: now3, to, drift, led: +(shows(lip) || look === 1), back, look, ms: this.c.ms, skip, at: 0, end: this.c.ms - skip }; if (flow) ({ drift } = flow); this.moving = !!flow || '' + now3 !== '' + to;
+    this.act = act ? { ...act, at: act.at + gone } : mode === 'play' ? { c: this.c, back, at: 0, end: this.c.ms } : null;
+    const any = i => shows(this.flow.from[i]) || shows(this.flow.to[i]) || drift[i].some(Boolean); this.steady = !this.moving && !drift.flat().some(Boolean); this.need = (any(0) || any(2)) | any(1) << 1 | !(this.steady && look === 1) << 2;
+    this.left = Array.from({ length: n }, () => [0, 0]); const start = this.values(0), next = this.values(h); this.left = now.map(([x, v], i) => { const d = x - start[i], lap = LAPS[this.icon.score[i]?.[1]]; return [lap ? d - lap * Math.round(d / lap) : d, v - (next[i] - start[i]) * 1000 / h]; }); this.t = 0;
   }
   /** Where everything in one layer stands: the whole and how much of it shows, then the same for each part. */
   pose(V, l, n) {
@@ -189,7 +192,7 @@ export class Glyph {
   drop() { if (this.held) { this.held = false; this.run('drop'); } }
   run(mode) {
     if (this.swap) return mode === 'play' && this.swap.look !== this.look && this.become(this.icon); if (calm()) return this.rest();
-    if (mode === 'play') this.held = false; this.begin(mode); this.go(mode === 'play' ? this.c.ms : Math.max(500, this.moving ? this.c.ms : 0));
+    if (mode === 'play') this.held = false; this.begin(mode); const { act, flow } = this; this.go(Math.max(act ? act.end - act.at : 0, this.moving ? flow.end - flow.at : 0, act && !act.at ? 0 : 500)); // a leftover needs half a second to die away
   }
   go(ms) { this.start = performance.now(); this.end = ms; work.add(this); raf ||= requestAnimationFrame(frame); }
   step(n) {
