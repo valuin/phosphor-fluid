@@ -25,5 +25,6 @@ Control artifacts: `@phosphor-icons/react` 2.1.10, `lucide-react` 1.96.0, `@hero
 - "Work" is main-thread time: the first 0.8 s of play, or the 2.5 s around the pointer's crossing.
 - Movements differ between sets, so the play tests compare what each set does, not equal movement. Lordicon's files hold several animations each, which adds to their size.
 - Not measured for the other sets: Safari and Firefox. For any set: real phones, battery, slow networks.
+- How often icons move exactly like another icon in their set: ours 169 of 1,512 (11%), Lucide Animated 1.0.5 from npm 191 of 425 (45%). `node motion.mjs` counts it, after `bun install`; it cannot read 16 of Lucide Animated's 441.
 
 Run it: build the package (`node tools/sdk.mjs`), then in `bench/compare`: `bun install`, `node fetch.mjs`, `node build.mjs` (sizes), `node look.mjs fluid lordicon` (does everything move?), `node run.mjs mount|all|sweep|first <rounds> 4`. Copy the `res-*-4x.json` you want to keep to `docs/bench/` as `mount.json`, `all.json` and so on, with `sizes.json`; `node results.mjs` then gathers them in `results.json`, which `node card.mjs` and the site's Benchmark page draw; the marks in `marks/` come from each project's own site and belong to them.
