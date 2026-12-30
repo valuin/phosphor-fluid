@@ -1,6 +1,6 @@
 // Everything about one icon: play it, step through it, change when, how and what it plays, and take it along.
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowRightIcon, ArrowCounterClockwiseIcon, DownloadSimpleIcon, PauseIcon, PlayIcon, RepeatIcon, XIcon } from 'phosphor-fluid'; import { format, parse } from 'phosphor-fluid/motion'; import { glyphOf } from 'phosphor-fluid/dist/lib/listen.js';
+import { ArrowRightIcon, ArrowSquareOutIcon, ArrowCounterClockwiseIcon, DownloadSimpleIcon, PauseIcon, PlayIcon, RepeatIcon, XIcon } from 'phosphor-fluid'; import { format, parse } from 'phosphor-fluid/motion'; import { glyphOf } from 'phosphor-fluid/dist/lib/listen.js';
 import { BY_NAME, CATEGORIES, partner } from './icons.js'; import { Filling } from './between.js'; import { Moves } from './moves.jsx'; import { BOTH, Button, Chips, Copy, FILLS, One, OneOf, Playback, Range, Seg, Slider, TAP, Toggle, WEIGHTS } from './ui.jsx';
 
 const FEEL = { normal: { tempo: 1, force: 1, bounce: .5 }, calm: { tempo: .85, force: .6, bounce: 0 }, lively: { tempo: 1.1, force: 1.3, bounce: 1 } }, WHEN = [['hover', 'Hover'], ['press', 'Press'], ['focus', 'Focus'], ['change', 'Change'], ['busy', 'Busy'], ['view', 'In view'], ['always', 'Always']], USUAL = ['hover', 'press', 'focus', 'change', 'busy'];
@@ -34,7 +34,7 @@ export function Inspector({ name, weight, size, color, play, onPlay, rate, onRat
   const svg = () => still(rest.current, size, color), png = () => { const px = Math.max(512, size), im = new Image(); im.onload = () => { const c = Object.assign(document.createElement('canvas'), { width: px, height: px }); c.getContext('2d').drawImage(im, 0, 0, px, px); c.toBlob(b => save(`${name}-${w}.png`, b)); }; im.src = 'data:image/svg+xml,' + encodeURIComponent(still(rest.current, px, color || '#000')); };
   const held = both && at !== null && filling.current ? filling.current[+back].at(at) : null;
   return <div className="inspector">
-    <header><div><h2>{name}</h2><p>{CATEGORIES.find(c => c.id === category)?.label}</p></div>{onClose && <Button className="icon-button" aria-label="Close" onClick={onClose}><XIcon size={20} /></Button>}</header>
+    <header><div><h2>{name}</h2><p>{CATEGORIES.find(c => c.id === category)?.label}</p></div><a className="icon-button" href={`/icons/${name}`} aria-label={`Page of ${name}`} title="Open its page"><ArrowSquareOutIcon size={20} /></a>{onClose && <Button className="icon-button" aria-label="Close" onClick={onClose}><XIcon size={20} /></Button>}</header>
     <div className="hold" ref={hold}><Button className="stage" aria-label={w === 'fill' ? 'Empty the icon' : 'Fill the icon'} onClick={() => both ? go() : turn(w === 'fill' ? base.current : 'fill')} style={color ? { color } : undefined}>
       <Icon key={name} size={148} weight={w} trigger={when.length && !held ? when : false} motion={pace} score={changed ? score : undefined} progress={both ? undefined : at ?? undefined} style={held ? { visibility: 'hidden' } : undefined} />{held && <svg width="148" height="148" viewBox="0 0 256 256" fill="currentColor" style={{ overflow: 'visible' }} dangerouslySetInnerHTML={{ __html: held }} />}
       <small>{w === 'fill' ? `${TAP} to empty` : `${TAP} to fill`}</small>

@@ -1,10 +1,9 @@
 // The catalogue: every icon by name, with its component, category and search words. CATALOG is written by tools/site.mjs from Phosphor's own list.
-import * as Fluid from 'phosphor-fluid'; import { CATALOG } from './catalog.local.js';
+import * as Fluid from 'phosphor-fluid'; import { CATALOG } from './catalog.local.js'; import { LABELS } from './labels.js';
 export const ICONS = CATALOG.map(([name, pascal, category, words]) => ({ name, component: pascal + 'Icon', Icon: Fluid[pascal + 'Icon'], category, words }));
 export const BY_NAME = new Map(ICONS.map(i => [i.name, i]));
 export const say = name => name.replace(/-/g, ' ');
 const LOOKS = { arrows: 'arrow-right', brand: 'github-logo', commerce: 'shopping-bag', communication: 'chat-circle', design: 'palette', development: 'code', education: 'graduation-cap', finance: 'coins', games: 'game-controller', health: 'heartbeat', map: 'map-pin', media: 'play-circle', office: 'briefcase', people: 'user', security: 'shield-check', system: 'gear', time: 'clock', weather: 'cloud-sun' };
-const LABELS = { brand: 'Brands', map: 'Maps & travel', system: 'Interface', weather: 'Weather & nature' };
 export const CATEGORIES = Object.keys(LOOKS).map(id => ({ id, label: LABELS[id] || id[0].toUpperCase() + id.slice(1), icon: BY_NAME.get(LOOKS[id]).Icon, count: ICONS.filter(i => i.category === id).length }));
 // What people look for first comes first.
 const FIRST = 'house magnifying-glass heart star bell user users gear list x check plus minus info question warning check-circle x-circle arrow-left arrow-right arrow-up arrow-down caret-left caret-right caret-up caret-down arrow-clockwise download-simple upload-simple copy arrow-square-out dots-three funnel sliders-horizontal list-bullets sign-in sign-out power envelope-simple tray chat-circle-dots paper-plane-tilt phone calendar-dots clock camera image video-camera music-note play pause pulse headphones speaker-high folder file archive clipboard paperclip trash pencil-simple link share-network bookmark-simple tag map-pin globe compass cloud sun moon cloud-rain snowflake umbrella drop thermometer fire leaf flower shield-check lock key eye eye-slash credit-card wallet bag cpu gift map-trifold wrench rocket-launch lightning lightbulb sparkle wifi-high battery-high laptop device-mobile desktop'.split(' ');
