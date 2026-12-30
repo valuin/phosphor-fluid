@@ -88,7 +88,12 @@ Run `npm run build`, then the checks for the part you changed:
 | `src/score.js` | `node tools/notation-check.mjs` | it says `0 problems` |
 | `src/react/` | `node tools/pixels-check.mjs` | it says `over 2% different: 0` |
 | | `node tools/sdk-check.mjs chromium` | it says `0 failed` |
+| React types or SDK exports | `node tools/sdk-types.mjs /path/to/typescript-project` | both Bundler and NodeNext report `OK` |
 | `src/listen.js` or `src/element.js` | `node tools/build.mjs && node tools/bindings-check.mjs` | no line says `FAIL`; it needs all three engines, see below |
+
+For the [SDK type check](docs/sdk.md#proof), point the command at a project with TypeScript and `@types/react` installed. It reads that project's tools and checks the package you just built.
+
+To compare editor latency, run `node bench/sdk-editor.mjs /path/to/before /path/to/after`. Each app needs its SDK version installed as `phosphor-fluid` and matching React types. The benchmark borrows the first app's TypeScript 5 or 6 language service. It checks diagnostics and hover after 80 edits per import style, all in memory. Repeat with the apps reversed to check for startup and load effects.
 
 GitHub runs the two checks for scores on every push and pull request. There are no automatic checks for `site/`, so try your change in `dist/site.html`.
 
