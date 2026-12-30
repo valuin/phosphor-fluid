@@ -24,6 +24,9 @@ const kept = at('dist/defs.json'), defs = process.argv.includes('--pack') ? JSON
     res[n] = d; });
   return [res]; }, 6)); writeFileSync(kept, JSON.stringify(defs));
 const put = (f, s) => writeFileSync(join(out, f), s), NOTE = '// Drawing: Phosphor Icons, MIT, https://phosphoricons.com\n', js = d => JSON.stringify(d).replace(/"([a-zA-Z]+)":/g, '$1:');
+
+// The same icon definitions feed individual JS files and shared TypeScript declarations.
+function emitIcons(put) {
 const b64 = (n, w) => 'data:image/svg+xml;base64,' + Buffer.from(official(n, w).replace('<svg ', '<svg width="20" height="20" ').replace(/<rect width="256" height="256" fill="none"\/>/, '<rect width="256" height="256" fill="#fff" rx="40"/>').replaceAll('currentColor', '#000')).toString('base64');
 for (const n of names) { const P = pascal(n), d = defs[n];
   put(`dist/csr/${P}.js`, `"use client";\n${NOTE}import { icon } from "../lib/base.js";\nexport const ${P}Icon = /*#__PURE__*/ icon("${P}", ${js(d)});\nexport { ${also(P)} };\n`);
@@ -32,10 +35,38 @@ for (const n of names) { const P = pascal(n), d = defs[n];
   const types = `import { Icon } from "../lib/types.js";\n/**\n * @regular ![](${b64(n, 'regular')})\n * @fill ![](${b64(n, 'fill')})\n * @score \`${score}\`\n */\nexport declare const ${P}Icon: Icon;\n/** @deprecated Use ${P}Icon */\nexport declare const ${P}: Icon;\n${OLD[P] ? `/** @deprecated Use ${P}Icon */\nexport declare const ${OLD[P]}Icon: Icon;\n` : ''}`; put(`dist/csr/${P}.d.ts`, types); }
 const all = dir => names.map(n => `export { ${pascal(n)}, ${pascal(n)}Icon${OLD[pascal(n)] ? `, ${OLD[pascal(n)]}Icon` : ''} } from "./${dir}${pascal(n)}.js";`).join('\n') + '\n';
 put('dist/index.js', `export { IconContext, IconBase } from "./lib/base.js";\nexport * as SSR from "./ssr/index.js";\n${all('csr/')}`); put('dist/ssr/index.js', `export { SSRBase } from "../lib/ssr.js";\n${all('')}`);
-put('dist/index.d.ts', `export type * from "./lib/types.js";\nexport { IconContext, IconBase } from "./lib/index.js";\nexport * as SSR from "./ssr/index.js";\n${all('csr/')}`); put('dist/ssr/index.d.ts', `export type * from "../lib/types.js";\nexport { SSRBase } from "../lib/index.js";\n${all('../csr/')}`);
+}
+
+// Both barrels share the same declarations. Sixteen per file keeps the root graph small
+// without making a single direct import load the whole catalogue.
+const groupSize = 16, groups = [];
+let iconCount = 0;
+emitIcons((file, text) => {
+  if (!file.endsWith('.d.ts')) return put(file, text);
+  const group = Math.floor(iconCount++ / groupSize);
+  // Keep one Icon import and all preview, score and deprecation comments.
+  const body = text.indexOf('\n') + 1;
+  groups[group] ??= text.slice(0, body);
+  groups[group] += text.slice(body);
+  // Re-export just this icon and its aliases, including historical names.
+  const members = Array.from(text.matchAll(/^export declare const (\w+):/gm), match => match[1]);
+  put(file, `export { ${members.join(', ')} } from "../types/${group}.js";\n`);
+});
+mkdirSync(join(out, 'dist/types'), { recursive: true });
+groups.forEach((text, i) => put(`dist/types/${i}.d.ts`, text));
+const icons = dir => groups.map((_, i) => `export * from "${dir}types/${i}.js";\n`).join('');
+put('dist/index.d.ts', `export type * from "./lib/types.js";\nexport { IconContext, IconBase } from "./lib/index.js";\nexport * as SSR from "./ssr/index.js";\n${icons('./')}`);
+put('dist/ssr/index.d.ts', `export type * from "../lib/types.js";\nexport { SSRBase } from "../lib/index.js";\n${icons('../')}`);
 // Plain modules, one per file, for the app's own bundler: no glue of ours between them.
 const LIB = { base: 'react/base', stage: 'react/stage', score: 'score', art: 'react/art', ssr: 'react/ssr', motion: 'react/motion', index: 'react/lib', listen: 'listen', player: 'player', become: 'become', cut: 'compile/cut' };
-for (const [f, src] of Object.entries(LIB)) put(`dist/lib/${f}.js`, (f === 'base' ? '"use client";\n' : '') + execFileSync('bun', ['build', '--no-bundle', '--minify', at(`src/${src}.js`)], { encoding: 'utf8' }).replace(/(["'])\.\.?\/(?:compile\/)?(\w+)\.js\1/g, '"./$2.js"'));
+// Transpile all modules together, retaining the source paths until we rewrite imports for dist/lib.
+const modules = at('dist/sdk-modules');
+execFileSync('bun', ['build', '--no-bundle', '--minify', '--root', at('src'), '--outdir', modules,
+  ...Object.values(LIB).map(src => at(`src/${src}.js`))]);
+for (const [file, src] of Object.entries(LIB)) {
+  const code = readFileSync(join(modules, `${src}.js`), 'utf8').replace(/(["'])\.\.?\/(?:compile\/)?(\w+)\.js\1/g, '"./$2.js"');
+  put(`dist/lib/${file}.js`, (file === 'base' ? '"use client";\n' : '') + code);
+}
 // For Jest and older tools that still use require(): everything in one file, as Phosphor does.
 put('dist/all.js', 'export * from "./index.js"; export { SSRBase } from "./lib/ssr.js"; export * from "./lib/motion.js";\n'); execFileSync('bun', ['build', join(out, 'dist/all.js'), '--outfile', join(out, 'dist/index.cjs'), '--format', 'cjs', '--minify-whitespace', '--minify-syntax', '--external', 'react'], { stdio: ['ignore', 'ignore', 'inherit'] }); unlinkSync(join(out, 'dist/all.js'));
 for (const f of ['types', 'index', 'motion']) copyFileSync(at(`src/react/${f}.d.ts`), join(out, `dist/lib/${f}.d.ts`)); for (const f of ['LICENSE', 'LICENSE-PHOSPHOR']) copyFileSync(at(f), join(out, f));
