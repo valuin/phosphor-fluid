@@ -1,4 +1,7 @@
-import type { ComponentPropsWithoutRef, ForwardRefExoticComponent, ReactElement, RefAttributes } from "react";
+import type { ForwardRefExoticComponent, ReactElement, SVGProps } from "react";
+
+// Keep declaration helpers private. Target is also a public icon name.
+export {};
 
 export type IconWeight = "thin" | "light" | "regular" | "bold" | "fill" | "duotone";
 
@@ -15,32 +18,59 @@ export interface Character {
   bounce?: number;
 }
 
-export type Move =
-  | "swing" | "tilt" | "strike" | "turn" | "lean" | "pop" | "dip" | "squash" | "pinch"
-  | "blink" | "slide" | "jab" | "shake" | "stretch" | "draw" | "flow";
-
 export type Point = [x: number, y: number];
 
-/** One movement of some parts of the drawing. */
-export interface Act {
-  move: Move | (string & {});
-  /** Part numbers. `[0, 2]` move together; `[[0], [1], [2]]` move in turn. Left out: the whole icon. */
-  parts?: number[] | number[][];
-  /** Degrees, percent or units of the 256 grid, depending on the move. `[x, y]` for slide, jab, shake and stretch. */
-  amount?: number | Point;
-  /** What it turns or grows around. */
-  at?: Point | Point[] | "mid" | "top" | "bottom" | "left" | "right";
+interface Timing {
   /** Share of the time, 0 to 100. */
   from?: number;
   to?: number;
+}
+
+interface Target extends Timing {
+  /** Part numbers. `[0, 2]` move together; `[[0], [1], [2]]` move in turn. Left out: the whole icon. */
+  parts?: number[] | number[][];
+  /** What it turns or grows around. */
+  at?: Point | Point[] | "mid" | "top" | "bottom" | "left" | "right";
   /** Only the outline, or only the filled drawing. */
   layer?: "line" | "fill";
 }
 
+type Amounts =
+  Record<"swing" | "tilt" | "strike" | "turn" | "lean" | "pop" | "dip" | "squash" | "pinch" | "blink", number>
+  & Record<"slide" | "jab" | "shake" | "stretch", Point>
+  & { flow: 1 | -1 };
+
+/** One built-in movement with the amount its name requires. */
+export interface MoveStep<Name extends keyof Amounts> extends Target {
+  move: Name;
+  amount: Amounts[Name];
+}
+
+/** Drawing in reverse uses -1. Forward drawing omits the amount. */
+export interface DrawStep extends Target {
+  move: "draw";
+  amount?: -1;
+}
+
+// One member per name keeps narrowing and Extract precise even when moves share an amount type.
+type Movement = { [Name in keyof Amounts]: MoveStep<Name> }[keyof Amounts] | DrawStep;
+
+export type Move = Movement["move"];
+
+/** Text can name a move registered on the icon or its surrounding IconContext. */
+export interface Act extends Target {
+  move: Move | (string & {});
+  /** Degrees, percent or units of the 256 grid. A pair gives a horizontal and a vertical amount. */
+  amount?: number | Point;
+}
+
+type Direction = "up" | "down" | "left" | "right" | "up-left" | "up-right" | "down-left" | "down-right" | Point;
+type Circular = "out" | "in" | "sweep" | "unsweep";
+
 /** The way the fill travels when `weight` changes to `fill`. */
-export interface Pour {
+export interface Pour extends Timing {
   move: "pour";
-  way: "up" | "down" | "left" | "right" | "up-left" | "up-right" | "down-left" | "down-right" | "out" | "in" | "sweep" | "unsweep" | Point;
+  way: Direction | Circular;
   at?: Point;
   /** A liquid edge. */
   wet?: true;
@@ -48,31 +78,64 @@ export interface Pour {
   through?: true;
   /** Land with this act, counted from 1. */
   on?: number;
-  from?: number;
-  to?: number;
 }
 
+/** Editable data returned by `parse`. Names are resolved when the icon plays. */
 export type Clause = Act | Pour;
+
+/** A straight fill can have a liquid edge but no pivot. */
+export interface LinearPour extends Pour {
+  way: Direction;
+  at?: never;
+}
+
+/** A radial fill or sweep can specify its pivot. */
+export interface CircularPour extends Pour {
+  way: Circular;
+  wet?: never;
+}
+
+/** A clause in an icon's own score. Narrow by `move` to read the amount or the fill route. */
+export type BuiltinClause = Movement | LinearPour | CircularPour;
+
+// Preserve primitive move names when making nested score data readonly. parse() stays editable.
+type ReadonlyData<T> = T extends string | number | boolean ? T : { readonly [K in keyof T]: ReadonlyData<T[K]> };
+
+/** Check built-ins with `satisfies Score`, or include local names with `Score<keyof typeof moves>`.
+ * `Score<string>` also accepts data parsed from text and names supplied by context. */
+export type Score<Custom extends string = never> = readonly ReadonlyData<
+  string extends Custom
+    ? Clause
+    : BuiltinClause | (Custom extends "pour" ? never : Act & { move: Custom })
+>[];
+
+/** A reusable edit of an icon's own score. The result can be a named score type. */
+export type ScoreEditor<Result extends Score<string> = Score> = (own: BuiltinClause[]) => Result;
 
 export interface CustomMove {
   clock: (u: number, bounce: number) => number;
   transform: (value: number, act: { amount: number; across: number; at: Point }) => string;
 }
 
-export interface MotionProps {
-  /** When it plays. Default: hover, press, focus and change. `false`: only from code. */
-  trigger?: Trigger | Trigger[] | (string & {}) | false;
+interface SharedMotion<Custom extends string> {
+  /** When it plays. Default: hover, press, focus, change and busy. `false`: only from code. */
+  trigger?: Trigger | readonly Trigger[] | false;
   /** How it plays. `false` keeps the icon still, as in Phosphor. */
   motion?: false | "calm" | "lively" | Character;
-  /** What it plays: a line of text, clauses, or a function from this icon's own clauses to yours. */
-  score?: string | Clause[] | ((own: Clause[]) => Clause[]);
-  /** Moves of your own, by name, for use in `score`. */
-  moves?: Record<string, CustomMove>;
-  /** 0 to 1: you hold the clock. */
-  progress?: number;
+  /** Moves of your own. The player reserves `pour` for the fill. */
+  moves?: Record<Custom, CustomMove> & { pour?: never };
 }
 
-export interface IconProps extends ComponentPropsWithoutRef<"svg">, RefAttributes<SVGSVGElement>, MotionProps {
+/** Pass the names of your custom moves to check a reusable preset. Icons also accept moves from context. */
+export type MotionProps<Custom extends string = string> = SharedMotion<Custom> & {
+  /** A line of text, clauses, or a function from this icon's own clauses to yours. */
+  score?: string | Score<Custom> | ScoreEditor<Score<Custom>>;
+  /** 0 to 1: you hold the clock. */
+  progress?: number;
+};
+
+// Keep the optional SVG attributes mapped. TypeScript can then check a props spread lazily.
+interface PhosphorProps extends Partial<SVGProps<SVGSVGElement>> {
   alt?: string;
   color?: string;
   size?: string | number;
@@ -80,7 +143,14 @@ export interface IconProps extends ComponentPropsWithoutRef<"svg">, RefAttribute
   mirrored?: boolean;
 }
 
-export type Icon = ForwardRefExoticComponent<IconProps>;
+/** Defaults for a region. Set `score` and `progress` on the individual icon. */
+export interface IconContextProps extends PhosphorProps, SharedMotion<string> {}
+export interface IconProps<Custom extends string = string> extends PhosphorProps, MotionProps<Custom> {}
+
+export interface Icon extends ForwardRefExoticComponent<IconProps> {
+  /** The original score on a moving icon. Static icons omit it. */
+  readonly score?: string;
+}
 
 export interface IconBaseProps extends IconProps {
   weights: Map<IconWeight, ReactElement>;
