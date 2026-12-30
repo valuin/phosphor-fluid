@@ -34,5 +34,5 @@ export function useFill(own) {
 }
 /** A row of places where one is chosen, and its icon is the filled one. own: [icon, word, extra]. */
 export function Places({ own, className, label, orientation, at, set, again, hand, size, children = o => <><span>{o[1]}</span>{o[2]}</> }) {
-  const f = useFill(own.map(o => o[0])); return <OneOf className={className} label={label} orientation={orientation} value={String(at)} onChange={v => { f.tell(+v, true); set(+v); }}>{own.map((o, i) => <One key={i} value={String(i)} onClick={i === at ? again : undefined} data-of={o[0]} data-hand={i === (at + 1) % own.length ? hand : undefined}>{f.icon(i, i === at, size)}{children(o)}</One>)}</OneOf>;
+  const f = useFill(own.map(o => o[0])); return <OneOf className={className} label={label} orientation={orientation} value={at} onChange={v => { f.tell(v, true); set(v); }}>{own.map((o, i) => <One key={i} value={i} onClick={i === at ? again : undefined} data-of={o[0]} data-hand={i === (at + 1) % own.length ? hand : undefined}>{f.icon(i, i === at, size)}{children(o)}</One>)}</OneOf>;
 }

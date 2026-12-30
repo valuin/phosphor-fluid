@@ -1,13 +1,13 @@
 // The movement of one icon as bars on a line of time, and the settings of the bar that is chosen.
 import { useEffect, useState } from 'react';
-import { MinusCircleIcon, PlusIcon } from 'phosphor-fluid'; import { format } from 'phosphor-fluid/motion'; import { Slider } from '@base-ui/react/slider'; import { Button, Check, Pick, Seg, Slider as Dial, Toggle, useMedia } from './ui.jsx';
+import { MinusCircleIcon, PlusIcon } from 'phosphor-fluid'; import { format, PIVOTED } from 'phosphor-fluid/dist/lib/score.js'; import { useMediaQuery } from '@base-ui/react/unstable-use-media-query'; import { Slider } from '@base-ui/react/slider'; import { Button, Check, Pick, Seg, Slider as Dial, Toggle } from './ui.jsx';
 
 // What each move does, a first amount for it, and how far its slider goes.
 const deg = (d, a = 60) => ({ d, lo: -a, hi: a, step: 1, unit: '°' }), pct = (d, lo = -60, hi = 80) => ({ d, lo, hi, step: 1, unit: '%' }), xy = d => ({ d, lo: -60, hi: 60, step: 1, unit: '', two: true });
 export const KIND = { swing: deg(16), tilt: deg(12), lean: deg(12), strike: deg(-18), turn: { ...deg(360, 720), step: 45 }, pop: pct(12), dip: pct(20), squash: pct(8), pinch: pct(16), blink: pct(80, 0, 100), slide: xy([0, -10]), jab: xy([14, 0]), shake: xy([8, 0]), stretch: xy([0, 20]), draw: { d: undefined }, flow: { d: 1, turn: true } };
 // How far a move goes in the lists, where it is drawn small: more than in the icon, or it could not be told from its neighbours.
 const BIG = { swing: 26, tilt: 22, lean: 20, strike: -32, turn: 360, pop: 28, dip: 34, squash: 24, pinch: 36, blink: 90, slide: [0, -44], jab: [44, 0], shake: [26, 0], stretch: [0, 48], flow: 1 };
-const PIVOTS = ['mid', 'top', 'bottom', 'left', 'right'], WAYS = ['up', 'down', 'left', 'right', 'up-left', 'up-right', 'down-left', 'down-right', 'out', 'in', 'sweep', 'unsweep'], ROUND = ['out', 'in', 'sweep', 'unsweep'];
+const PIVOTS = ['mid', 'top', 'bottom', 'left', 'right'], ROUND = ['out', 'in', 'sweep', 'unsweep'], WAYS = ['up', 'down', 'left', 'right', 'up-left', 'up-right', 'down-left', 'down-right', ...ROUND];
 const parts = c => c.parts ? c.parts.flat() : null, turns = c => Array.isArray(c.parts?.[0]);
 export const title = c => c.move === 'pour' ? 'fill' : c.move;
 
@@ -23,7 +23,7 @@ function Bar({ from, to, onChange, name, fixed }) {
 /** The icon itself doing one move, over and over with a rest between. */
 const Doing = ({ Icon, move, at, weight }) => <Icon size={26} weight={weight} trigger="always" motion={SLOW} score={format([{ move, at, amount: BIG[move], from: 0, to: 64 }])} />, SLOW = { tempo: .75 };
 /** The icon filling and emptying, by the given moves. */
-function Pouring({ Icon, acts }) { const [full, setFull] = useState(null), calm = useMedia('(prefers-reduced-motion: reduce)'); useEffect(() => { if (calm) return; const t = setTimeout(() => setFull(!full), full === null ? 200 : 1500); return () => clearTimeout(t); }, [full, calm]); return <Icon size={26} weight={full ? 'fill' : 'regular'} trigger="change" score={format(acts)} />; }
+function Pouring({ Icon, acts }) { const [full, setFull] = useState(null), calm = useMediaQuery('(prefers-reduced-motion: reduce)', {}); useEffect(() => { if (calm) return; const t = setTimeout(() => setFull(!full), full === null ? 200 : 1500); return () => clearTimeout(t); }, [full, calm]); return <Icon size={26} weight={full ? 'fill' : 'regular'} trigger="change" score={format(acts)} />; }
 
 /** One part of the drawing in colour, the rest pale. */
 function Part({ strokes, on }) { return <svg viewBox="0 0 256 256" aria-hidden="true">{strokes.map((s, i) => <g key={i} className={on === null || on === i ? 'lit' : undefined} dangerouslySetInnerHTML={{ __html: s }} />)}</svg>; }
@@ -49,7 +49,7 @@ export function Moves({ Icon, acts, own, strokes, chosen, onChoose, onChange, at
         <Amount c={c} set={amount => edit(chosen, { amount })} />
         <fieldset><legend>Parts</legend><div className="parts"><Toggle pressed={!c.parts} onPressedChange={() => replace(chosen, { ...strip(c, 'parts'), ...(Array.isArray(c.at?.[0]) ? { at: 'mid' } : {}) })}><Part strokes={strokes} on={null} /><span>All</span></Toggle>{strokes.length > 1 && strokes.map((_, n) => { const p = parts(c) || [], on = p.includes(n), next = on ? p.filter(x => x !== n) : [...p, n].sort((a, b) => a - b); return <Toggle key={n} aria-label={`Part ${n}`} pressed={on} onPressedChange={() => replace(chosen, { ...(next.length ? { ...c, parts: turns(c) && next.length > 1 ? next.map(x => [x]) : next } : strip(c, 'parts')), ...(Array.isArray(c.at?.[0]) ? { at: 'mid' } : {}) })}><Part strokes={strokes} on={n} /><span>{n}</span></Toggle>; })}</div></fieldset>
         {parts(c)?.length > 1 && <Seg label="Order" value={turns(c)} options={[[false, 'Together'], [true, 'One after another']]} onChange={t => replace(chosen, { ...c, parts: t ? parts(c).map(x => [x]) : parts(c), ...(Array.isArray(c.at?.[0]) ? { at: 'mid' } : {}) })} />}
-        {!['slide', 'jab', 'shake', 'blink', 'draw', 'flow'].includes(c.move) && <Pick label="Around" value={Array.isArray(c.at) ? 'own' : c.at || 'mid'} options={[...(Array.isArray(c.at) ? [['own', 'as drawn']] : []), ...PIVOTS.map(p => [p, p === 'mid' ? 'its middle' : p])]} show={v => <Doing Icon={Icon} move={c.move} at={v === 'own' ? Array.isArray(c.at[0]) ? c.at[0] : c.at : v} />} onChange={v => v !== 'own' && edit(chosen, { at: v })} />}
+        {PIVOTED.includes(c.move) && <Pick label="Around" value={Array.isArray(c.at) ? 'own' : c.at || 'mid'} options={[...(Array.isArray(c.at) ? [['own', 'as drawn']] : []), ...PIVOTS.map(p => [p, p === 'mid' ? 'its middle' : p])]} show={v => <Doing Icon={Icon} move={c.move} at={v === 'own' ? Array.isArray(c.at[0]) ? c.at[0] : c.at : v} />} onChange={v => v !== 'own' && edit(chosen, { at: v })} />}
         <Pick label="Shows in" value={c.layer || 'all'} options={[['all', 'outline and filled'], ['line', 'outline only'], ['fill', 'filled only']]} show={v => [['line', 'regular'], ['fill', 'fill']].map(([k, weight]) => v === 'all' || v === k ? <Doing key={k} Icon={Icon} move={c.move} weight={weight} /> : <Icon key={k} size={26} weight={weight} trigger={false} className="off" />)} onChange={v => replace(chosen, v === 'all' ? strip(c, 'layer') : { ...c, layer: v })} />
       </>}
       <Button className="add" onClick={() => remove(chosen)}><MinusCircleIcon size={16} />Remove {title(c)}</Button>

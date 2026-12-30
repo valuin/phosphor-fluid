@@ -13,15 +13,13 @@ export const WEIGHTS = [['regular', 'Regular'], ['thin', 'Thin'], ['light', 'Lig
 export const BOTH = 'both', FILLS = 'weight={on ? "fill" : "regular"}';
 const Half = () => <i className="half"><HeartIcon size={18} trigger={false} /><HeartIcon size={18} weight="fill" trigger={false} /></i>;
 
-export function useMedia(query) { const q = useMemo(() => matchMedia(query), [query]), [yes, set] = useState(q.matches); useEffect(() => { const f = () => set(q.matches); q.addEventListener('change', f); return () => q.removeEventListener('change', f); }, [q]); return yes; }
-
 /** Tabs with a mark behind the chosen one that travels to the next (.glide). Root and list are one element. */
 export const TabRow = ({ value, onChange, orientation, children, ...list }) => <Tabs.Root value={value} onValueChange={onChange} orientation={orientation} render={<Tabs.List {...list} />}>{children}<Tabs.Indicator className="glide" /></Tabs.Root>;
 /** A choice of which exactly one is on. It moves like tabs, but nothing opens, so a screen reader hears radio buttons and the arrow keys choose. */
 export const OneOf = ({ label, ...rest }) => <TabRow role="radiogroup" aria-label={label} activateOnFocus {...rest} />;
 export const One = props => <Tab render={(p, { active }) => <button {...p} role="radio" aria-checked={active} aria-selected={undefined} />} {...props} />;
 /** One of a few words, side by side. options: [value, text, icon]; a value may be anything. */
-export const Seg = ({ label, options, value, onChange, className = '' }) => <OneOf label={label} className={'seg ' + className} value={String(value)} onChange={v => onChange(options.find(o => String(o[0]) === v)[0])}>{options.map(([v, text, icon]) => <One key={String(v)} value={String(v)} aria-label={text}>{icon}<span>{text}</span></One>)}</OneOf>;
+export const Seg = ({ label, options, value = null, onChange, className = '' }) => <OneOf label={label} className={'seg ' + className} value={value} onChange={onChange}>{options.map(([v, text, icon]) => <One key={v} value={v} aria-label={text}>{icon}<span>{text}</span></One>)}</OneOf>;
 /** How fast the picture plays here, for a closer look. The icon itself stays as it is. */
 export const Playback = ({ rate, onRate }) => <Seg label="Playback speed" className="rates" value={rate} onChange={onRate} options={[.25, .5, 1, 1.25].map(r => [r, r + '×'])} />;
 export const WeightSeg = ({ value, onChange }) => <Seg label="Weight" className="weights" value={value} onChange={onChange} options={[...WEIGHTS.map(([w, text]) => [w, text, <HeartIcon key="i" size={18} weight={w} trigger="hover" />]), [BOTH, 'Regular to filled', <Half key="i" />]]} />;

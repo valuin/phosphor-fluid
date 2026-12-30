@@ -3,13 +3,12 @@
 
 /** Split a path into loops, each with an absolute start so it stands alone. */
 export function loops(d) {
-  const T = d.match(/[a-zA-Z]|-?(?:\d*\.\d+|\d+\.?)(?:e[-+]?\d+)?/gi), out = []; let i = 0, x = 0, y = 0, sx = 0, sy = 0, cmd = '', cur = null;
-  const N = { M: 2, L: 2, H: 1, V: 1, C: 6, S: 4, Q: 4, T: 2, A: 7 };
-  // arc flags may be glued to the next number ("0,01,8"), so arcs are re-read from the source text
-  const text = d.match(/[a-zA-Z][^a-zA-Z]*/g);
+  const N = { M: 2, L: 2, H: 1, V: 1, C: 6, S: 4, Q: 4, T: 2, A: 7 }, text = d.match(/[a-z][^a-z]*/gi), out = [];
+  let x = 0, y = 0, sx = 0, sy = 0, cur = null;
   for (const seg of text) {
-    cmd = seg[0]; const C = cmd.toUpperCase(), rel = cmd !== C; if (C === 'Z') { cur.d += 'Z'; x = sx; y = sy; continue; }
-    const v = []; let s = seg.slice(1); const re = /^[\s,]*([-+]?(?:\d*\.\d+|\d+\.?)(?:e[-+]?\d+)?)/i; while (s.trim()) { const k = v.length % 7; if (C === 'A' && (k === 3 || k === 4)) { const m = /^[\s,]*([01])/.exec(s); v.push(+m[1]); s = s.slice(m[0].length); } else { const m = re.exec(s); if (!m) { if (/^[\s,]*$/.test(s)) break; throw Error('path: ' + s.slice(0, 20)); } v.push(+m[1]); s = s.slice(m[0].length); } }
+    const C = seg[0].toUpperCase(), rel = seg[0] !== C; if (C === 'Z') { cur.d += 'Z'; x = sx; y = sy; continue; }
+    // Arc flags may be glued to the next number ("0,01,8"). Each takes exactly one digit.
+    const v = []; let s = seg.slice(1); while (s.trim()) { const flag = C === 'A' && [3, 4].includes(v.length % 7), m = (flag ? /^[\s,]*([01])/ : /^[\s,]*([-+]?(?:\d*\.\d+|\d+\.?))/).exec(s); if (!m && !flag) { if (/^[\s,]*$/.test(s)) break; throw Error('path: ' + s.slice(0, 20)); } v.push(+m[1]); s = s.slice(m[0].length); }
     const n = N[C]; let body = seg;
     for (let k = 0; k < v.length; k += n) { const p = v.slice(k, k + n);
       if (C === 'H') x = (rel ? x : 0) + p[0]; else if (C === 'V') y = (rel ? y : 0) + p[0]; else { x = (rel ? x : 0) + p[n - 2]; y = (rel ? y : 0) + p[n - 1]; }
