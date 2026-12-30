@@ -69,7 +69,7 @@ These are lab results: medians, headless Chrome 161 on an Apple laptop with its 
 npm install phosphor-fluid
 ```
 
-It has the same icons, names, types, props, `IconContext`, import paths and drawings as `@phosphor-icons/react`. Change the import:
+It keeps the icon names, drawings, SVG props, refs and per-icon imports from `@phosphor-icons/react`. Change the import:
 
 ```jsx
 import { HeartIcon } from "phosphor-fluid";
@@ -80,6 +80,8 @@ or leave your code alone and point the old name at the new package under `depend
 ```json
 "@phosphor-icons/react": "npm:phosphor-fluid"
 ```
+
+If you use Phosphor's individual `dist/lib` files, import `IconContext`, `IconBase` and `SSRBase` by name from `phosphor-fluid/lib` (or `@phosphor-icons/react/lib` with the alias).
 
 It needs React 16.8 or later.
 
@@ -106,7 +108,7 @@ Lines that both drawings share stay where they are, and the others travel to the
 
 ### When and how it moves
 
-Every prop below is optional. Set it on one icon, or on `IconContext` for a whole region.
+Every prop below is optional. Set `score` and `progress` on the icon. You can also share `trigger`, `motion` and `moves` across a region with `IconContext`.
 
 | Prop | What it sets | Values |
 | --- | --- | --- |
@@ -157,6 +159,8 @@ import { move, play } from "phosphor-fluid/motion";
 const moves = { hop: move([0, 1, -0.2, 0], (v, { amount }) => `translate(0 ${-amount * v})`) };
 <BellIcon moves={moves} score="all hop 30" />
 ```
+
+In TypeScript, use `satisfies Score` to check a list of moves. See [Reusing a score in TypeScript](docs/sdk.md#reusing-a-score-in-typescript) for custom moves and presets.
 
 `play` starts an icon from code. It takes the icon's `<svg>`, from a `ref`, and can change the weight on the way. Its promise resolves to `true` when the icon has finished, or `false` when another movement took over:
 

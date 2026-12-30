@@ -7,7 +7,7 @@ One sentence: **change the import, and the icons you already have start to move;
 | Framing | What it leads to |
 |---|---|
 | Build an animated icon library (the usual one) | A new API, a wrapper, an animation runtime, a migration nobody does |
-| Keep a contract | Same names, types, props, element, ref, paths and pixels as `@phosphor-icons/react`. Phosphor's own type file and renderer are the test |
+| Keep a contract | Same icon names, props, element, ref, icon paths and pixels as `@phosphor-icons/react`. Phosphor's own type file and renderer are the test |
 | The state is already there | People write `weight={active ? "fill" : "regular"}`. Motion is what happens between two values of `weight`. No new prop is needed for the most common case |
 | A score and its performer | *When* it plays, *how* it is played and *what* is played are separate things and get separate names |
 | A notation | One line of text a person or a model can read and write, with an exact data form behind it |
@@ -29,7 +29,7 @@ Research: people do best with an animation tool that offers presets, procedural 
     import { HeartIcon } from "phosphor-fluid";            // or alias the package, no code change at all
     <HeartIcon weight={liked ? "fill" : "regular"} />
 
-Everything below is optional, on the icon or on `IconContext` for a whole region.
+All five props are optional. `IconContext` shares `trigger`, `motion` and `moves` across a region. Set `score` and `progress` on the icon itself.
 
 | Prop | Question | Values |
 |---|---|---|
@@ -44,7 +44,53 @@ Everything below is optional, on the icon or on `IconContext` for a whole region
     <BellIcon score={s => s.map(c => c.move === "swing" ? { ...c, amount: 24 } : c)} />
     <BellIcon moves={{ hop: move([0, 1, -.2, 0], (v, { amount }) => `translate(0 ${-amount * v})`) }} score="all hop 30" />
 
-Text and data are the same thing: `parse(text)` and `format(clauses)` are exact inverses. A user's move gets what the built-in ones get: any time window, any part, press, and interruption without a jump, because the player carries over a move's number and not its drawing.
+`format(parse(text))` preserves every score shipped with the icons. `parse` also accepts custom names. The player looks them up when it plays the score, so a move can come from `IconContext`. Custom moves support the same timing, parts and interruptions as built-in moves.
+
+### Reusing a score in TypeScript
+
+Use `satisfies Score` to check a list of built-in moves. For a custom move, take the allowed names from the object that defines them.
+
+```tsx
+import { BellIcon } from "phosphor-fluid/Bell";
+import { move, type MotionProps, type Score } from "phosphor-fluid/motion";
+
+const moves = {
+  hop: move([0, 1, 0], (v, { amount }) => `translate(0 ${-amount * v})`),
+};
+const score = [
+  { move: "hop", amount: 20 },
+  { move: "pour", way: "up", on: 1 },
+] as const satisfies Score<keyof typeof moves>;
+
+const ring = { trigger: ["press", "focus"], moves, score } satisfies MotionProps<keyof typeof moves>;
+<BellIcon {...ring} />;
+```
+
+Use `IconProps<keyof typeof moves>` when a preset also includes SVG props. To change one movement across several icons, name the callback once. Each icon supplies its own `BuiltinClause[]`. Checking `move` gives you the right fields, including both coordinates of a slide and the direction of a pour.
+
+```tsx
+import { BellIcon } from "phosphor-fluid/Bell";
+import { HeartIcon } from "phosphor-fluid/Heart";
+import type { ScoreEditor } from "phosphor-fluid/motion";
+
+const doubleSwing: ScoreEditor = own => own.map(c =>
+  c.move === "swing" ? { ...c, amount: c.amount * 2 } : c
+);
+
+export function Alerts() {
+  return <><BellIcon score={doubleSwing} /><HeartIcon score={doubleSwing} /></>;
+}
+```
+
+If you export a helper from a library, TypeScript can name the result of a filter. For example, `own.find(c => c.move === "swing")` returns `MoveStep<"swing"> | undefined`. The other cases are `DrawStep`, `LinearPour` and `CircularPour`. You can import all four types from `phosphor-fluid/motion`.
+
+For custom moves, name the result with `type RingScore = Score<keyof typeof moves>` and use `ScoreEditor<RingScore>`. Keep constant presets and callbacks outside the component. With the same drawing and color, the player can reuse the prepared score as `progress` changes. A new callback or `moves` object on each render makes it prepare the score again.
+
+The package root exports all icons and the shared types. If you only need a few icons, the direct paths above let TypeScript read a small group of declarations for each. Get `IconContext` from `phosphor-fluid/lib` to keep the rest of the catalogue out of the program. Static icons omit `score`, so check for it before reading an icon's original score.
+
+An icon can use moves supplied by context, so its `score` prop accepts other names too. Use `satisfies Score` on the data to catch misspellings. For text, `parse` returns editable clauses. It can read a line with an unknown name or the wrong number of coordinates, so a successful parse alone doesn't guarantee that the line will play.
+
+Use one trigger name, an array of names, or `false`. For a combined trigger, write `trigger={["hover", "press"]}`. A keyframe literal needs at least two frames and must start and end at zero. Arrays built at runtime still go through the endpoint checks in `move`.
 
 ## Decisions
 
@@ -60,13 +106,16 @@ Text and data are the same thing: `parse(text)` and `format(clauses)` are exact 
 
 ## Proof
 
+After building, run `node tools/sdk-types.mjs /path/to/typescript-project` with a project that has TypeScript and `@types/react` installed. The check uses its compiler and React types to test this build's public imports, every shipped score, and examples that must fail to type-check. It leaves the supplied project unchanged. The [type design notes](research/sdk-types.md) explain the boundaries and the package checks.
+
 | Claim | Test | Result |
 |---|---|---|
-| Same names and types | every export; our types put where theirs stood, two TypeScript resolution modes | all 3,000+ names, 0 type errors |
-| Same markup around the drawing | 17,010 combinations of props and context, server-rendered | 0 differences |
+| Phosphor compatibility | Assign the root exports in both directions against `@phosphor-icons/react` 2.1.10 | 3,045 value exports, 0 type errors |
+| Public icon paths | Check per-icon declarations with Bundler and NodeNext | 6,048 paths resolved in each mode |
+| Server-rendered markup | 17,010 combinations of props and context for Bell and custom bases | Unchanged from the previous build. Compared with Phosphor, the moving Bell adds `data-fluid` to the SVG. |
 | Same drawing | 1,512 icons in six weights, 48 px, against Phosphor's files | 9,072 of 9,072 within 2% |
-| Same behaviour in a page | 51 interactions in Chromium, WebKit and Firefox | all pass |
-| Text equals data | 1,639 lines through `parse` and `format` | 0 differences |
+| Same behaviour in a page | 54 checks each in Chromium, WebKit and Firefox | all pass |
+| Text equals data | 1,635 lines through `parse` and `format` | 0 differences |
 
 Download for an app's icons, KB gzipped, React left out (`bench/package-size.mjs`; control `@phosphor-icons/react` 2.1.10):
 
