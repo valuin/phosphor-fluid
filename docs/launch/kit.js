@@ -1,5 +1,5 @@
 // What the launch film is made of: icons held at a moment, words, drawing guides, a pointer.
-import { Player } from '../../dist/package/dist/lib/stage.js'; import { COLORS } from '../../site/logo.js';
+import { action, between } from '../../site/between.js'; import { COLORS } from '../../site/logo.js';
 const NS = 'http://www.w3.org/2000/svg'; export const { red: RED } = COLORS, INK = '#1b1b19', PAGE = '#fcfbf9', SOFT = '#8d8980', TINT = '#fdeee0';
 export const stage = document.querySelector('#stage'), clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), mix = (a, b, u) => a + (b - a) * u, at = (t, a, d) => clamp((t - a) / d);
 export const out = u => 1 - (1 - u) ** 4, inout = u => u < .5 ? 8 * u ** 4 : 1 - 8 * (1 - u) ** 4, spring = u => u <= 0 ? 0 : u >= 1 ? 1 : 1 - Math.exp(-6.5 * u) * Math.cos(9 * u) * (1 - u ** 6);
@@ -7,18 +7,11 @@ export const rgb = c => [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16)), ble
 export const el = (parent, css = '', html = '', cls = '') => { const e = document.createElement('div'); e.style.cssText = css; e.innerHTML = html; if (cls) e.className = cls; parent.append(e); return e; };
 
 /* icons held at a moment */
-let count = 0; const named = s => { const k = 'b' + ++count; return s.replace(/(id="|href="#|url\(&quot;#|url\(#)(a[gs]\w+)/g, `$1${k}$2`); };
-const place = () => { const svg = document.createElementNS(NS, 'svg'), g = document.createElementNS(NS, 'g'); svg.setAttribute('viewBox', '0 0 256 256'); svg.style.cssText = 'position:fixed;left:-999px;top:0;width:240px;height:240px'; svg.append(g); document.body.append(svg); return g; };
-const drawn = w => w === 'fill' || w === 'duotone' ? 'regular' : w;
-/** An icon doing its own action on the way from one weight to another, or within one. */
-const act = (n, from, to) => { const g = place(), live = { g, d: defs[n], weight: from, ink: 'currentColor', p: {} }, p = new Player(live); p.dress(drawn(from)); p.rest(); if (from !== to) { live.weight = to; p.look = to === 'fill' ? 1 : 0; } p.begin('play'); return s => { p.paint(clamp(s) * p.c.ms); return named(g.innerHTML); }; };
-/** One icon on its way to another. */
-const turn = (a, b, weight) => { const g = place(), make = n => { const p = new Player({ g, d: defs[n], weight, ink: 'currentColor', p: {} }); p.dress(drawn(weight)); return p; }, from = make(a); from.rest(); const start = g.innerHTML, p = make(b); p.become(p.icon, from); p.stop(); const swap = p.swap; return s => { if (s <= 0) return named(start); if (s >= 1 || !swap) return named(p.art()); swap.paint(s); return named(g.innerHTML); }; };
-const made = new Map(), kept = (k, f) => made.get(k) ?? made.set(k, f()).get(k);
+const made = new Map(), kept = (k, f) => made.get(k) ?? made.set(k, f().at).get(k);
 /** An icon on the page. show(cue, moment): the cue is made the first time it is needed. */
 export const icon = (parent, size, css = '') => { const svg = document.createElementNS(NS, 'svg'); svg.setAttribute('viewBox', '0 0 256 256'); svg.setAttribute('width', size); svg.setAttribute('height', size); svg.setAttribute('fill', 'currentColor'); svg.style.cssText = 'display:block;overflow:visible;flex:none;' + css; parent.append(svg); let was;
-  svg.show = (n, from, to, s) => { const k = `${n} ${from} ${to} ${s = clamp(s)}`; if (k !== was) svg.innerHTML = kept(`${n} ${from} ${to}`, () => act(n, from, to))(s), was = k; };
-  svg.turn = (a, b, w, s) => { const k = `${a}>${b} ${w} ${s = clamp(s)}`; if (k !== was) svg.innerHTML = kept(`${a}>${b} ${w}`, () => turn(a, b, w))(s), was = k; };
+  svg.show = (n, from, to, s) => { const k = `${n} ${from} ${to} ${s = clamp(s)}`; if (k !== was) svg.innerHTML = kept(`${n} ${from} ${to}`, () => action(defs[n], from, to))(s), was = k; };
+  svg.turn = (a, b, w, s) => { const k = `${a}>${b} ${w} ${s = clamp(s)}`; if (k !== was) svg.innerHTML = kept(`${a}>${b} ${w}`, () => between(defs[a], defs[b], w))(s), was = k; };
   /** plays: moments at which it changes over, outline first. */
   svg.beat = (n, t, plays, len = 1.8) => { const i = plays.findLastIndex(p => t >= p); if (i < 0) return svg.show(n, 'regular', 'fill', 0); const s = at(t, plays[i], len); i % 2 ? svg.show(n, 'fill', 'regular', s) : svg.show(n, 'regular', 'fill', s); };
   return svg; };
