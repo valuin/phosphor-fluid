@@ -1,6 +1,6 @@
 {
   "name": "phosphor-fluid",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "private": true,
   "description": "Phosphor icons, in motion. One line of data per icon, one small player.",
   "type": "module",
