@@ -18,23 +18,20 @@ export const CLOCK = {
   strike: hit, jab: hit, turn: (u, b) => step(u, b * .6), flow: u => smooth(u), draw: u => u < .3 ? smooth(u / .3) : 1 + smooth((u - .3) / .7),
 };
 // draw runs 0..2 and turn/flow run 0..1; both ends look the same, so a leftover is measured to the nearest end.
-const LAPS = { draw: 2, turn: 1, flow: 1 }, LIMIT = { pop: 60, dip: 95, squash: 40, pinch: 85 }, WIND = { swing: -.3, tilt: -.16, strike: -.2, lean: -.4, slide: -.16, jab: -.2, stretch: -.16, turn: -.04 };
+const LAPS = { draw: 2, turn: 1, flow: 1 }, SCALE = { pop: [60, 1], dip: [95, 0, -1], squash: [40, .7, -1], pinch: [85, -1, .18] }, WIND = { swing: -.3, tilt: -.16, strike: -.2, lean: -.4, slide: -.16, jab: -.2, stretch: -.16, turn: -.04 };
 
 function matrix([, m, a, b, x, y, , , , own], v) {
   if (!v) return '';
   if (own) return own(v, { amount: a, across: b, at: [x, y] });
-  const k = LIMIT[m] ? clamp(a * v, -LIMIT[m], LIMIT[m]) / 100 : 0, at = s => `translate(${x} ${y})${s}translate(${-x} ${-y})`;
-  switch (m) {
-    case 'swing': case 'tilt': case 'strike': case 'turn': return `rotate(${a * v} ${x} ${y})`;
-    case 'slide': case 'jab': case 'shake': return `translate(${a * v} ${b * v})`;
-    case 'lean': return at(`skewX(${-a * v})`);
-    case 'pop': return at(`scale(${1 + k})`);
-    case 'dip': return at(`scale(1 ${1 - k})`);
-    case 'squash': return at(`scale(${1 + k * .7} ${1 - k})`);
-    case 'pinch': return at(`scale(${1 - k} ${1 + k * .18})`);
-    case 'stretch': return at(`translate(${a * v / 2} ${b * v / 2})scale(${1 + Math.abs(a) * v / 40} ${1 + Math.abs(b) * v / 40})`);
-  }
-  return '';
+  const at = s => `translate(${x} ${y})${s}translate(${-x} ${-y})`, amount = a * v;
+  if (m === 'swing' || m === 'tilt' || m === 'strike' || m === 'turn') return `rotate(${amount} ${x} ${y})`;
+  if (m === 'slide' || m === 'jab' || m === 'shake') return `translate(${amount} ${b * v})`;
+  if (m === 'lean') return at(`skewX(${-amount})`);
+  if (m === 'stretch') return at(`translate(${amount / 2} ${b * v / 2})scale(${1 + Math.abs(a) * v / 40} ${1 + Math.abs(b) * v / 40})`);
+  if (!Object.hasOwn(SCALE, m)) return '';
+  // Maximum movement in percent and the effect on each axis. A single axis means uniform scale.
+  const [limit, horizontal, vertical] = SCALE[m], k = clamp(amount, -limit, limit) / 100;
+  return at(`scale(${1 + horizontal * k}${vertical === undefined ? '' : ' ' + (1 + vertical * k)})`);
 }
 // How the fill crosses the icon. pour = [route, x, y, from, to, wet, through]: 'go' travels along the direction x,y; 'out' grows from the point x,y, 'in' closes on it;
 // 'sweep' runs round it clockwise, 'unsweep' the other way. wet: a liquid edge. through: on the way back the fill leaves the way it was going instead of retreating.
@@ -67,8 +64,8 @@ const traced = c => c[1] === 'draw' || c[1] === 'flow', PRESS = [null, 'pop', -7
 // Icons at work take their steps in one frame. Styles are read when an icon is asked to move and the page is written here, so starting many costs one restyle.
 const work = new Set(); let raf;
 const frame = n => { raf = 0; for (const g of [...work]) try { g.step(n); } catch (e) { g.rest(); reportError(e); } if (work.size) raf ||= requestAnimationFrame(frame); };
-/** Write an attribute only when it changes. */
-const put = (e, k, v) => { const was = e.was ??= { transform: '', opacity: 1 }; if (was[k] !== v) e.setAttribute(k, was[k] = v); };
+/** Write only the parts of a pose that changed. */
+const put = (e, transform, opacity) => { const was = e.was ??= { transform: '', opacity: 1 }; if (transform !== was.transform) e.setAttribute('transform', was.transform = transform); if (opacity !== was.opacity) e.setAttribute('opacity', was.opacity = opacity); };
 
 export class Glyph {
   constructor(host, icon, look = 'outline', adopt = false) { this.host = host; this.icon = icon; this.look = LOOKS[look] || 0; this.level = settled(this.look); this.held = false; if (!adopt) this.rest(); }
@@ -98,7 +95,7 @@ export class Glyph {
   /** The filled drawing in parts that can move, the masks they are cut with, and which parts those are. */
   ink(id, on) {
     const { score, cut } = this.icon, box = document.createElementNS(NS, 'svg'); box.innerHTML = bare(this.icon.under || this.icon.line); // the outline the filled art was drawn over; it only differs for other weights
-    const shapes = [...box.children], ix = shapes.map((_, i) => i), inFill = on(2, ix), trace = i => score.some(c => LAPS[c[1]] && c[1] !== 'turn' && c[8] !== 1 && (!c[0] || c[0].includes(i)));
+    const shapes = [...box.children], ix = shapes.map((_, i) => i), inFill = on(2, ix), trace = i => score.some(c => traced(c) && c[8] !== 1 && (!c[0] || c[0].includes(i)));
     const look = (i, color, solid, width) => { const e = shapes[i].cloneNode(), dot = !e.hasAttribute('stroke'); e.removeAttribute('opacity'); for (const [k, v] of Object.entries({ fill: solid || dot ? color : 'none', stroke: color, 'stroke-width': dot ? width - 16 : width, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' })) e.setAttribute(k, v); e.dataset.f = i; return e.outerHTML; };
     const area = 'x="-256" y="-256" width="768" height="768"', white = `<rect ${area} fill="#fff"/>`; let masks = ''; const mask = (k, s) => { masks += `<mask id="${id}${k}" maskUnits="userSpaceOnUse" ${area}>${s}</mask>`; return `mask="url(#${id}${k})"`; };
     // Filled art: what stays, welded ink that moves (lifted out with masks), then loops that move exactly.
@@ -106,9 +103,10 @@ export class Glyph {
     const way = i => JSON.stringify(score.filter(c => c[8] !== 1 && (!c[0] || c[0].includes(i))).map(c => c.slice(1))), ways = ix.map(way), inked = ix.filter(i => !'-b'.includes(cut.look[i]));
     const still = inked.filter(i => !inFill[i]), sheet = (list, color, width, full = true) => list.map(i => look(i, color, full && solid(i), width)).join('');
     if (welded.length) fill = `<g ${mask('r', white + sheet(welded, '#000', LIFT) + sheet(still, '#fff', KEEP) + (cut.open ? `<path d="${cut.open}" fill="none" stroke="#000" stroke-width="17.5" stroke-linejoin="round"/>` + sheet(still, '#fff', KEEP, false) : ''))}>${art}</g>` + welded.map(i => { const near = inked.filter(j => ways[j] !== ways[i]); return `<g data-mf="${i}"><g ${mask('p' + i, sheet([i], '#fff', PIECE) + (near.length ? sheet(near, '#000', SPARE, cut.look[i] !== 'e') + (cut.look[i] === 'h' ? look(i, '#fff', true, 0) + sheet(near, '#000', SPARE - .5, false) + look(i, '#fff', false, 17) : look(i, '#fff', solid(i) || cut.look[i] === 'f', 17)) : ''))}>${art}</g></g>`; }).join('');
-    const loop = ([d, i, depth, shared], k) => { const hole = depth % 2, w = 16.5 / (sx || 1), near = shared ? cut.own.filter(o => o[0] === d && ways[o[1]] !== ways[i]).map(o => o[1]) : []; let s = `<path d="${d}"${hole ? ' fill="#000"' : ''}/>`; if (cut.badge) s = `<g transform="scale(${1 / sx} ${1 / sy})translate(${-tx} ${-ty})">${s}</g>`; if (shared || trace(i)) s = `<g ${mask('l' + k, look(i, '#fff', !hole, near.length && sx ? w * 2.2 : SHARE) + (near.length ? near.map(j => look(j, '#000', false, sx ? w * 1.1 : w)).join('') + look(i, '#fff', false, w) : ''))}>${s}</g>`; s = `<g data-mf="${i}">${s}</g>`; return cut.badge ? `<g transform="translate(${tx} ${ty})scale(${sx} ${sy})">${s}</g>` : s; };
-    const own = (cut.own || []).map((o, k) => [o[2], loop(o, k)]), at = d => own.filter(o => o[0] === d).map(o => o[1]).join('');
-    for (let d = 0, deep = Math.max(-1, ...own.map(o => o[0])); d <= deep; d++) { const s = at(d); if (s) fill = d % 2 ? `<g ${mask('h' + d, white + s)}>${fill}</g>` : fill + s; } // even depths are ink, odd depths cut everything under them
+    const layers = [];
+    cut.own?.forEach(([d, i, depth, shared], k) => { const hole = depth % 2, w = 16.5 / (sx || 1), near = shared ? cut.own.filter(o => o[0] === d && ways[o[1]] !== ways[i]).map(o => o[1]) : []; let s = `<path d="${d}"${hole ? ' fill="#000"' : ''}/>`; if (cut.badge) s = `<g transform="scale(${1 / sx} ${1 / sy})translate(${-tx} ${-ty})">${s}</g>`; if (shared || trace(i)) s = `<g ${mask('l' + k, look(i, '#fff', !hole, near.length && sx ? w * 2.2 : SHARE) + (near.length ? near.map(j => look(j, '#000', false, sx ? w * 1.1 : w)).join('') + look(i, '#fff', false, w) : ''))}>${s}</g>`; s = `<g data-mf="${i}">${s}</g>`;
+      layers[depth] = (layers[depth] || '') + (cut.badge ? `<g transform="translate(${tx} ${ty})scale(${sx} ${sy})">${s}</g>` : s); });
+    layers.forEach((s, d) => { fill = d % 2 ? `<g ${mask('h' + d, white + s)}>${fill}</g>` : fill + s; }); // even depths are ink, odd depths cut everything under them
     if (cut.gap) fill = `<g ${mask('g', white + cut.gap.map(([i]) => `<g data-mf="${i}">${look(i, '#000', false, 16)}</g>`).join(''))}>${fill}${cut.gap.map(([i, j]) => `<g data-mf="${j}"><g ${mask('b' + i, look(j, '#fff', true, 16))}>${look(i, this.icon.ink || 'currentColor', false, 24)}</g></g>`).join('')}</g>`; // a gap in a solid part: fill it in, cut it where the part is now
     fill = fill.replace(/<g mask="[^"]*">/g, '$&<path d="M-9,-9H265V265H-9Z" fill-opacity="0"/>'); // Firefox also cuts masked ink to its own box and thins the outer edge; a clear, larger box keeps it whole
     return [fill, masks, inFill];
@@ -139,10 +137,10 @@ export class Glyph {
     const any = i => shows(this.flow.from[i]) || shows(this.flow.to[i]) || drift[i].some(Boolean); this.steady = !this.moving && !drift.flat().some(Boolean); this.need = (any(0) || any(2)) | any(1) << 1 | !(this.steady && look === 1) << 2;
     this.left = Array.from({ length: n }, () => [0, 0]); const start = this.values(0), next = this.values(h); this.left = now.map(([x, v], i) => { const d = x - start[i], lap = LAPS[this.icon.score[i]?.[1]]; return [lap ? d - lap * Math.round(d / lap) : d, v - (next[i] - start[i]) * 1000 / h]; }); this.t = 0;
   }
-  /** Where everything in one layer stands: the whole and how much of it shows, then the same for each part. */
+  /** Where everything in one layer stands: the whole and how much of it shows, then the same for each part. Without n, just the whole. */
   pose(V, l, n) {
-    let all = matrix(PRESS, V[V.length - 1]), fade = 1; const T = Array(n).fill(''), F = Array(n).fill(1);
-    this.icon.score.forEach((c, i) => { if (c[8] === 3 - l || traced(c)) return; if (c[1] === 'blink') { const f = 1 - clamp(c[2] * V[i] / 100); c[0] ? c[0].forEach(p => { F[p] *= f; }) : fade *= f; return; } const x = matrix(c, V[i]); c[0] ? c[0].forEach(p => { T[p] += x; }) : all += x; });
+    let all = matrix(PRESS, V[V.length - 1]), fade = 1; const T = Array(n ?? 0).fill(''), F = Array(n ?? 0).fill(1);
+    this.icon.score.forEach((c, i) => { if (c[8] === 3 - l || traced(c) || c[0] && n === undefined) return; if (c[1] === 'blink') { const f = 1 - clamp(c[2] * V[i] / 100); c[0] ? c[0].forEach(p => { F[p] *= f; }) : fade *= f; return; } const x = matrix(c, V[i]); c[0] ? c[0].forEach(p => { T[p] += x; }) : all += x; });
     return [all, fade, T, F];
   }
   paint(t, clock = t) {
@@ -153,9 +151,9 @@ export class Glyph {
       part = on && (dry ? shows(band) : !whole(band)); if (g.on !== on) g.style.display = (g.on = on) ? '' : 'none'; if (part) path.setAttribute('d', edge(this.icon.pour || UP, this.icon.box, band, ph + (i !== 1), dry)); if (!g.cut !== !part) (g.cut = part) ? g.setAttribute('clip-path', url) : g.removeAttribute('clip-path'); });
     for (const l of [1, 2]) {
       if (l === 2 ? !shows(solid) && !shows(lip) : over) continue;
-      let [all, fade, T, F] = this.pose(V, l, S.part[l].length); S.layer[l].forEach(g => { put(g, 'transform', all); put(g, 'opacity', fade); });
-      if (l === 1 && S.own) { this.icon.score.forEach((c, i) => { if (c[0] || c[8] !== 2 || traced(c)) return; if (c[1] === 'blink') fade *= 1 - clamp(c[2] * V[i] / 100); else all += matrix(c, V[i]); }); put(S.own, 'transform', all); put(S.own, 'opacity', fade); } // a duotone with a stroke the outline does not have, and no word on the whole outline: it goes the way the filled drawing goes
-      S.part[l].forEach((g, i) => g.forEach(e => { put(e, 'transform', T[i]); put(e, 'opacity', F[i]); }));
+      const [all, fade, T, F] = this.pose(V, l, S.part[l].length); S.layer[l].forEach(g => put(g, all, fade));
+      if (l === 1 && S.own) { const [x, f] = this.pose(V, 2); put(S.own, x, f); } // a duotone with a stroke the outline does not have, and no word on the whole outline: it goes the way the filled drawing goes
+      S.part[l].forEach((g, i) => g.forEach(e => put(e, T[i], F[i])));
     }
     S.traces.forEach((list, i) => { if (list.length) ink(list, dash(this.icon.score[i], V[i])); });
     S.outer.forEach(m => m.setAttribute('x', (S.odd = !S.odd) ? -257 : -256)); // Chrome does not redraw a mask when a line in a mask inside it changes, so the outer one has to change too
@@ -172,7 +170,7 @@ export class Glyph {
   }
   slide(t) {
     const { l, all, parts, lines, touched } = this.slid, V = this.values(t), [T, F, P, Q] = this.pose(V, l, parts.length); this.t = t;
-    const set = (e, x, f) => { if (!touched.has(e)) { touched.add(e); if (e.hasAttribute('opacity')) e.own = +e.getAttribute('opacity'); } put(e, 'transform', x); put(e, 'opacity', f * (e.own ?? 1)); };
+    const set = (e, x, f) => { if (!touched.has(e)) { touched.add(e); if (e.hasAttribute('opacity')) e.own = +e.getAttribute('opacity'); } put(e, x, f * (e.own ?? 1)); };
     set(all, T, F); parts.forEach((p, i) => { if (P[i] || Q[i] !== 1 || p[0]?.was) p.forEach(e => set(e, P[i], Q[i])); });
     this.icon.score.forEach((c, i) => { if (traced(c) && c[8] !== 3 - l) (c[0] || lines.keys()).forEach(k => { if (!lines[k]) return; for (const e of lines[k]) if (!touched.has(e) || !e.hasAttribute('pathLength')) { touched.add(e); e.setAttribute('pathLength', 1); } ink(lines[k], dash(c, V[i])); }); });
   }
