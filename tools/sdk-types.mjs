@@ -13,13 +13,13 @@ const lines = icons.flatMap(icon => [icon.score, ...Object.values(icon.alt ?? {}
 const entry = fileURLToPath(new URL(`../dist/package/check-${process.pid}.tsx`, import.meta.url));
 writeFileSync(entry, `
 import { createRef, type ReactElement } from "react";
-import { ActivityIcon, IconContext, SSR, Target } from "phosphor-fluid";
+import { ActivityIcon, IconContext, PieIcon, SSR, Target, defineIcon } from "phosphor-fluid";
 import type { BuiltinClause, Icon, IconContextProps, IconProps, IconWeight, Move, ScoreEditor } from "phosphor-fluid";
 import { Bell, BellIcon } from "phosphor-fluid/Bell";
 import { HeartIcon } from "phosphor-fluid/dist/icons/Heart";
 import { BellIcon as Still } from "phosphor-fluid/dist/ssr/Bell";
 import { IconBase, IconContext as SharedContext, SSRBase } from "phosphor-fluid/lib";
-import { MOVES, format, move, parse, play, type MotionProps, type PlayOptions, type Score } from "phosphor-fluid/motion";
+import { MOVES, duration, format, move, parse, play, type MotionProps, type PlayOptions, type Score } from "phosphor-fluid/motion";
 
 const icons: Icon[] = [BellIcon, ActivityIcon, HeartIcon, SSR.BellIcon, Still, Target];
 // @ts-expect-error the score's internal target shape is not a public type
@@ -32,7 +32,27 @@ const context: typeof IconContext = SharedContext;
 const weights = new Map<IconWeight, ReactElement>([["bold", <path d="M0 0h9" />]]);
 <IconBase ref={ref} weights={weights} />;
 <SSRBase weights={weights} />;
-const options: PlayOptions = { weight: "fill", soft: true };
+// Drawings of your own.
+const ring = { name: "Ring", line: '<circle cx="128" cy="128" r="96" fill="none"/>' };
+const RingIcon: Icon = defineIcon(ring);
+<RingIcon ref={ref} size={24} trigger="change" weight="fill" score="all pop 10" />;
+<IconBase weights={{ ...ring, score: "all pop 10" }} />;
+// @ts-expect-error a drawing has a line
+defineIcon({ name: "Ring" });
+// @ts-expect-error a field that does not exist
+defineIcon({ name: "Ring", line: "", shade: "" });
+// A held change, its end and its length.
+<BellIcon from="regular" weight="fill" progress={0.4} onChangeEnd={() => {}} />;
+<BellIcon from={RingIcon} progress={0.4} />;
+// @ts-expect-error not a weight
+<BellIcon from="heavy" progress={0.4} />;
+const wait: number = duration("change", { tempo: 1.8 }) + duration("play", "calm");
+// @ts-expect-error neither a performance nor a change
+duration("swap");
+<PieIcon ref={ref} value={0.5} ring="dashed" size={24} motion="calm" />;
+// @ts-expect-error a pie shows a value
+<PieIcon />;
+const options: PlayOptions = { weight: "fill", soft: true, enter: true };
 const played: Promise<boolean> = play(ref.current, options);
 if (BellIcon.score !== undefined) format(parse(BellIcon.score));
 const parsed = parse("all hop 20");

@@ -1,7 +1,6 @@
 // One icon becomes another. Ink both drawings share stays where it is, a stroke that has moved goes there, one that is gone draws back, a new one is drawn. Filled shapes do the same by their edges.
 // What is left over is crossed once by the edge of the fill. A drawing that is the old one turned, turns. Everything is read from the page, so a change can start in the middle of anything, and nothing here is written per icon.
 import { NS, SHAPE, UP, bare, clamp, edge, settled, smooth, step } from './player.js';
-export const LENGTH = .45; // how long a change takes, in performances
 const GAP = 3, NEAR = 3.2, C = 128; // icon units between two points; how close counts as the same ink; the middle
 const mix = (a, b, t) => a + (b - a) * t, last = p => p.length / 2 - 1, spin = (x, y, a) => [x * Math.cos(a) - y * Math.sin(a), x * Math.sin(a) + y * Math.cos(a)];
 const at = (p, k) => { const i = Math.min(last(p) - 1, k | 0), t = k - i; return [mix(p[2 * i], p[2 * i + 2], t), mix(p[2 * i + 1], p[2 * i + 3], t)]; };
@@ -10,7 +9,7 @@ const span = ls => { const P = ls.flatMap(l => l.p), X = P.filter((_, i) => i % 
 const middle = p => { let x = 0, y = 0; for (let i = 0; i < p.length; i += 2) { x += p[i]; y += p[i + 1]; } return [2 * x / p.length, 2 * y / p.length]; };
 const make = (n, a = {}) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); return e; };
 
-// --- Reading. A stroke is { p: where it belongs, q: where it is now, w: its width, e: the element it came from, hole: how many shapes it lies in }.
+// --- Reading. A stroke is { p: where it belongs, q: where it is now, w: its width, cap: how its ends look, e: the element it came from, hole: how many shapes it lies in }.
 /** The lines of a drawn shape as points close together, one list for each piece. The browser can do this too, but measures the whole path again for every point. */
 export function trace(e) {
   const v = k => +(e.getAttribute(k) || 0), oval = (x, y, a, b) => `M${x - a} ${y}A${a} ${b} 0 1 1 ${x + a} ${y}A${a} ${b} 0 1 1 ${x - a} ${y}Z`, box = (x, y, w, h, q) => q ? `M${x + q} ${y}H${x + w - q}A${q} ${q} 0 0 1 ${x + w} ${y + q}V${y + h - q}A${q} ${q} 0 0 1 ${x + w - q} ${y + h}H${x + q}A${q} ${q} 0 0 1 ${x} ${y + h - q}V${y + q}A${q} ${q} 0 0 1 ${x + q} ${y}Z` : `M${x} ${y}H${x + w}V${y + h}H${x}Z`;
@@ -36,8 +35,8 @@ const PALE = '[opacity="0.2"],[opacity="0.3"]', shade = e => !!e.closest(PALE), 
 const read = (top, list) => list.map(e => {
   const own = e.transform.baseVal.consolidate()?.matrix || ONE, M = top.getScreenCTM().inverse().multiply(e.getScreenCTM()), s = getComputedStyle(e), k = Math.hypot(M.a, M.b), pale = shade(e), o = pale ? 1 : +(e.closest('[data-line]')?.getAttribute('opacity') ?? 1) * (e.closest('[data-ml]')?.getAttribute('opacity') ?? 1);
   if (!pale && s.stroke === 'none') { if (e.localName !== 'circle') return []; const b = e.getBBox(), c = { x: b.x + b.width / 2, y: b.y + b.height / 2 }; return [{ p: put(own, [c, c]), q: put(M, [c, c]), w: b.width * k, o, e }]; } // a dot is a line without length; anything else without a line is not ink, like the empty square every official file starts with
-  const [l] = trace(e), L = pale ? shut(l) : l, D = e.style.strokeDasharray.match(/[\d.]+/g)?.map(Number), z = -parseFloat(e.style.strokeDashoffset) || 0;
-  return (D ? [[z, z + D[0]], ...(D[2] ? [[z + D[0] + D[1], z + D[0] + D[1] + D[2]]] : [])] : [[0, 1]]).map(([a, b]) => { const P = walk(L, a, b); return { p: put(own, P), q: put(M, P), w: pale ? 0 : parseFloat(s.strokeWidth) * k, o, e, hole: 0 }; });
+  const [l] = trace(e), L = pale ? shut(l) : l, cap = shut(l) === l ? 'round' : s.strokeLinecap, D = e.style.strokeDasharray.match(/[\d.]+/g)?.map(Number), z = -parseFloat(e.style.strokeDashoffset) || 0; // cap: a closed line has no ends, but is drawn here as if it had
+  return (D ? [[z, z + D[0]], ...(D[2] ? [[z + D[0] + D[1], z + D[0] + D[1] + D[2]]] : [])] : [[0, 1]]).map(([a, b]) => { const P = walk(L, a, b); return { p: put(own, P), q: put(M, P), w: pale ? 0 : parseFloat(s.strokeWidth) * k, cap, o, e, hole: 0 }; });
 }).flat();
 const inside = ([x, y], p) => { let v = false; for (let i = 0, j = p.length - 2; i < p.length; j = i, i += 2) if (p[i + 1] > y !== p[j + 1] > y && x < (p[j] - p[i]) * (y - p[i + 1]) / (p[j + 1] - p[i + 1]) + p[i]) v = !v; return v; };
 /** The edges of a filled drawing, one closed line each. at(part): where a part of it is now. */
@@ -84,10 +83,10 @@ function turned(A, B, alike, led) {
   const a = astir(A, B), b = astir(B, A), mid = s => { const [x, y, X, Y] = span(s); return Math.hypot((x + X) / 2 - C, (y + Y) / 2 - C) < 18; }, is = (a, b) => m => covers(a, b, m) && covers(b, a, [m[0], m[2], m[1], m[3]]);
   if (!a.length || !b.length) return; const t = led ? is(a, b)(led.turn) && led.turn : mid(a) && mid(b) && TURNS.find(is(a, b)); if (t) return [t, a, b]; const f = !alike && FLIPS.find(is(A, B)); return f && [f, A, B];
 }
-/** What each stroke does. A: strokes of the old drawing, B: of the new one. area: they are the edges of filled shapes; 'shade': of the pale kind; 'live': caught on their way, so there is no old drawing left to cross. rest: how far the old drawing is still turned from where it belongs. led: the turn its lines make, for the shades behind them. */
-function plan(A, B, area, rest = 0, led) {
+/** What each stroke does. A: strokes of the old drawing, B: of the new one. area: they are the edges of filled shapes; 'shade': of the pale kind; 'live': caught on their way, so there is no old drawing left to cross. rest: how far the old drawing is still turned from where it belongs. led: the turn its lines make, for the shades behind them. same: one icon in two outline weights, which is never a turn. */
+function plan(A, B, area, rest = 0, led, same) {
   const share = r => r.reduce((v, l) => v + l.kept * last(l.p), 0) / r.reduce((v, l) => v + last(l.p), 1), all = (of, by) => of.flatMap(l => runs(l, by)), out = []; let old = all(A, B), now = all(B, A);
-  const alike = share(old) >= .35 && share(now) >= .35, turn = turned(A, B, alike || area === 'shade', led), free = r => r.filter(l => !l.kept), one = free(now)[0], two = free(old)[0];
+  const alike = share(old) >= .35 && share(now) >= .35, turn = !same && turned(A, B, alike || area === 'shade', led), free = r => r.filter(l => !l.kept), one = free(now)[0], two = free(old)[0];
   const stay = l => { const from = []; let off = 0, o = 1; for (let i = 0; i < l.p.length; i += 2) { const [, m, k] = near(l.p[i], l.p[i + 1], A, l.w), [x, y] = at(m.q, k); o = Math.min(o, m.o); off = Math.max(off, Math.hypot(x - l.p[i], y - l.p[i + 1])); from.push(x, y); } out.push({ ...l, still: off < NEAR && o > .95, o: [o, 1], w: [l.w, l.w], z: [0, .7], go: [from, l.p, 0, [0, 0], [0, 0]] }); };
   if (turn) {
     const [m, a, b] = turn, [k, l, n, o] = m, flat = k + o === 0 && !l; let angle = led ? led.angle : flat ? 0 : Math.atan2(n, k) - rest; const P = b.flatMap(l => l.p), [x0, y0, x1, y1] = span(b), lean = (x0 + y0 + x1 + y1) / 2 - 2 * C, [x, y] = middle(P), side = Math.abs(lean) > 2 ? lean : x + y - 2 * C; if (!flat && !led) { if (!l && !rest) angle = side < 0 ? Math.PI : -Math.PI; if (Math.abs(angle) > Math.PI + .01) angle -= Math.sign(angle) * 2 * Math.PI; } // half a turn goes back the way it came
@@ -126,8 +125,8 @@ export class Swap {
     this.unit = 1.5 * 256 / (top.getBoundingClientRect().width || 256); const plain = !was.mixed && was.solid === solid; let from = [old], to = [now]; this.box = [0, 0, 256, 256];
     if (plain && solid) { const A = was.edges || loops(top, was.icon, was.at); if (this.area(plan(A, loops(top, icon), was.edges ? 'live' : true, was.angle), now)) from = to = []; }
     if (plain && !solid) {
-      const A = [...(was.strokes || []), ...read(top, seen(old, false))], B = read(top, seen(now, false)), lines = plan(A, B, false, was.angle); this.angle = lines.angle; seen(old, false).forEach(e => e.remove());
-      const kept = new Set(B.filter(b => { const l = lines.list.filter(l => l.e === b.e); return l.length === 1 && l[0].still && l[0].p.length === b.p.length; }).map(b => b.e)), pen = make('g', { fill: 'none', stroke: this.ink, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }); // a stroke that stays as it is remains the official one
+      const A = [...(was.strokes || []), ...read(top, seen(old, false))], B = read(top, seen(now, false)), lines = plan(A, B, false, was.angle, undefined, icon.of && icon.of === was.icon.of); this.angle = lines.angle; const caps = new Set([...A, ...B].map(l => l.cap ?? 'round')); // ends both drawings agree on stay seen(old, false).forEach(e => e.remove());
+      const kept = new Set(B.filter(b => { const l = lines.list.filter(l => l.e === b.e); return l.length === 1 && l[0].still && l[0].p.length === b.p.length; }).map(b => b.e)), pen = make('g', { fill: 'none', stroke: this.ink, 'stroke-linecap': this.cap = caps.size === 1 ? [...caps][0] : 'round', 'stroke-linejoin': 'round' }); // a stroke that stays as it is remains the official one
       for (const l of lines.list) if (!kept.has(l.e)) { l.path = make('path'); pen.append(l.path); this.strokes.push(l); } B.forEach(b => kept.has(b.e) || b.e.remove()); top.append(pen); this.pen = pen;
       const one = es => es.every(e => !/m.*m/is.test(e.getAttribute('d'))), a = seen(old, true), b = seen(now, true); to = b;
       if (was.edges ? one(b) : a.length && b.length && !was.crossing && one([...a, ...b])) { const g = make('g', { opacity: b[0]?.closest(PALE).getAttribute('opacity') ?? .2 }); if (this.area(plan(was.edges || read(top, a), read(top, b), was.edges ? 'live' : 'shade', was.angle, lines.turn && lines), g, b)) { from = to = []; } } else if (!a.length && !b.length && !was.crossing) from = to = [];
@@ -149,7 +148,7 @@ export class Swap {
   }
   /** What shows at this moment, for the change that takes over. */
   state(host) {
-    const live = list => list.filter(l => l.path.style.display !== 'none').map(({ at: [q, w], go, hole = 0, o }) => ({ p: go ? go[1] : q, q, w, o: mix(...o, this.s), hole })), crossing = !!this.clips, left = this.angle ? this.angle * (step(clamp(this.s) ** 1.3, this.bounce) - 1) : 0; this.pen?.remove(); this.edges.forEach(l => l.path.remove()); // handed over as strokes, so not as drawings too
+    const live = list => list.filter(l => l.path.style.display !== 'none').map(({ at: [q, w], go, hole = 0, o }) => ({ p: go ? go[1] : q, q, w, cap: this.cap, o: mix(...o, this.s), hole })), crossing = !!this.clips, left = this.angle ? this.angle * (step(clamp(this.s) ** 1.3, this.bounce) - 1) : 0; this.pen?.remove(); this.edges.forEach(l => l.path.remove()); // handed over as strokes, so not as drawings too
     return { nodes: [...host.childNodes], solid: this.solid, mixed: this.solid && crossing, crossing, angle: left, strokes: live(this.strokes), edges: this.edges.length ? live(this.edges) : undefined };
   }
 }

@@ -38,6 +38,8 @@ All five props are optional. `IconContext` shares `trigger`, `motion` and `moves
 | `score` | what? | a line of text, a list of clauses, or a function from this icon's own clauses to new ones |
 | `moves` | with which moves? | your own, next to the built-in sixteen |
 | `progress` | who holds the clock? | 0 to 1: you do (scroll, drag, a timeline) |
+| `from` | the clock of what? | with `progress`: of the change from this weight or this icon, instead of the score |
+| `onChangeEnd` | is it done? | called once a change that a prop started has ended, or was skipped |
 
     <BellIcon motion={{ force: 1.4 }} />
     <BellIcon score="all swing 24 @128,32 ; 0 shake 20,0 10-100" />
@@ -45,6 +47,41 @@ All five props are optional. `IconContext` shares `trigger`, `motion` and `moves
     <BellIcon moves={{ hop: move([0, 1, -.2, 0], (v, { amount }) => `translate(0 ${-amount * v})`) }} score="all hop 30" />
 
 `format(parse(text))` preserves every score shipped with the icons. `parse` also accepts custom names. The player looks them up when it plays the score, so a move can come from `IconContext`. Custom moves support the same timing, parts and interruptions as built-in moves.
+
+### Your own drawings
+
+`defineIcon` takes a drawing and returns an icon component. `IconBase` takes the same drawing as `weights`, and still takes the `Map` of Phosphor's custom icons, which don't move.
+
+```tsx
+import { defineIcon } from "phosphor-fluid";
+
+export const FlagIcon = defineIcon({
+  name: "MyFlag",
+  line: '<path d="M56,224V40" fill="none"/><path d="M56,56H208L176,104L208,152H56" fill="none"/>',
+  fill: '<path d="M48,40a8,8,0,0,1,16,0v8H208a8,8,0,0,1,6.7,12.4L185.6,104l29.1,43.6A8,8,0,0,1,208,160H64v64a8,8,0,0,1-16,0Z"/>',
+  tone: '<path d="M56,56H208L176,104L208,152H56Z"/>',
+  score: "1 lean 8 @56,104 ; pour right on 1",
+});
+```
+
+| Field | What it holds | Left out |
+|---|---|---|
+| `name` | the name in messages and in React's tools | needed |
+| `line` | the regular outline | needed |
+| `score` | what it does | it stays still, and still changes into another icon |
+| `fill` | the filled drawing | `weight="fill"` shows the outline |
+| `tone` | the shade of the duotone, at 20% | the duotone is the outline |
+| `thin`, `light`, `bold` | other outlines, with the same parts in the same order | `line` with another stroke width |
+
+How to draw:
+
+- On a grid of 256 × 256.
+- As strokes with `fill="none"`, not as shapes that outline a stroke. Leave out color and stroke width; the icon sets them.
+- One element for each part that should move on its own, without groups. A score counts them from 0.
+- Start each line where it should start to be drawn. `draw -1` goes the other way.
+- If all open lines of two drawings end flat (`stroke-linecap="butt"`), they stay flat while one turns into the other. Otherwise the ends are round on the way.
+
+A field that is missing or can't be used is an error that names it. The parts of a filled drawing of your own don't move one by one; moves for `all` do reach it.
 
 ### Reusing a score in TypeScript
 

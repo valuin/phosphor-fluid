@@ -9,7 +9,7 @@ export async function browser(fn, engine = 'chromium') {
   try { const p = await b.newPage(); p.on('pageerror', e => console.log('PAGE ERROR', e.message)); p.on('console', m => m.type() === 'error' && console.log('PAGE', m.text())); return await fn(p, b); } finally { await b.close(); }
 }
 const plain = f => read(f).replace(/^import .*\n/gm, '').replace(/^export /gm, '');
-export const player = () => `const { LENGTH, Swap, shown } = (() => { ${plain('src/become.js')}; return { LENGTH, Swap, shown }; })();\n${plain('src/player.js')}`;
+export const player = () => `${plain('src/time.js')}\nconst { Swap, shown } = (() => { ${plain('src/become.js')}; return { Swap, shown }; })();\n${plain('src/player.js')}`;
 /** Split a list over several browsers at once and join the results in order. */
 export async function pooled(list, fn, n = 6, engine) { n = Math.min(n, +process.env.AG_BROWSERS || 3); // six writers share this machine
   const size = Math.ceil(list.length / n) || 1, parts = Array.from({ length: Math.ceil(list.length / size) }, (_, i) => list.slice(i * size, (i + 1) * size)); return (await Promise.all(parts.map(p => browser(page => fn(page, p), engine)))).flat(); }
