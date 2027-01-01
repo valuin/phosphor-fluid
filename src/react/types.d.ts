@@ -176,10 +176,3 @@ export interface IconDrawing {
   light?: string;
   bold?: string;
 }
-
-export interface PieIconProps extends PhosphorProps, Pick<SharedMotion<string>, "motion"> {
-  /** How much of the pie shows, 0 to 1. */
-  value: number;
-  /** The line around it. Default: solid. */
-  ring?: "solid" | "dashed";
-}

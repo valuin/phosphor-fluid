@@ -218,19 +218,6 @@ const RingIcon = defineIcon({
 
 The drawing rules and the other fields are in [docs/sdk.md](docs/sdk.md#your-own-drawings).
 
-### A pie that fills up
-
-`PieIcon` shows a share, from 0 to 1. A new `value` moves its edge from where it is now, and nothing else:
-
-```jsx
-import { PieIcon } from "phosphor-fluid";
-
-<PieIcon value={0.75} />
-<PieIcon value={0} ring="dashed" />
-```
-
-It takes `size`, `color`, `weight` (for the ring), `motion` and a ref like any icon. It doesn't have the other motion props.
-
 ## Contributing
 
 Is there an icon that should move differently? Its movement is one line of text, so it's a good first change. [CONTRIBUTING.md](CONTRIBUTING.md) shows how to set up the repo, change an icon and check the result.

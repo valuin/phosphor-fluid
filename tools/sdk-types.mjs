@@ -13,7 +13,7 @@ const lines = icons.flatMap(icon => [icon.score, ...Object.values(icon.alt ?? {}
 const entry = fileURLToPath(new URL(`../dist/package/check-${process.pid}.tsx`, import.meta.url));
 writeFileSync(entry, `
 import { createRef, type ReactElement } from "react";
-import { ActivityIcon, IconContext, PieIcon, SSR, Target, defineIcon } from "phosphor-fluid";
+import { ActivityIcon, IconContext, SSR, Target, defineIcon } from "phosphor-fluid";
 import type { BuiltinClause, Icon, IconContextProps, IconProps, IconWeight, Move, ScoreEditor } from "phosphor-fluid";
 import { Bell, BellIcon } from "phosphor-fluid/Bell";
 import { HeartIcon } from "phosphor-fluid/dist/icons/Heart";
@@ -49,9 +49,6 @@ defineIcon({ name: "Ring", line: "", shade: "" });
 const wait: number = duration("change", { tempo: 1.8 }) + duration("play", "calm");
 // @ts-expect-error neither a performance nor a change
 duration("swap");
-<PieIcon ref={ref} value={0.5} ring="dashed" size={24} motion="calm" />;
-// @ts-expect-error a pie shows a value
-<PieIcon />;
 const options: PlayOptions = { weight: "fill", soft: true, enter: true };
 const played: Promise<boolean> = play(ref.current, options);
 if (BellIcon.score !== undefined) format(parse(BellIcon.score));
