@@ -133,7 +133,7 @@ export type MotionProps<Custom extends string = string> = SharedMotion<Custom> &
   /** 0 to 1: you hold the clock. */
   progress?: number;
   /** With `progress`: hold the change from this weight, or from this icon, instead of the score. 0 is the old drawing, 1 the new one. */
-  from?: IconWeight | Icon;
+  from?: IconWeight | Icon | ValueIcon;
   /** Called when a change that a prop started has ended, also when it was skipped. When another change takes over, only that one's end counts. */
   onChangeEnd?: () => void;
 };
@@ -156,7 +156,19 @@ export interface Icon extends ForwardRefExoticComponent<IconProps> {
   readonly score?: string;
 }
 
+export interface ValueIconProps<Custom extends string = string> extends IconProps<Custom> {
+  /** The number the icon shows, 0 to 1. Give it `role="progressbar"` or `"meter"` and a label, and it tells screen readers too. */
+  value: number;
+}
+
+/** An icon that shows a number. */
+export interface ValueIcon extends ForwardRefExoticComponent<ValueIconProps> {
+  readonly score?: string;
+}
+
 export interface IconBaseProps extends IconProps {
+  /** For a drawing with a `value` line: 0 to 1. */
+  value?: number;
   weights: Map<IconWeight, ReactElement> | IconDrawing;
 }
 
@@ -167,7 +179,9 @@ export interface IconDrawing {
   line: string;
   /** What it does. Left out: it stays still, and still changes into another icon. */
   score?: string;
-  /** The filled drawing. Left out: the outline. */
+  /** What follows the number: a score played over 0 to 1 instead of over time, with the moves `draw`, `turn` and `slide`. The drawing is how the icon looks at 1. */
+  value?: string;
+  /** The filled drawing. Left out: the outline. With a `value`, mark each shape that follows with `data-part="…"`. */
   fill?: string;
   /** The shade of the duotone. */
   tone?: string;
@@ -175,11 +189,4 @@ export interface IconDrawing {
   thin?: string;
   light?: string;
   bold?: string;
-}
-
-export interface PieIconProps extends PhosphorProps, Pick<SharedMotion<string>, "motion"> {
-  /** How much of the pie shows, 0 to 1. */
-  value: number;
-  /** The line around it. Default: solid. */
-  ring?: "solid" | "dashed";
 }

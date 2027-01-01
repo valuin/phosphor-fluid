@@ -62,6 +62,8 @@ let uid = 0;
 const traced = c => c[1] === 'draw' || c[1] === 'flow', PRESS = [null, 'pop', -7, 0, 128, 128];
 // Icons at work take their steps in one frame. Styles are read when an icon is asked to move and the page is written here, so starting many costs one restyle.
 const work = new Set(); let raf;
+/** One more, or one less, that takes its steps with them: { step(now), rest() }. */
+export const join = (o, on = true) => { if (!on) return work.delete(o); work.add(o); raf ||= requestAnimationFrame(frame); };
 const frame = n => { raf = 0; for (const g of [...work]) try { g.step(n); } catch (e) { g.rest(); reportError(e); } if (work.size) raf ||= requestAnimationFrame(frame); };
 /** Write only the parts of a pose that changed. */
 const put = (e, transform, opacity) => { const was = e.was ??= { transform: '', opacity: 1 }; if (transform !== was.transform) e.setAttribute('transform', was.transform = transform); if (opacity !== was.opacity) e.setAttribute('opacity', was.opacity = opacity); };
@@ -192,7 +194,7 @@ export class Glyph {
     if (mode === 'play') this.held = false; this.begin(mode, enter, enter); const { act, flow } = this; this.go(Math.max(act ? act.end - act.at : 0, this.moving ? flow.end - flow.at : 0, act && !act.at ? 0 : 500)); // a leftover needs half a second to die away
     if (enter) this.step(this.start); // the page may be painted before the next frame, and must not show the finished line
   }
-  go(ms) { this.start = performance.now(); this.end = ms; work.add(this); raf ||= requestAnimationFrame(frame); }
+  go(ms) { this.start = performance.now(); this.end = ms; join(this); }
   step(n) {
     const t = Math.max(0, n - this.start); if (this.swap) { if (t < this.end) return this.swap.paint(t / this.end); this.rest(); return this.wait && this.run('play'); }
     if (this.fresh && !(this.fresh = false)) this.glide();

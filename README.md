@@ -218,18 +218,41 @@ const RingIcon = defineIcon({
 
 The drawing rules and the other fields are in [docs/sdk.md](docs/sdk.md#your-own-drawings).
 
-### A pie that fills up
+### Extra icons that show a number
 
-`PieIcon` shows a share, from 0 to 1. A new `value` moves its edge from where it is now, and nothing else:
+Use these for progress, a battery or a score. They are our own, drawn to match Phosphor, and have their own import:
 
 ```jsx
-import { PieIcon } from "phosphor-fluid";
+import { PieIcon } from "phosphor-fluid/extras";
 
-<PieIcon value={0.75} />
-<PieIcon value={0} ring="dashed" />
+<PieIcon value={3 / 4} />
 ```
 
-It takes `size`, `color`, `weight` (for the ring), `motion` and a ref like any icon. It doesn't have the other motion props.
+`value` goes from 0 (empty) to 1 (full). When it changes, the icon moves to the new amount from where it is.
+
+| Icon | For example |
+| --- | --- |
+| `PieIcon` | 3 of 4 tasks done |
+| `PieDashedIcon` | the same for a task that hasn't started |
+| `BatteryLevelIcon` | a battery, one bar for each quarter |
+| `GaugeLevelIcon` | speed, load or a score |
+
+They take every prop the other icons take, and turn into other icons too: swap a full `PieIcon` for a `CheckIcon` and one becomes the other.
+
+If the number isn't written next to the icon, say it to screen readers: `<PieIcon value={0.4} role="progressbar" aria-label="Upload" />`. The icon fills in the amount.
+
+Your own drawings can follow a number as well. Say which part follows, and draw the icon as it looks at 1:
+
+```jsx
+const ProgressRingIcon = defineIcon({
+  name: "ProgressRing",
+  line: '<path d="M128,32a96,96,0,1,1,-0.01,0" fill="none"/>',
+  value: "0 draw",
+});
+<ProgressRingIcon value={0.4} />
+```
+
+[docs/sdk.md](docs/sdk.md#drawings-that-show-a-number) has the details.
 
 ## Contributing
 

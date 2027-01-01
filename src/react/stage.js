@@ -1,5 +1,5 @@
 // Everything that moves. Loaded after the page: an icon is complete without it.
-import { Glyph, LOOKS, NS, SHAPE, settled } from '../player.js'; import { calm, manner, pace } from '../time.js'; import { specialise } from '../compile/cut.js'; import { art, count, esc, fill, full, WIDTH } from './art.js'; import { build, parse } from '../score.js';
+import { Glyph, LOOKS, NS, SHAPE, join, settled } from '../player.js'; import { LENGTH, calm, manner, pace } from '../time.js'; import { specialise } from '../compile/cut.js'; import { art, count, esc, fill, full, WIDTH } from './art.js'; import { build, parse } from '../score.js';
 export { PRESET } from '../time.js';
 const measure = (d, weight) => { let boxes; return parts => { // only asked for when a clause names no pivot, or a drawing does not say how far it reaches
   if (!boxes) { const s = document.createElementNS(NS, 'svg'); s.style.cssText = 'position:absolute;width:256px;height:256px;visibility:hidden;pointer-events:none'; s.setAttribute('viewBox', '0 0 256 256'); s.innerHTML = d[weight] || d.line; document.body.append(s);
@@ -26,7 +26,8 @@ export class Player extends Glyph {
   rest() { this.look = LOOKS[(this.live.old || this.live).weight] || 0; super.rest(); this.seeking = false; this.root.style.overflow = this.kept ?? ''; this.over?.(true); this.over = null; this.arrived?.(); }
   settle() { super.settle(); this.arrived?.(); }
   loose() { this.kept ??= this.root.style.overflow; this.root.style.overflow = 'visible'; }
-  art() { const l = this.live, { d, weight } = l.old || l; return art(d, weight, l.ink); }
+  art() { const l = this.live, { d, weight } = l.old || l; return art(d, weight, l.ink, l.shown); }
+  mount() { super.mount(); const { d, shown } = this.live; d.value?.put(this.host, shown); }
   open(inner) { this.loose(); this.host.drawn = ''; this.host.innerHTML = inner; return this.host; }
   cast(l) {
     this.loose(); const { host, look, icon: { duo, toneOf } } = this, line = host.lastElementChild, lines = [], put = (list, i, e) => i >= 0 && (list[i] ??= []).push(e); if (l === 1) [...line.children].forEach((e, j) => put(lines, look && duo ? duo[j] : j, e));
@@ -48,9 +49,26 @@ export class Player extends Glyph {
     const { live } = this, before = LOOKS[from.weight] || 0, after = LOOKS[live.weight] || 0, pours = from.d === live.d && before !== after; live.old = undefined; // the new drawing is laid out underneath
     if (!this.seeking || this.from?.d !== from.d || this.from.weight !== from.weight) {
       this.rest(); if (pours) { this.level = settled(before); this.soft = false; this.begin('play', true); }
-      else { const { icon } = this; this.icon = stage(from.d, WIDTH[from.weight] ? from.weight : 'regular', live.ink); this.look = before; this.host.drawn = ''; this.host.innerHTML = art(from.d, from.weight, live.ink); this.become(icon); if (!this.swap) return; }
+      else { const { icon } = this; this.icon = stage(from.d, WIDTH[from.weight] ? from.weight : 'regular', live.ink); this.look = before; this.host.drawn = ''; this.host.innerHTML = art(from.d, from.weight, live.ink, live.shown); this.become(icon); if (!this.swap) return; }
       this.stop(); this.seeking = true; this.from = from;
     }
     pours ? this.paint(at * this.c.ms, 0) : this.swap.paint(at);
   }
+}
+
+/** Carries the number an icon shows to a new one, like the needle of a good meter: it keeps its speed when the number changes on the way, never passes it, and is there within the length of a change. */
+export class Needle {
+  constructor(live) { this.live = live; this.speed = 0; }
+  go(to) {
+    const { live } = this; if (calm() || !live.g.getClientRects().length) { this.rest(); return this.end(to); }
+    if (this.to === undefined) this.last = performance.now(); this.to = to; this.pull = 8400 / (live.player.character().ms * LENGTH); // leaves .002 of the way
+    const far = to - live.shown, most = this.pull * far; this.speed = Math.min(Math.max(this.speed, Math.min(0, most)), Math.max(0, most)); join(this); // any faster and it would pass the number
+  }
+  step(now) {
+    const { live, to, pull } = this, t = Math.max(0, now - this.last) / 1000; this.last = Math.max(now, this.last); if (live.player?.swap) return; // one icon is turning into another, drawn for this number
+    const off = live.shown - to, c = this.speed + pull * off, fade = Math.exp(-pull * t), left = (off + c * t) * fade; this.speed = (this.speed - pull * c * t) * fade;
+    if (Math.abs(left) < .002) { this.rest(); this.end(to); } else live.show(to + left);
+  }
+  end(to) { const { live } = this; live.show(to); live.moving = false; live.tell(); }
+  rest() { join(this, false); this.to = undefined; this.speed = 0; }
 }
