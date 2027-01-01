@@ -1,6 +1,6 @@
-// The component behind every icon. Props, context, markup and ref are those of @phosphor-icons/react; trigger, motion, score, moves, progress, from and onChangeEnd are ours and optional.
+// The component behind every icon. Props, context, markup and ref are those of @phosphor-icons/react; trigger, motion, score, moves, progress, from, onChangeEnd and value are ours and optional.
 import { createContext, createElement as h, forwardRef, useContext, useEffect, useState } from 'react';
-import { complete, drawing } from './art.js'; import { HOST, glyphs, listen, waits } from '../listen.js';
+import { drawing } from './art.js'; import { HOST, glyphs, listen, waits } from '../listen.js';
 
 export const IconContext = createContext({ color: 'currentColor', size: '1em', weight: 'regular', mirrored: false });
 const ALL = ['hover', 'press', 'focus', 'change', 'busy'], filled = w => w === 'fill' || w === 'duotone', DYE = /\bfill-(?!opacity)/;
@@ -23,10 +23,10 @@ function origin(d, { from, progress, weight }) {
 const standin = (d, p) => p.progress < .5 ? origin(d, p) : undefined;
 /** One icon on the page: what React wants it to be, and the player that gets it there. */
 class Live {
-  constructor(d, p) { this.d = d; this.p = p; this.weight = p.weight; this.ink = p.ink; this.live = this; this.old = standin(d, p); this.box = g => g ? this.live.enter(g) : this.live.leave(); }
+  constructor(d, p) { this.d = d; this.p = p; this.weight = p.weight; this.ink = p.ink; this.live = this; this.shown = d.value?.share(p.value); this.old = standin(d, p); this.box = g => g ? this.live.enter(g) : this.live.leave(); }
   get when() { return this.p.motion === false || this.p.progress !== undefined ? [] : [].concat(this.p.trigger).join(' '); }
   /** What is on the page when nothing moves. */
-  get rests() { const { d, weight } = this.old || this; return drawing(d, weight, this.ink).__html; }
+  get rests() { const { d, weight } = this.old || this; return drawing(d, weight, this.ink, this.shown).__html; }
   get held() { return this.player?.held; }
   /** On the page, or back on it after React took it off for a moment. was: the icon that stood here. */
   // WebKit drops a click when the shape under the finger is replaced before release, so the svg takes it.
@@ -45,12 +45,19 @@ class Live {
   play(weight, soft, enter) { const now = weight || this.weight; if (!this.ready(now)) { if (weight) { this.weight = weight; this.still(); } return Promise.resolve(false); } this.weight = now; const { player } = this; if (player.seeking && player.swap) player.rest(); player.over?.(false); return new Promise(f => { player.over = f; player.play(now, soft, enter); }); }
   /** A prop brought another drawing. go: what moves it there; without it, or when nothing moves, the change is over at once. */
   change(go) { this.changing = false; go?.(); this.changing = !origin(this.d, this.p); if (!(this.player?.playing || this.player?.swap)) this.arrive(); }
-  arrive() { if (!this.changing) return; this.changing = false; queueMicrotask(() => this.p.onChangeEnd?.()); }
+  arrive() { if (this.changing) { this.changing = false; this.tell(); } }
+  /** Said once, when neither the drawing nor the number is still on its way. */
+  tell() { if (this.telling || this.changing || this.moving) return; this.telling = true; queueMicrotask(() => { this.telling = false; this.p.onChangeEnd?.(); }); }
+  /** The number this icon shows has changed, or what may move it has. */
+  aim() { const { d, p } = this, to = d.value.share(p.value), going = this.needle?.to ?? this.shown, may = p.motion !== false && this.when.includes('change');
+    if (to !== going && may && this.ready()) { this.moving = true; (this.needle ??= new stage.Needle(this)).go(to); } else if (to !== going || this.moving && !may) { this.needle?.rest(); this.show(to); this.moving = false; this.tell(); } }
+  show(v) { const { g } = this; this.shown = v; this.d.value.put(g, v); if (g.drawn) g.drawn = this.rests; }
   hold() { if (this.ready()) this.player.hold(); }
   drop() { this.player?.drop(); }
   busy() { this.set(this.p); }
   still() { if (this.player) return this.player.rest(); const { g, rests: now } = this; if (g.drawn !== now) g.innerHTML = g.drawn = now; }
-  set(p) {
+  set(p) { this.look(p); if (this.d.value) this.aim(); }
+  look(p) {
     const was = this.p, from = origin(this.d, p); if (!from && this.old && !this.player?.seeking && this.old.d === this.d) this.weight = this.old.weight; // let go before it began
     const turned = p.weight !== this.weight, dyed = p.ink !== this.ink; this.old = standin(this.d, p); this.p = p; this.ink = p.ink;
     if (turned && this.when.includes('change')) this.change(() => this.play(p.weight)); else if (turned || dyed) { this.weight = p.weight; this.still(); if (turned) this.change(); }
@@ -58,24 +65,13 @@ class Live {
     const wait = /always/.test(this.when) || this.when.includes('busy') && waits(this.svg); // from the first frame to the last, for as long as the prop says so
     if (p.progress === undefined && !wait) { if (was.progress !== undefined) this.still(); this.player?.busy(false); } else if (!this.ready()) { this.still(); load().then(() => stage && this.g.isConnected && this.set(this.p)); } else if (wait) this.player.busy(true); else this.player.seek(p.progress, from);
   }
-  destroy() { this.player?.over?.(false); this.player = this.player?.destroy(); }
+  destroy() { this.needle?.rest(); this.player?.over?.(false); this.player = this.player?.destroy(); }
 }
 
-function draw({ alt, color, size, weight, mirrored, children, weights: _, trigger, motion, score, moves, progress, from, onChangeEnd, ...rest }, ref, d) {
+export function draw({ alt, color, size, weight, mirrored, children, weights: _, trigger, motion, score, moves, progress, from, onChangeEnd, value, ...rest }, ref, d) {
   const { color: c = 'currentColor', size: s, weight: w = 'regular', mirrored: m = false, trigger: t = ALL, motion: how, score: __, moves: more, progress: ___, ...shared } = useContext(IconContext);
-  const p = { weight: weight ?? w, ink: rest.style?.fill ?? rest.fill ?? color ?? c, trigger: trigger ?? t, motion: motion ?? how, score, moves: moves ? more ? { ...more, ...moves } : moves : more, progress, from, onChangeEnd, dyed: DYE.test(rest.className) || DYE.test(shared.className) };
-  const [live] = useState(() => new Live(d, p)), [first] = useState(() => { const o = standin(d, p); return drawing(o?.d || d, o?.weight || p.weight, p.ink); }); useEffect(() => { live.sync(d, p); }); // React writes the drawing once; the player owns it afterwards
-  return h('svg', { ref, xmlns: 'http://www.w3.org/2000/svg', width: size ?? s, height: size ?? s, fill: color ?? c, viewBox: '0 0 256 256', transform: mirrored || m ? 'scale(-1, 1)' : undefined, 'data-fluid': '', ...shared, ...rest }, !!alt && h('title', null, alt), children, h('g', { ref: live.box, dangerouslySetInnerHTML: first }));
+  const p = { weight: weight ?? w, ink: rest.style?.fill ?? rest.fill ?? color ?? c, trigger: trigger ?? t, motion: motion ?? how, score, moves: moves ? more ? { ...more, ...moves } : moves : more, progress, from, onChangeEnd, value, dyed: DYE.test(rest.className) || DYE.test(shared.className) };
+  const [live] = useState(() => new Live(d, p)), [first] = useState(() => { const o = standin(d, p); return drawing(o?.d || d, o?.weight || p.weight, p.ink, live.shown); }); useEffect(() => { live.sync(d, p); }); // React writes the drawing once; the player owns it afterwards
+  return h('svg', { ref, xmlns: 'http://www.w3.org/2000/svg', width: size ?? s, height: size ?? s, fill: color ?? c, viewBox: '0 0 256 256', transform: mirrored || m ? 'scale(-1, 1)' : undefined, 'data-fluid': '', ...shared, ...d.value?.says(rest.role, value), ...rest }, !!alt && h('title', null, alt), children, h('g', { ref: live.box, dangerouslySetInnerHTML: first }));
 }
-const Moving = forwardRef((p, ref) => draw(p, ref, complete(p.weights)));
-
-const Plain = forwardRef(function IconBase({ alt, color, size, weight, mirrored, children, weights, trigger, motion, score, moves, progress, from, onChangeEnd, ...rest }, ref) {
-  const { color: c = 'currentColor', size: s, weight: w = 'regular', mirrored: m = false, trigger: _, motion: __, moves: ___, ...shared } = useContext(IconContext);
-  return h('svg', { ref, xmlns: 'http://www.w3.org/2000/svg', width: size ?? s, height: size ?? s, fill: color ?? c, viewBox: '0 0 256 256', transform: mirrored || m ? 'scale(-1, 1)' : undefined, ...shared, ...rest }, !!alt && h('title', null, alt), children, weights.get(weight ?? w));
-});
-/** Custom icons made for Phosphor hand over a Map of React elements. They work as they do there. Anything else is a drawing, as defineIcon takes it. */
-export const IconBase = forwardRef((p, ref) => h(p.weights instanceof Map ? Plain : Moving, { ...p, ref })); IconBase.displayName = 'IconBase';
-
 export function icon(name, d) { d.name = name; const C = forwardRef((p, ref) => draw(p, ref, d)); C.displayName = name + 'Icon'; C.score = d.score || undefined; drawings.set(C, d); return C; }
-/** An icon from your own drawing. Only name and line are needed. */
-export const defineIcon = d => icon(d?.name, complete(d));

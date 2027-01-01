@@ -14,9 +14,11 @@ const entry = fileURLToPath(new URL(`../dist/package/check-${process.pid}.tsx`, 
 writeFileSync(entry, `
 import { createRef, type ReactElement } from "react";
 import { ActivityIcon, IconContext, SSR, Target, defineIcon } from "phosphor-fluid";
-import type { BuiltinClause, Icon, IconContextProps, IconProps, IconWeight, Move, ScoreEditor } from "phosphor-fluid";
+import type { BuiltinClause, Icon, IconContextProps, IconProps, IconWeight, Move, ScoreEditor, ValueIcon } from "phosphor-fluid";
 import { Bell, BellIcon } from "phosphor-fluid/Bell";
 import { HeartIcon } from "phosphor-fluid/dist/icons/Heart";
+import { BatteryLevelIcon, PieIcon } from "phosphor-fluid/extras";
+import { PieIcon as StillPieIcon } from "phosphor-fluid/extras/ssr";
 import { BellIcon as Still } from "phosphor-fluid/dist/ssr/Bell";
 import { IconBase, IconContext as SharedContext, SSRBase } from "phosphor-fluid/lib";
 import { MOVES, duration, format, move, parse, play, type MotionProps, type PlayOptions, type Score } from "phosphor-fluid/motion";
@@ -49,6 +51,20 @@ defineIcon({ name: "Ring", line: "", shade: "" });
 const wait: number = duration("change", { tempo: 1.8 }) + duration("play", "calm");
 // @ts-expect-error neither a performance nor a change
 duration("swap");
+// Icons that show a number.
+const BarIcon: ValueIcon = defineIcon({ ...ring, value: "0 draw" });
+<BarIcon ref={ref} value={0.5} weight="fill" trigger="change" role="progressbar" aria-label="Upload" />;
+<PieIcon value={0.5} from={BatteryLevelIcon} progress={0.4} onChangeEnd={() => {}} />;
+<StillPieIcon value={0.5} size={24} />;
+<IconBase weights={{ ...ring, value: "0 draw" }} value={0.5} />;
+// @ts-expect-error it has to show something
+<PieIcon />;
+// @ts-expect-error a number, not text
+<PieIcon value="50%" />;
+// @ts-expect-error a bell shows no number
+<BellIcon value={0.5} />;
+// @ts-expect-error the extra icons are not among Phosphor's
+import { PieIcon as Missing } from "phosphor-fluid";
 const options: PlayOptions = { weight: "fill", soft: true, enter: true };
 const played: Promise<boolean> = play(ref.current, options);
 if (BellIcon.score !== undefined) format(parse(BellIcon.score));

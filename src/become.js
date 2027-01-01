@@ -35,7 +35,7 @@ const PALE = '[opacity="0.2"],[opacity="0.3"]', shade = e => !!e.closest(PALE), 
 const read = (top, list) => list.map(e => {
   const own = e.transform.baseVal.consolidate()?.matrix || ONE, M = top.getScreenCTM().inverse().multiply(e.getScreenCTM()), s = getComputedStyle(e), k = Math.hypot(M.a, M.b), pale = shade(e), o = pale ? 1 : +(e.closest('[data-line]')?.getAttribute('opacity') ?? 1) * (e.closest('[data-ml]')?.getAttribute('opacity') ?? 1);
   if (!pale && s.stroke === 'none') { if (e.localName !== 'circle') return []; const b = e.getBBox(), c = { x: b.x + b.width / 2, y: b.y + b.height / 2 }; return [{ p: put(own, [c, c]), q: put(M, [c, c]), w: b.width * k, o, e }]; } // a dot is a line without length; anything else without a line is not ink, like the empty square every official file starts with
-  const [l] = trace(e), L = pale ? shut(l) : l, cap = shut(l) === l ? 'round' : s.strokeLinecap, D = e.style.strokeDasharray.match(/[\d.]+/g)?.map(Number), z = -parseFloat(e.style.strokeDashoffset) || 0; // cap: a closed line has no ends, but is drawn here as if it had
+  const [l] = trace(e), L = pale ? shut(l) : l, cap = shut(l) === l && parseFloat(s.strokeWidth) < 32 ? 'round' : s.strokeLinecap, D = e.style.strokeDasharray.match(/[\d.]+/g)?.map(Number), z = -parseFloat(e.style.strokeDashoffset) || 0; // cap: a closed line has no ends, but is drawn here as if it had; one as wide as a pie is deep would bulge
   return (D ? [[z, z + D[0]], ...(D[2] ? [[z + D[0] + D[1], z + D[0] + D[1] + D[2]]] : [])] : [[0, 1]]).map(([a, b]) => { const P = walk(L, a, b); return { p: put(own, P), q: put(M, P), w: pale ? 0 : parseFloat(s.strokeWidth) * k, cap, o, e, hole: 0 }; });
 }).flat();
 const inside = ([x, y], p) => { let v = false; for (let i = 0, j = p.length - 2; i < p.length; j = i, i += 2) if (p[i + 1] > y !== p[j + 1] > y && x < (p[j] - p[i]) * (y - p[i + 1]) / (p[j + 1] - p[i + 1]) + p[i]) v = !v; return v; };
@@ -97,13 +97,13 @@ function plan(A, B, area, rest = 0, led, same) {
   if (area && area !== 'live' && alike && !twins && !(free(old).length === 1 && free(now).length === 1 && one.ring && two.ring && fit(two, one))) { const d = [...free(old), ...free(now)]; return d.length ? { box: span(d).map((v, i) => v + (i < 2 ? -8 : 8)) } : { list: [], same: true }; } // only the difference has to be crossed
   if (!alike || area) { old = all(A, []); now = all(B, []); } // a third in common, or it is another thing
   const size = l => last(l.p) + Math.hypot(middle(l.p)[0] - C, middle(l.p)[1] - C) / 60, big = (a, b) => size(b) - size(a), used = []; let gone = free(old).sort(big), fresh = free(now).sort(big); const kept = now.filter(l => l.kept); kept.forEach(stay);
-  const go = (a, b, f) => out.push({ e: b.e, hole: b.hole, w: [a.w, b.w], o: [a.o, 1], z: [0, .85], go: f.go });
+  const go = (a, b, f) => out.push({ e: b.e, hole: b.hole, cap: a.cap === b.cap ? b.cap : 'round', w: [a.w, b.w], o: [a.o, 1], z: [0, .85], go: f.go });
   for (const a of gone) { let top; for (const b of fresh) { const f = fit(a, b); if (f && (!top || f.cost < top[1].cost - .5)) top = [b, f]; } if (top) { go(a, ...top); fresh = fresh.filter(b => b !== top[0]); used.push([a, top[0]]); } }
   gone = gone.filter(a => !used.some(u => u[0] === a)); // then one closed shape may come apart into several, and several may close into one
   fresh = fresh.filter(b => { const u = b.ring && used.find(u => u[0].ring && fit(u[0], b)); if (u) go(u[0], b, fit(u[0], b)); return !u; }); gone = gone.filter(a => { const u = a.ring && used.find(u => u[1].ring && fit(a, u[1])); if (u) go(a, { ...u[1], e: null }, fit(a, u[1])); return !u; });
   // What is left withdraws into what stays, or is drawn out of it; a long one, or one with nothing to hold on to, along itself the way it is written.
-  const loose = (l, come) => { const n = last(l.p), p = come ? l.p : l.q, touch = k => near(...at(l.p, k), kept, 0, 9)[0] < 9, ends = l.a && l.b ? [[0, n / 2, 0], [n, n / 2, n]] : [[0, n, l.a ? 0 : l.b ? n : n * GAP > 215 ? 0 : n > 2 && touch(n / 2) ? n / 2 : touch(0) ? 0 : touch(n) ? n : 0]], mid = middle(p);
-    for (const [a, b, c] of ends) out.push({ e: come && l.e, hole: l.hole, ring: l.ring, w: come ? [0, l.w] : [l.w, 0], o: [l.o, l.o], z: come ? [.15, .95] : [0, .6], come, ...(n < 3 || area ? { grow: [p, mid] } : { cut: [p, Math.min(a, b), Math.max(a, b), c] }) }); };
+  const loose = (l, come) => { const n = last(l.p), p = come ? l.p : l.q, touch = k => near(...at(l.p, k), kept, 0, 9)[0] < 9, ends = l.a && l.b ? [[0, n / 2, 0], [n, n / 2, n]] : [[0, n, l.a || l.cap === 'butt' ? 0 : l.b ? n : n * GAP > 215 ? 0 : n > 2 && touch(n / 2) ? n / 2 : touch(0) ? 0 : touch(n) ? n : 0]], mid = middle(p);
+    for (const [a, b, c] of ends) out.push({ e: come && l.e, hole: l.hole, cap: l.cap, ring: l.ring, w: come ? [0, l.w] : [l.w, 0], o: [l.o, l.o], z: come ? [.15, .95] : [0, .6], come, ...(n < 3 || area ? { grow: [p, mid] } : { cut: [p, Math.min(a, b), Math.max(a, b), c] }) }); };
   gone.forEach(l => loose(l, false)); fresh.forEach(l => loose(l, true)); return { list: out };
 }
 
@@ -123,11 +123,11 @@ export class Swap {
     const { icon, look } = g, art = g.host.innerHTML, top = this.top = g.open(''), old = make('g'), now = make('g'), solid = this.solid = look === 1; this.look = look; now.innerHTML = art; top.append(old, now); old.append(...was.nodes); this.now = now; this.ink = icon.ink || 'currentColor'; this.strokes = []; this.edges = []; this.bounce = g.c.bounce * .55;
     const more = i => i.line.split('<').length, leaves = more(was.icon) > more(icon), [r, x, y] = (leaves ? was.icon : icon).pour || UP; this.route = !leaves ? [r, x, y] : r === 'go' ? [r, -x, -y] : [{ out: 'in', in: 'out', sweep: 'unsweep', unsweep: 'sweep' }[r], x, y]; // the drawing that has more leaves the way it came
     this.unit = 1.5 * 256 / (top.getBoundingClientRect().width || 256); const plain = !was.mixed && was.solid === solid; let from = [old], to = [now]; this.box = [0, 0, 256, 256];
-    if (plain && solid) { const A = was.edges || loops(top, was.icon, was.at); if (this.area(plan(A, loops(top, icon), was.edges ? 'live' : true, was.angle), now)) from = to = []; }
+    if (plain && solid && !icon.of?.value && !was.icon.of?.value) { /* a fill that shows a number is not the drawing its edges are read from */ const A = was.edges || loops(top, was.icon, was.at); if (this.area(plan(A, loops(top, icon), was.edges ? 'live' : true, was.angle), now)) from = to = []; }
     if (plain && !solid) {
-      const A = [...(was.strokes || []), ...read(top, seen(old, false))], B = read(top, seen(now, false)), lines = plan(A, B, false, was.angle, undefined, icon.of && icon.of === was.icon.of); this.angle = lines.angle; const caps = new Set([...A, ...B].map(l => l.cap ?? 'round')); seen(old, false).forEach(e => e.remove());
-      const kept = new Set(B.filter(b => { const l = lines.list.filter(l => l.e === b.e); return l.length === 1 && l[0].still && l[0].p.length === b.p.length; }).map(b => b.e)), pen = make('g', { fill: 'none', stroke: this.ink, 'stroke-linecap': this.cap = caps.size === 1 ? [...caps][0] : 'round', 'stroke-linejoin': 'round' }); // ends both drawings agree on stay; a stroke that stays as it is remains the official one
-      for (const l of lines.list) if (!kept.has(l.e)) { l.path = make('path'); pen.append(l.path); this.strokes.push(l); } B.forEach(b => kept.has(b.e) || b.e.remove()); top.append(pen); this.pen = pen;
+      const A = [...(was.strokes || []), ...read(top, seen(old, false))], B = read(top, seen(now, false)), lines = plan(A, B, false, was.angle, undefined, icon.of && icon.of === was.icon.of); this.angle = lines.angle; seen(old, false).forEach(e => e.remove());
+      const kept = new Set(B.filter(b => { const l = lines.list.filter(l => l.e === b.e); return l.length === 1 && l[0].still && l[0].p.length === b.p.length; }).map(b => b.e)), pen = make('g', { fill: 'none', stroke: this.ink, 'stroke-linejoin': 'round' }); // a stroke that stays as it is remains the official one
+      for (const l of lines.list) if (!kept.has(l.e)) { l.path = make('path', { 'stroke-linecap': l.cap ?? 'round' }); pen.append(l.path); this.strokes.push(l); } B.forEach(b => kept.has(b.e) || b.e.remove()); top.append(pen); this.pen = pen;
       const one = es => es.every(e => !/m.*m/is.test(e.getAttribute('d'))), a = seen(old, true), b = seen(now, true); to = b;
       if (was.edges ? one(b) : a.length && b.length && !was.crossing && one([...a, ...b])) { const g = make('g', { opacity: b[0]?.closest(PALE).getAttribute('opacity') ?? .2 }); if (this.area(plan(was.edges || read(top, a), read(top, b), was.edges ? 'live' : 'shade', was.angle, lines.turn && lines), g, b)) { from = to = []; } } else if (!a.length && !b.length && !was.crossing) from = to = [];
     }
@@ -148,7 +148,7 @@ export class Swap {
   }
   /** What shows at this moment, for the change that takes over. */
   state(host) {
-    const live = list => list.filter(l => l.path.style.display !== 'none').map(({ at: [q, w], go, hole = 0, o }) => ({ p: go ? go[1] : q, q, w, cap: this.cap, o: mix(...o, this.s), hole })), crossing = !!this.clips, left = this.angle ? this.angle * (step(clamp(this.s) ** 1.3, this.bounce) - 1) : 0; this.pen?.remove(); this.edges.forEach(l => l.path.remove()); // handed over as strokes, so not as drawings too
+    const live = list => list.filter(l => l.path.style.display !== 'none').map(({ at: [q, w], go, hole = 0, o, cap }) => ({ p: go ? go[1] : q, q, w, cap, o: mix(...o, this.s), hole })), crossing = !!this.clips, left = this.angle ? this.angle * (step(clamp(this.s) ** 1.3, this.bounce) - 1) : 0; this.pen?.remove(); this.edges.forEach(l => l.path.remove()); // handed over as strokes, so not as drawings too
     return { nodes: [...host.childNodes], solid: this.solid, mixed: this.solid && crossing, crossing, angle: left, strokes: live(this.strokes), edges: this.edges.length ? live(this.edges) : undefined };
   }
 }

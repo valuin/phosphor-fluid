@@ -89,6 +89,7 @@ Run `npm run build`, then the checks for the part you changed:
 | `src/score.js` | `node tools/notation-check.mjs` | it says `0 problems` |
 | `src/react/` | `node tools/pixels-check.mjs` | it says `over 2% different: 0` |
 | | `node tools/sdk-check.mjs chromium` | it says `0 failed` |
+| `src/react/value.js` or `src/extras.js` | `node tools/value-check.mjs chromium` | it says `0 failed` |
 | React types or SDK exports | `node tools/sdk-types.mjs /path/to/typescript-project` | both Bundler and NodeNext report `OK` |
 | `src/listen.js` or `src/element.js` | `node tools/build.mjs && node tools/bindings-check.mjs` | no line says `FAIL`; it needs all three engines, see below |
 
@@ -99,6 +100,18 @@ To compare editor latency, run `node bench/sdk-editor.mjs /path/to/before /path/
 GitHub runs the two checks for scores on every push and pull request. There are no automatic checks for `site/`, so try your change in `dist/site.html`.
 
 Browsers differ in how they draw, so a change to the player or the React package is worth testing in Safari's and Firefox's engines too. `npm run setup -- webkit firefox` installs them, and `node tools/sdk-check.mjs` without `chromium` then tests all three.
+
+## Extra icons
+
+`src/extras.js` holds the icons that Phosphor doesn't have. Each is one drawing, as [`defineIcon`](docs/sdk.md#your-own-drawings) takes it, with no code of its own. An icon belongs here if:
+
+- Phosphor has nothing that does the job;
+- it is useful in many kinds of apps. An icon for one app stays in that app;
+- it looks like Phosphor: its grid, line widths and round ends, and shapes of Phosphor's where they exist;
+- it works in all six weights, filled and duotone included;
+- its name isn't taken by a Phosphor icon. The build stops if it is.
+
+Run `node tools/sdk.mjs --pack` and `node tools/value-check.mjs chromium`, then look at it on the Extras page of `dist/site.html`, also at 16 px.
 
 ## Send it
 

@@ -71,6 +71,7 @@ export const FlagIcon = defineIcon({
 | `score` | what it does | it stays still, and still changes into another icon |
 | `fill` | the filled drawing | `weight="fill"` shows the outline |
 | `tone` | the shade of the duotone, at 20% | the duotone is the outline |
+| `value` | which part follows a number; see [below](#drawings-that-show-a-number) | it shows no number |
 | `thin`, `light`, `bold` | other outlines, with the same parts in the same order | `line` with another stroke width |
 
 How to draw:
@@ -82,6 +83,35 @@ How to draw:
 - If all open lines of two drawings end flat (`stroke-linecap="butt"`), they stay flat while one turns into the other. Otherwise the ends are round on the way.
 
 A field that is missing or can't be used is an error that names it. The parts of a filled drawing of your own don't move one by one; moves for `all` do reach it.
+
+### Drawings that show a number
+
+With a `value` line, a drawing follows a number from 0 to 1. The line is written like a score, but it is played over the number instead of over time. Draw the icon as it looks at 1.
+
+| You write | What the part does |
+|---|---|
+| `1 draw` | part 1 is drawn up to the number; `1 draw -1` starts at the other end |
+| `1 turn 160 @128,152` | turns 160° around that point, on its way to where it is drawn |
+| `1 slide 0,-40` | moves 40 up, on its way to where it is drawn |
+| `1/2/3/4 draw` | four parts in turn, a quarter each |
+| `1 draw 50-100` | follows only the second half |
+| `line 1 draw ; fill 2 draw` | one rule for the outlines, another for the filled drawing |
+
+A wide line with flat ends makes an area: a pie is a circle of radius 32 with `stroke-width="64"` and `stroke-linecap="butt"`.
+
+If the drawing has a `fill`, mark each shape that follows with `data-part="1"`, or the number of its part. A `fill` that doesn't show the value is an error, because it would show a wrong amount. The shade (`tone`) doesn't follow.
+
+How it behaves:
+
+- The first paint shows the right amount, also from a server and in `phosphor-fluid/extras/ssr`.
+- The icon is there within `duration("change")`. It never goes past the number, and keeps its speed when the number changes on the way.
+- It is there at once with `motion={false}`, without `"change"` in `trigger`, with `progress` set, or when the system asks for less motion.
+- `onChangeEnd` is called once the icon shows the new number.
+- A number below 0 or above 1 shows as 0 or 1, and anything that isn't a number shows as 0. Both are reported once in the console.
+- If you don't know the amount yet, set `aria-busy="true"`: the icon plays its score until you remove it.
+- With `role="progressbar"` or `role="meter"`, the icon sets `aria-valuenow` and its limits. Add a label yourself.
+
+`phosphor-fluid/extras` has the icons of our own. They are made with `defineIcon`, and none shares a name with a Phosphor icon. Why it works this way: [research notes](research/value.md).
 
 ### Reusing a score in TypeScript
 
@@ -151,7 +181,7 @@ After building, run `node tools/sdk-types.mjs /path/to/typescript-project` with 
 | Public icon paths | Check per-icon declarations with Bundler and NodeNext | 6,048 paths resolved in each mode |
 | Server-rendered markup | 17,010 combinations of props and context for Bell and custom bases | Unchanged from the previous build. Compared with Phosphor, the moving Bell adds `data-fluid` to the SVG. |
 | Same drawing | 1,512 icons in six weights, 48 px, against Phosphor's files | 9,072 of 9,072 within 2% |
-| Same behaviour in a page | 54 checks each in Chromium, WebKit and Firefox | all pass |
+| Same behaviour in a page | 77 checks, and 50 for numbers and the extra icons, each in Chromium, WebKit and Firefox | all pass |
 | Text equals data | 1,635 lines through `parse` and `format` | 0 differences |
 
 Download for an app's icons, KB gzipped, React left out (`bench/package-size.mjs`; control `@phosphor-icons/react` 2.1.10):

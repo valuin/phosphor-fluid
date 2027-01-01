@@ -1,1 +1,1 @@
-export { IconBase, IconContext, defineIcon } from './base.js'; export { SSRBase } from './ssr.js';
+export { IconContext } from './base.js'; export { IconBase, defineIcon } from './define.js'; export { SSRBase } from './ssr.js';
