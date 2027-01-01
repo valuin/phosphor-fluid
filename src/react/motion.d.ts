@@ -1,4 +1,4 @@
-import type { Clause, CustomMove, IconWeight, Move, Score } from "./types.js";
+import type { Character, Clause, CustomMove, IconWeight, Move, Score } from "./types.js";
 export type * from "./types.js";
 
 /** Read score text, including custom names. The player resolves those names against `moves`. */
@@ -13,10 +13,15 @@ export interface PlayOptions {
   weight?: IconWeight;
   /** Use the gentler movement played when the pointer passes over the icon. */
   soft?: boolean;
+  /** The icon has only just appeared: `draw` starts from an empty line instead of erasing it first. Call it in a layout effect. */
+  enter?: boolean;
 }
 
 /** Play the icon behind an `<svg>`. Resolves true when it ends, false when something else took over. */
 export declare function play(svg: SVGSVGElement | null, options?: PlayOptions): Promise<boolean>;
+
+/** How long a movement takes, in ms: `play` is a performance or a change of weight, `change` is one icon into another. Going back to a lighter weight takes three quarters of `play`. 0 when `motion` is false or the device asks for less motion. A tempo set in CSS is not included. */
+export declare function duration(what: "play" | "change", motion?: false | "calm" | "lively" | Character): number;
 
 type Frame<Value extends number = number> = Value | readonly [value: Value, time: number];
 type Keyframes = readonly [Frame<0>, ...Frame[], Frame<0>];

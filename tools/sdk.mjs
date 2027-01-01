@@ -38,7 +38,7 @@ for (const { name: n, pascal_name: P, alias } of catalog) {
   put(`dist/ssr/${P}.js`, `${NOTE}import { still } from "../lib/ssr.js";\nexport const ${P}Icon = /*#__PURE__*/ still("${P}", ${js(flat)});\nexport { ${also} };\n`);
   const types = `import { Icon } from "../lib/types.js";\n/**\n * @regular ![](${b64(n, 'regular')})\n * @fill ![](${b64(n, 'fill')})\n * @score \`${score}\`\n */\nexport declare const ${P}Icon: Icon;\n/** @deprecated Use ${P}Icon */\nexport declare const ${P}: Icon;\n${old ? `/** @deprecated Use ${P}Icon */\nexport declare const ${old}Icon: Icon;\n` : ''}`; put(`dist/csr/${P}.d.ts`, types); }
 const all = dir => catalog.map(({ pascal_name: P, alias }) => `export { ${P}, ${P}Icon${alias ? `, ${alias.pascal_name}Icon` : ''} } from "./${dir}${P}.js";`).join('\n') + '\n';
-put('dist/index.js', `export { IconContext, IconBase } from "./lib/base.js";\nexport * as SSR from "./ssr/index.js";\n${all('csr/')}`); put('dist/ssr/index.js', `export { SSRBase } from "../lib/ssr.js";\n${all('')}`);
+put('dist/index.js', `export { IconContext, IconBase, defineIcon } from "./lib/base.js";\nexport { PieIcon } from "./lib/pie.js";\nexport * as SSR from "./ssr/index.js";\n${all('csr/')}`); put('dist/ssr/index.js', `export { SSRBase } from "../lib/ssr.js";\n${all('')}`);
 }
 
 // Both barrels share the same declarations. Sixteen per file keeps the root graph small
@@ -59,17 +59,17 @@ emitIcons((file, text) => {
 mkdirSync(join(out, 'dist/types'), { recursive: true });
 groups.forEach((text, i) => put(`dist/types/${i}.d.ts`, text));
 const icons = dir => groups.map((_, i) => `export * from "${dir}types/${i}.js";\n`).join('');
-put('dist/index.d.ts', `export type * from "./lib/types.js";\nexport { IconContext, IconBase } from "./lib/index.js";\nexport * as SSR from "./ssr/index.js";\n${icons('./')}`);
+put('dist/index.d.ts', `export type * from "./lib/types.js";\nexport { IconContext, IconBase, defineIcon, PieIcon } from "./lib/index.js";\nexport * as SSR from "./ssr/index.js";\n${icons('./')}`);
 put('dist/ssr/index.d.ts', `export type * from "../lib/types.js";\nexport { SSRBase } from "../lib/index.js";\n${icons('../')}`);
 // Plain modules, one per file, for the app's own bundler: no glue of ours between them.
-const LIB = { base: 'react/base', stage: 'react/stage', score: 'score', art: 'react/art', ssr: 'react/ssr', motion: 'react/motion', index: 'react/lib', listen: 'listen', player: 'player', become: 'become', cut: 'compile/cut' };
+const LIB = { base: 'react/base', stage: 'react/stage', score: 'score', art: 'react/art', ssr: 'react/ssr', motion: 'react/motion', index: 'react/lib', listen: 'listen', time: 'time', pie: 'react/pie', player: 'player', become: 'become', cut: 'compile/cut' };
 // Transpile all modules together, retaining the source paths until we rewrite imports for dist/lib.
 const modules = at('dist/sdk-modules');
 execFileSync('bun', ['build', '--no-bundle', '--minify', '--root', at('src'), '--outdir', modules,
   ...Object.values(LIB).map(src => at(`src/${src}.js`))]);
 for (const [file, src] of Object.entries(LIB)) {
   const code = readFileSync(join(modules, `${src}.js`), 'utf8').replace(/(["'])\.\.?\/(?:compile\/)?(\w+)\.js\1/g, '"./$2.js"');
-  put(`dist/lib/${file}.js`, (file === 'base' ? '"use client";\n' : '') + code);
+  put(`dist/lib/${file}.js`, (file === 'base' || file === 'pie' ? '"use client";\n' : '') + code);
 }
 // For Jest and older tools that still use require(): everything in one file, as Phosphor does.
 put('dist/all.js', 'export * from "./index.js"; export { SSRBase } from "./lib/ssr.js"; export * from "./lib/motion.js";\n'); execFileSync('bun', ['build', join(out, 'dist/all.js'), '--outfile', join(out, 'dist/index.cjs'), '--format', 'cjs', '--minify-whitespace', '--minify-syntax', '--external', 'react'], { stdio: ['ignore', 'ignore', 'inherit'] }); unlinkSync(join(out, 'dist/all.js'));

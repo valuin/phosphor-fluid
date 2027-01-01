@@ -65,6 +65,7 @@ These steps change the umbrella.
 | `src/score.js` | reads and writes scores |
 | `src/player.js` | plays one icon |
 | `src/become.js` | turns one icon into another |
+| `src/time.js` | how long a movement takes, the presets, and the setting for less motion |
 | `src/react/` | the React package; [docs/sdk.md](docs/sdk.md) explains its design |
 | `src/compile/` | turns scores and Phosphor's drawings into icon data |
 | `src/listen.js` | reacts to the pointer and the keyboard |

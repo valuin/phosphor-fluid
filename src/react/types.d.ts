@@ -132,10 +132,14 @@ export type MotionProps<Custom extends string = string> = SharedMotion<Custom> &
   score?: string | Score<Custom> | ScoreEditor<Score<Custom>>;
   /** 0 to 1: you hold the clock. */
   progress?: number;
+  /** With `progress`: hold the change from this weight, or from this icon, instead of the score. 0 is the old drawing, 1 the new one. */
+  from?: IconWeight | Icon;
+  /** Called when a change that a prop started has ended, also when it was skipped. When another change takes over, only that one's end counts. */
+  onChangeEnd?: () => void;
 };
 
-// Keep the optional SVG attributes mapped. TypeScript can then check a props spread lazily.
-interface PhosphorProps extends Partial<SVGProps<SVGSVGElement>> {
+// Keep the optional SVG attributes mapped. TypeScript can then check a props spread lazily. `from` belongs to SVG's own animation elements.
+interface PhosphorProps extends Partial<Omit<SVGProps<SVGSVGElement>, "from">> {
   alt?: string;
   color?: string;
   size?: string | number;
@@ -143,7 +147,7 @@ interface PhosphorProps extends Partial<SVGProps<SVGSVGElement>> {
   mirrored?: boolean;
 }
 
-/** Defaults for a region. Set `score` and `progress` on the individual icon. */
+/** Defaults for a region. Set `score`, `progress`, `from` and `onChangeEnd` on the individual icon. */
 export interface IconContextProps extends PhosphorProps, SharedMotion<string> {}
 export interface IconProps<Custom extends string = string> extends PhosphorProps, MotionProps<Custom> {}
 
@@ -153,5 +157,29 @@ export interface Icon extends ForwardRefExoticComponent<IconProps> {
 }
 
 export interface IconBaseProps extends IconProps {
-  weights: Map<IconWeight, ReactElement>;
+  weights: Map<IconWeight, ReactElement> | IconDrawing;
+}
+
+/** A drawing of your own, on a 256 × 256 grid: SVG shapes as text, one element for each part, as strokes with `fill="none"`. Leave out color and stroke width. */
+export interface IconDrawing {
+  name: string;
+  /** The regular outline. */
+  line: string;
+  /** What it does. Left out: it stays still, and still changes into another icon. */
+  score?: string;
+  /** The filled drawing. Left out: the outline. */
+  fill?: string;
+  /** The shade of the duotone. */
+  tone?: string;
+  /** Other outlines, with the same parts in the same order. Left out: `line` with a thinner or thicker stroke. */
+  thin?: string;
+  light?: string;
+  bold?: string;
+}
+
+export interface PieIconProps extends PhosphorProps, Pick<SharedMotion<string>, "motion"> {
+  /** How much of the pie shows, 0 to 1. */
+  value: number;
+  /** The line around it. Default: solid. */
+  ring?: "solid" | "dashed";
 }

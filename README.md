@@ -117,6 +117,8 @@ Every prop below is optional. Set `score` and `progress` on the icon. You can al
 | `score` | what it does | a line of text, or a list of moves as `parse` returns it, or a function that gets the icon's own list and returns a new one; see [Your own movements](#your-own-movements) |
 | `moves` | moves of your own, for use in `score` | see [Your own movements](#your-own-movements) |
 | `progress` | how far along the movement is, when a scroll or a drag controls it | 0 to 1 |
+| `from` | with `progress`: hold the change from another drawing instead of the movement | a weight, or another icon |
+| `onChangeEnd` | what to do when a change of weight or icon has ended | a function |
 
 ```jsx
 <BellIcon trigger="press" />
@@ -167,6 +169,67 @@ In TypeScript, use `satisfies Score` to check a list of moves. See [Reusing a sc
 ```jsx
 await play(ref.current, { weight: "fill" });
 ```
+
+When an icon has only just appeared, `enter` makes `draw` start from an empty line. Call `play` in a layout effect, so the finished icon never shows first. If the code that moves icons hasn't loaded yet, or the device asks for less motion, the icon is there at once:
+
+```jsx
+function Saved() {
+  const ref = useRef(null);
+  useLayoutEffect(() => void play(ref.current, { enter: true }), []);
+  return <CheckIcon ref={ref} score="all draw" />;
+}
+```
+
+### Waiting for a change, or holding it
+
+`onChangeEnd` runs when a change that a prop started has ended. It also runs when the change was skipped, for example because the device asks for less motion. If another change takes over, it runs once, at the end of that one. `duration` tells you the length in advance, in milliseconds:
+
+```jsx
+import { duration } from "phosphor-fluid/motion";
+
+<HeartIcon weight={liked ? "fill" : "regular"} onChangeEnd={moveRow} />
+duration("change", { tempo: 1.8 }); // one icon into another
+duration("play", "calm");           // a movement, or a change of weight
+```
+
+Going back to a lighter weight, such as `fill` to `regular`, takes three quarters of `play`. `duration` doesn't know about a tempo set in CSS; `onChangeEnd` does.
+
+With `from`, `progress` runs through a change: 0 is the old drawing and 1 is the new one. Leave out `progress` and the new drawing stays:
+
+```jsx
+<HeartIcon weight="fill" from="regular" progress={0.4} />
+<PauseIcon from={PlayIcon} progress={0.4} />
+```
+
+### Your own drawings
+
+`defineIcon` turns a drawing of your own into an icon with the same props as the others. Only `name` and `line` are needed. Call it once, outside your components:
+
+```jsx
+import { defineIcon } from "phosphor-fluid";
+
+const RingIcon = defineIcon({
+  name: "Ring",
+  line: '<circle cx="128" cy="128" r="96" fill="none"/>',
+  score: "all pop 10",
+});
+<RingIcon size={24} />
+```
+
+The drawing rules and the other fields are in [docs/sdk.md](docs/sdk.md#your-own-drawings).
+
+### A pie that fills up
+
+`PieIcon` shows a share, from 0 to 1. A new `value` moves its edge from where it is now, and nothing else:
+
+```jsx
+import { PieIcon } from "phosphor-fluid";
+
+<PieIcon value={0.75} />
+<PieIcon value={0} ring="dashed" />
+```
+
+It takes `size`, `color`, `weight` (for the ring), `motion` and a ref like any icon. It doesn't have the other motion props.
 
 ## Contributing
 

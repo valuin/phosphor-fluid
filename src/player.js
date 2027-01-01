@@ -1,8 +1,8 @@
 // Plays one icon. At rest the host holds the official SVG and nothing else; a stage exists only while something moves.
 // icon = { line, tone, fill: svg strings, score, toneOf, cut, box: extent of the ink, duo?: for a duotone with a line of its own, the outline part behind each of its strokes (-1 none), pour?: route of the fill } as written by tools/build.mjs. Clause: [parts|null, move, a, b, pivotX, pivotY, from, to, layer?, transform?, clock?]; the last two are a move of the user's own
 // Character is inherited CSS: --fluid-tempo (speed), --fluid-force (size), --fluid-bounce (0 firm .. 1 springy).
-import { LENGTH, Swap, shown } from './become.js';
-export const NS = 'http://www.w3.org/2000/svg', MS = 900;
+import { Swap, shown } from './become.js'; import { LENGTH, calm, pace } from './time.js';
+export const NS = 'http://www.w3.org/2000/svg';
 export const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v)), smooth = t => t * t * (3 - 2 * t);
 export const LOOKS = { duotone: .5, fill: 1 };
 
@@ -17,6 +17,7 @@ export const CLOCK = {
   tilt: trip, slide: trip, stretch: trip, dip: trip, pinch: trip, pop: quick, squash: quick, blink: u => trip(u, 0, .35),
   strike: hit, jab: hit, turn: (u, b) => step(u, b * .6), flow: u => smooth(u), draw: u => u < .3 ? smooth(u / .3) : 1 + smooth((u - .3) / .7),
 };
+const ENTER = u => 1 + smooth(u); // draw for an icon that was not there: nothing to erase, so it starts at the empty line
 // draw runs 0..2 and turn/flow run 0..1; both ends look the same, so a leftover is measured to the nearest end.
 const LAPS = { draw: 2, turn: 1, flow: 1 }, SCALE = { pop: [60, 1], dip: [95, 0, -1], squash: [40, .7, -1], pinch: [85, -1, .18] }, WIND = { swing: -.3, tilt: -.16, strike: -.2, lean: -.4, slide: -.16, jab: -.2, stretch: -.16, turn: -.04 };
 
@@ -58,8 +59,6 @@ const dash = ([, m, a], v) => { if (!v) return [null, 0, '', -1]; const D = dash
 const ink = (list, [d, off, seen]) => list.forEach(({ style }) => { style.strokeDasharray = d?.join(' ') ?? ''; style.strokeDashoffset = d ? off : ''; style.visibility = seen; });
 const LIFT = 26, PIECE = 30, SHARE = 48, KEEP = 17, SPARE = 17.5; // mask widths in icon units: ink lifted out of the fill, ink that moves, hole a line claims (wide, because a symbol in a tile is smaller and rarely sits exactly on the outline)
 let uid = 0;
-const less = globalThis.matchMedia?.('(prefers-reduced-motion: reduce)');
-export const calm = () => !!less?.matches;
 const traced = c => c[1] === 'draw' || c[1] === 'flow', PRESS = [null, 'pop', -7, 0, 128, 128];
 // Icons at work take their steps in one frame. Styles are read when an icon is asked to move and the page is written here, so starting many costs one restyle.
 const work = new Set(); let raf;
@@ -112,10 +111,10 @@ export class Glyph {
     return [fill, masks, inFill];
   }
 
-  character() { const s = getComputedStyle(this.host), n = (k, v) => { const x = parseFloat(s.getPropertyValue(k)); return Number.isFinite(x) ? x : v; }; return { ms: MS / clamp(n('--fluid-tempo', 1), .25, 4), force: clamp(n('--fluid-force', 1), 0, 2), bounce: clamp(n('--fluid-bounce', .5)) }; }
+  character() { const s = getComputedStyle(this.host), n = (k, v) => { const x = parseFloat(s.getPropertyValue(k)); return Number.isFinite(x) ? x : v; }; return { ms: pace(n('--fluid-tempo', 1)), force: clamp(n('--fluid-force', 1), 0, 2), bounce: clamp(n('--fluid-bounce', .5)) }; }
   // One number per clause, plus one for the press. An interruption keeps the old value and speed as a leftover that dies away.
   values(t) {
-    const { act } = this, { ms, force, bounce } = act?.c || this.c, p = act && (act.at + t) / ms, target = i => { const [, m, , , , , a, b, , , clock] = this.icon.score[i] || []; if (!m) return this.mode === 'hold' ? 1 : 0; const g = LAPS[m] ? +(force > 0) : force; return act ? (act.back && (m === 'draw' || m === 'flow') ? 0 : this.loop && m === 'turn' && b - a > .8 ? p : (clock || CLOCK[m])(clamp((p - a) / (b - a)), bounce) * g) : this.mode === 'hold' ? (WIND[m] || 0) * g : 0; };
+    const { act } = this, { ms, force, bounce } = act?.c || this.c, p = act && (act.at + t) / ms, target = i => { const [, m, , , , , a, b, , , clock] = this.icon.score[i] || []; if (!m) return this.mode === 'hold' ? 1 : 0; const g = LAPS[m] ? +(force > 0) : force; return act ? (act.back && (m === 'draw' || m === 'flow') ? 0 : this.loop && m === 'turn' && b - a > .8 ? p : (clock || (act.enter && m === 'draw' ? ENTER : CLOCK[m]))(clamp((p - a) / (b - a)), bounce) * g) : this.mode === 'hold' ? (WIND[m] || 0) * g : 0; };
     return this.left.map(([x, v], i) => target(i) + (x + (v + 16 * x) * t / 1000) * Math.exp(-16 * t / 1000));
   }
   // Lip, duotone and solid, each on its own way from where it was to where it belongs.
@@ -123,8 +122,8 @@ export class Glyph {
     const { from, to, drift, led, back, ms, skip, at } = this.flow, e = (at + t) / 1000, route = this.icon.pour || UP, [, , , a, b] = route, lead = (b - a) * LEAD * led, ease = route[0].endsWith('sweep') ? u => step(u, 0) : smooth;
     return from.map((band, k) => { const late = (k === 2) === !back ? lead : 0, m = ease(clamp(((skip + at + t) / ms * 100 - a - late) / (b - a - lead))), [q, h] = band.map((v, i) => clamp(v + (to[k][i] - v) * m + drift[k][i] * e * Math.exp(-14 * e))); return [Math.min(q, h), h]; });
   }
-  // The movement (act) and the change of look (flow) each keep their own clock; at = how long it had been under way when this mode began, end = how long it takes. What is under way goes on: a press or another pointer passing by does not start it over. anew: start both over.
-  begin(mode, anew) {
+  // The movement (act) and the change of look (flow) each keep their own clock; at = how long it had been under way when this mode began, end = how long it takes. What is under way goes on: a press or another pointer passing by does not start it over. anew: start both over. enter: the icon has only just appeared, so what it draws was not there before.
+  begin(mode, anew, enter) {
     const n = this.icon.score.length + 1, h = .05, gone = this.t, goes = o => !anew && this.playing && o && o.at + gone < o.end, act = goes(this.act) && this.act, flow = this.moving && goes(this.flow) && this.flow.look === this.look && this.flow; let now = Array.from({ length: n }, () => [0, 0]), drift = settled(0);
     if (this.playing) { const a = this.values(this.t), b = this.values(this.t + h); now = a.map((v, i) => [v, (b[i] - v) * 1000 / h]); const p = this.levelAt(this.t), q = this.levelAt(this.t + h); drift = q.map((band, k) => band.map((v, i) => (v - p[k][i]) * 1000 / h)); }
     this.mode = mode; this.loop = this.wait; const now3 = this.level.map(v => shows(v) ? v : OFF), [lip, duo, solid] = now3, { look } = this, through = this.icon.pour?.[6], off = ([q, h]) => through ? [h, h] : [q, q];
@@ -133,9 +132,9 @@ export class Glyph {
     if (mode === 'play' && (back || this.soft)) { this.c.force *= back ? .5 : .7; this.c.ms *= back ? .75 : .8; } // leaving a look and passing over are quieter than choosing
     const skip = act ? Math.min((act.at + gone) / act.end, (this.icon.pour || UP)[3] / 100) * this.c.ms : 0; // a fill joins a movement where it is, and does not wait for a moment that has gone by
     this.flow = flow ? { ...flow, at: flow.at + gone } : { from: now3, to, drift, led: +(shows(lip) || look === 1), back, look, ms: this.c.ms, skip, at: 0, end: this.c.ms - skip }; if (flow) ({ drift } = flow); this.moving = !!flow || '' + now3 !== '' + to;
-    this.act = act ? { ...act, at: act.at + gone } : mode === 'play' ? { c: this.c, back, at: 0, end: this.c.ms } : null;
+    this.act = act ? { ...act, at: act.at + gone } : mode === 'play' ? { c: this.c, back, enter, at: 0, end: this.c.ms } : null;
     const any = i => shows(this.flow.from[i]) || shows(this.flow.to[i]) || drift[i].some(Boolean); this.steady = !this.moving && !drift.flat().some(Boolean); this.need = (any(0) || any(2)) | any(1) << 1 | !(this.steady && look === 1) << 2;
-    this.left = Array.from({ length: n }, () => [0, 0]); const start = this.values(0), next = this.values(h); this.left = now.map(([x, v], i) => { const d = x - start[i], lap = LAPS[this.icon.score[i]?.[1]]; return [lap ? d - lap * Math.round(d / lap) : d, v - (next[i] - start[i]) * 1000 / h]; }); this.t = 0;
+    this.left = Array.from({ length: n }, () => [0, 0]); const start = this.values(0), next = this.values(h); this.left = now.map(([x, v], i) => { if (enter && this.icon.score[i]?.[1] === 'draw') return [0, 0]; const d = x - start[i], lap = LAPS[this.icon.score[i]?.[1]]; return [lap ? d - lap * Math.round(d / lap) : d, v - (next[i] - start[i]) * 1000 / h]; }); this.t = 0;
   }
   /** Where everything in one layer stands: the whole and how much of it shows, then the same for each part. Without n, just the whole. */
   pose(V, l, n) {
@@ -180,17 +179,18 @@ export class Glyph {
     const lines = l === 2 || this.look ? [] : [...all.children].filter(e => !e.matches('rect[width="256"]')).map(e => [e]); return { all, lines, parts: lines };
   }
 
-  /** Perform the action. Pass a look ('outline' | 'duotone' | 'fill') to change into it on the way. soft: smaller and quicker, for a pointer passing by. */
-  play(look, soft = false) { if (look !== undefined) this.look = LOOKS[look] || 0; this.soft = soft; this.run('play'); }
+  /** Perform the action. Pass a look ('outline' | 'duotone' | 'fill') to change into it on the way. soft: smaller and quicker, for a pointer passing by. enter: the icon has only just appeared. */
+  play(look, soft = false, enter = false) { if (look !== undefined) this.look = LOOKS[look] || 0; this.soft = soft; this.run('play', enter); }
   /** Go round until told to stop; the round under way is finished first. */
   busy(on) { this.wait = on; if (on && !this.loop) this.run('play', this.soft = false); }
   /** Finger down: wind up and wait. */
   hold() { this.held = true; this.run('hold'); }
   /** Finger left without choosing: relax. */
   drop() { if (this.held) { this.held = false; this.run('drop'); } }
-  run(mode) {
-    if (this.swap) return mode === 'play' && this.swap.look !== this.look && this.become(this.icon); if (calm()) return this.rest();
-    if (mode === 'play') this.held = false; this.begin(mode); const { act, flow } = this; this.go(Math.max(act ? act.end - act.at : 0, this.moving ? flow.end - flow.at : 0, act && !act.at ? 0 : 500)); // a leftover needs half a second to die away
+  run(mode, enter = false) {
+    if (this.swap) return (!work.has(this) || mode === 'play' && this.swap.look !== this.look) && this.become(this.icon); /* not at work: another outline weight or score came in the middle */ if (calm()) return this.rest();
+    if (mode === 'play') this.held = false; this.begin(mode, enter, enter); const { act, flow } = this; this.go(Math.max(act ? act.end - act.at : 0, this.moving ? flow.end - flow.at : 0, act && !act.at ? 0 : 500)); // a leftover needs half a second to die away
+    if (enter) this.step(this.start); // the page may be painted before the next frame, and must not show the finished line
   }
   go(ms) { this.start = performance.now(); this.end = ms; work.add(this); raf ||= requestAnimationFrame(frame); }
   step(n) {

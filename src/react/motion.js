@@ -1,8 +1,8 @@
 // Tools for anyone who wants to open the motion up: read and write scores, make moves, play from code.
 import { glyphOf } from '../listen.js';
-export { parse, format, MOVES } from '../score.js';
+export { parse, format, MOVES } from '../score.js'; export { duration } from '../time.js';
 /** Play the icon behind an <svg> (your ref). Resolves true when it ends, false when something else took over. */
-export const play = (svg, { weight, soft } = {}) => glyphOf(svg)?.play(weight, soft) ?? Promise.resolve(false);
+export const play = (svg, { weight, soft, enter } = {}) => glyphOf(svg)?.play(weight, soft, enter) ?? Promise.resolve(false);
 const smooth = t => t * t * (3 - 2 * t);
 /** A move of your own. clock: keyframes from 0 back to 0, or (u, bounce) => number. draw: (v, { amount, across, at }) => SVG transform. */
 export function move(clock, draw) {
