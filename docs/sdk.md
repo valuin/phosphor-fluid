@@ -93,11 +93,12 @@ With a `value` line, a drawing follows a number from 0 to 1. The line is written
 | `1 draw` | part 1 is drawn up to the number; `1 draw -1` starts at the other end |
 | `1 turn 160 @128,152` | turns 160° around that point, on its way to where it is drawn |
 | `1 slide 0,-40` | moves 40 up, on its way to where it is drawn |
+| `1 wide` | a `<rect>` that grows to its full width and keeps its round corners; `1 tall` for its height |
 | `1/2/3/4 draw` | four parts in turn, a quarter each |
 | `1 draw 50-100` | follows only the second half |
 | `line 1 draw ; fill 2 draw` | one rule for the outlines, another for the filled drawing |
 
-A wide line with flat ends makes an area: a pie is a circle of radius 32 with `stroke-width="64"` and `stroke-linecap="butt"`.
+A wide line with flat ends makes an area: a pie is a circle of radius 32 with `stroke-width="64"` and `stroke-linecap="butt"`. A bar is a `<rect>` with `wide`. One that rises from the bottom takes two rules: `1 tall ; 1 slide 0,-80` for a bar 80 high.
 
 If the drawing has a `fill`, mark each shape that follows with `data-part="1"`, or the number of its part. A `fill` that doesn't show the value is an error, because it would show a wrong amount. The shade (`tone`) doesn't follow.
 

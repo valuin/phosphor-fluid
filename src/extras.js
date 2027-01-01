@@ -13,9 +13,9 @@ const gauge = line('M24,176V153.13C24,95.65,70.15,48.2,127.63,48A104,104,0,0,1,2
 
 export const Pie = pie('Pie', ring, 1, 48), PieDashed = pie('PieDashed', dashes, 6, 36);
 export const BatteryLevel = {
-  name: 'BatteryLevel', line: battery(16, 96, 160), bold: battery(12, 104, 152), value: 'line 1/2/3/4 draw ; fill 1 draw',
+  name: 'BatteryLevel', line: battery(16, 96, 160), bold: battery(12, 104, 152), value: 'line 1/2/3/4 draw ; fill 1 wide',
   score: 'all slide -7,0 0-60 ; pour right on 1', tone: '<rect x="16" y="64" width="200" height="128" rx="16"/>',
-  fill: ink('<rect x="16" y="64" width="200" height="128" rx="16" fill="none"/>' + line('M248,96V160') + marks(1, line('M40,128H192', flat(80)))),
+  fill: ink('<rect x="16" y="64" width="200" height="128" rx="16" fill="none"/>' + line('M248,96V160')) + '<rect x="40" y="88" width="152" height="80" rx="8" data-part="1"/>',
 };
 export const GaugeLevel = {
   name: 'GaugeLevel', line: gauge + ticks + needle, bold: gauge + ticks + short, value: '4 turn 160 @128,152 ; fill 1 draw', score: '4 swing 9 @128,152 ; pour right 18-62',

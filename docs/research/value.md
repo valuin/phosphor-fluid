@@ -47,6 +47,6 @@ An app with one Phosphor icon loads 45 bytes more, gzipped. The code for `value`
 ## Considered, not adopted
 
 - **A component for each kind** (`Pie`, `Meter`): a second renderer, and every prop has to be built again.
-- **Moves such as `pop` or `swing` in a value line.** They go out and come back, and a number has no way back. `draw`, `turn` and `slide` cover the icons we have.
+- **Moves such as `pop` or `swing` in a value line.** They go out and come back, and a number has no way back. `draw`, `wide`, `tall`, `turn` and `slide` cover the icons we have.
 - **Cutting a shape out of a filled one.** It needs a mask with its own id for each icon on the page. The filled gauge shows the sweep instead.
 - **Setting `role` by itself.** An icon next to "3 of 4" would be read out twice. With a role given, the numbers for it are filled in.
